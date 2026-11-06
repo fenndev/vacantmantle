@@ -3,6 +3,8 @@
  * and delegate to the pure functions in `graph.ts`.
  */
 import { getCollection, type CollectionEntry } from "astro:content";
+import { applyEditorialFields, mergeDatabaseRoster } from "./database-roster";
+import type { DatabaseCharacter } from "./database";
 import type { Source } from "../schemas";
 import {
   isVisible,
@@ -47,7 +49,10 @@ export function getContentGraph(): Promise<ContentGraph<CharacterEntry>> {
 /** Non-draft characters, principal roster first, then research cases. */
 export async function getVisibleCharacters(): Promise<CharacterEntry[]> {
   const graph = await getContentGraph();
-  const order = rosterIndex(graph).map((e) => e.slug);
+  const excluded = await getDatabaseExclusions();
+  const order = rosterIndex(graph)
+    .map((e) => e.slug)
+    .filter((slug) => !excluded.has(slug));
   return order
     .map((slug) => graph.characters.get(slug))
     .filter((c): c is CharacterEntry => !!c && isVisible(c));
@@ -56,6 +61,8 @@ export async function getVisibleCharacters(): Promise<CharacterEntry[]> {
 export async function getCharacterBundle(
   slug: string,
 ): Promise<CharacterBundle<CharacterEntry>> {
+  if ((await getDatabaseExclusions()).has(slug))
+    throw new Error(`Character is not listed: ${slug}`);
   return resolveCharacter(await getContentGraph(), slug);
 }
 
@@ -65,5 +72,60 @@ export async function getSourceMap(): Promise<ReadonlyMap<string, Source>> {
 
 /** Serializable roster index for the roster island. */
 export async function buildRosterIndex(): Promise<RosterEntry[]> {
-  return rosterIndex(await getContentGraph());
+  return mergeDatabaseRoster(
+    await getDatabaseCharacters(),
+    rosterIndex(await getContentGraph()),
+    await getDatabaseExclusions(),
+  );
+}
+
+let databasePromise: Promise<DatabaseCharacter[]> | undefined;
+/** Screened database records; synthetic rows only exist in explicit preview builds. */
+export function getDatabaseCharacters(): Promise<DatabaseCharacter[]> {
+  databasePromise ??= getCollection("databaseCharacters").then((entries) =>
+    entries.map((e) => e.data),
+  );
+  return databasePromise;
+}
+let databaseIndexPromise: Promise<Map<string, DatabaseCharacter>> | undefined;
+export async function getDatabaseCharacter(
+  slug: string,
+): Promise<DatabaseCharacter | null> {
+  databaseIndexPromise ??= getDatabaseCharacters().then(
+    (records) => new Map(records.map((c) => [c.slug, c])),
+  );
+  const database = (await databaseIndexPromise).get(slug);
+  if (!database) return null;
+  const editorial = (await getContentGraph()).characters.get(slug);
+  if (!editorial || !isVisible(editorial)) return database;
+  return applyEditorialFields(database, {
+    name: editorial.data.name,
+    originCountry: editorial.data.originCountry,
+    aliases: editorial.data.aliases.map((a) => a.name),
+    pitch: editorial.data.shortPitch,
+    ...(editorial.body ? { overview: editorial.body } : {}),
+  });
+}
+export async function hasEditorialCharacter(slug: string): Promise<boolean> {
+  const c = (await getContentGraph()).characters.get(slug);
+  return !!c && isVisible(c);
+}
+export async function getVerificationStandard() {
+  return (await getCollection("verificationStandard"))[0];
+}
+
+let exclusionPromise: Promise<Set<string>> | undefined;
+export function getDatabaseExclusions(): Promise<Set<string>> {
+  exclusionPromise ??= getCollection("databaseExclusions").then(
+    (entries) => new Set(entries.map((e) => e.id)),
+  );
+  return exclusionPromise;
+}
+
+let fixturePreviewPromise: Promise<boolean> | undefined;
+export function isFixturePreview(): Promise<boolean> {
+  fixturePreviewPromise ??= getDatabaseCharacters().then((records) =>
+    records.some((c) => c.fixture),
+  );
+  return fixturePreviewPromise;
 }

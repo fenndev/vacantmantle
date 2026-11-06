@@ -1,0 +1,252 @@
+---
+import type { VerificationScreen } from "../../lib/database";
+import {
+  countryName,
+  formatPartialDate,
+  NOT_ESTABLISHED,
+} from "../../lib/format";
+import { TIER_LABELS, renewalWindow } from "../../../pipeline/screen/index";
+
+interface Props {
+  screen: VerificationScreen;
+  compact?: boolean;
+  firstAppearanceLabel?: string | undefined;
+}
+const { screen, compact = false, firstAppearanceLabel } = Astro.props;
+const label = TIER_LABELS[screen.tier];
+const decidingReason = screen.reasons[0] ?? NOT_ESTABLISHED;
+const years = [...new Set(screen.inputs.firstAppearance.years)].sort(
+  (a, b) => a - b,
+);
+const windows = years
+  .filter((year) => year >= 1931 && year <= 1963)
+  .map((year) => `${year}: ${renewalWindow(year).join("–")}`);
+const country = screen.inputs.firstAppearance.country;
+const screenedDate = formatPartialDate(screen.screenedAt.slice(0, 10));
+const title = `${label}. ${decidingReason} First appearance: ${firstAppearanceLabel ?? NOT_ESTABLISHED}; years: ${years.join(", ") || NOT_ESTABLISHED}. Renewal coverage: ${screen.inputs.renewal.coverage}. Last screen: ${screenedDate}.`;
+---
+
+{compact ? (
+  <span
+    class:list={["verification-badge", "compact", screen.tier]}
+    title={title}
+  >
+    <svg
+      class="badge-icon"
+      viewBox="0 0 48 48"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <circle cx="24" cy="24" r="21" />
+      {screen.tier === "verified" || screen.tier === "probably" ? (
+        <path class="badge-mark" d="m13 24 8 8 15-17" />
+      ) : screen.tier === "maybe" ? (
+        <path class="badge-mark" d="M14 24h20" />
+      ) : (
+        <>
+          <path class="badge-mark" d="M24 12v16" />
+          <circle class="badge-dot" cx="24" cy="35" r="2" />
+        </>
+      )}
+    </svg>
+    <span>
+      <strong>{label}</strong>
+      <span class="badge-reason">{decidingReason}</span>
+    </span>
+  </span>
+) : (
+  <details class:list={["verification-badge", screen.tier]}>
+    <summary>
+      <svg
+        class="badge-icon"
+        viewBox="0 0 48 48"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <circle cx="24" cy="24" r="21" />
+        {screen.tier === "verified" || screen.tier === "probably" ? (
+          <path class="badge-mark" d="m13 24 8 8 15-17" />
+        ) : screen.tier === "maybe" ? (
+          <path class="badge-mark" d="M14 24h20" />
+        ) : (
+          <>
+            <path class="badge-mark" d="M24 12v16" />
+            <circle class="badge-dot" cx="24" cy="35" r="2" />
+          </>
+        )}
+      </svg>
+      <span>
+        <strong>{label}</strong>
+        <span class="badge-reason">View reasons and inputs</span>
+      </span>
+    </summary>
+    <div class="badge-details">
+      <p class="deciding-reason">{decidingReason}</p>
+      <dl>
+        <div>
+          <dt>Deciding rule</dt>
+          <dd>{screen.ruleIds[0] ?? NOT_ESTABLISHED}</dd>
+        </div>
+        <div>
+          <dt>First-appearance issue</dt>
+          <dd>{firstAppearanceLabel ?? NOT_ESTABLISHED}</dd>
+        </div>
+        <div>
+          <dt>Publication years in the sources</dt>
+          <dd>{years.join(", ") || NOT_ESTABLISHED}</dd>
+        </div>
+        <div>
+          <dt>First-publication country</dt>
+          <dd>{country ? countryName(country) : NOT_ESTABLISHED}</dd>
+        </div>
+        <div>
+          <dt>Publication kind</dt>
+          <dd>{screen.inputs.firstAppearance.kind}</dd>
+        </div>
+        <div>
+          <dt>Renewal filing window by publication year</dt>
+          <dd>
+            {windows.length
+              ? windows.join("; ")
+              : years.length
+                ? "Outside the 1931–1963 renewal rules"
+                : NOT_ESTABLISHED}
+          </dd>
+        </div>
+        <div>
+          <dt>Renewal coverage</dt>
+          <dd>{screen.inputs.renewal.coverage}</dd>
+        </div>
+        <div>
+          <dt>Highest renewal candidate score</dt>
+          <dd>{screen.inputs.renewal.bestScore ?? "No candidate recorded"}</dd>
+        </div>
+        {screen.inputs.thresholds && (
+          <div>
+            <dt>Renewal matcher thresholds</dt>
+            <dd>
+              Match: {screen.inputs.thresholds.match}; noise floor:{" "}
+              {screen.inputs.thresholds.noise}
+            </dd>
+          </div>
+        )}
+        {screen.inputs.cutoffYear !== undefined && (
+          <div>
+            <dt>Term-expiry cutoff</dt>
+            <dd>{screen.inputs.cutoffYear}</dd>
+          </div>
+        )}
+        <div>
+          <dt>Last screen</dt>
+          <dd>
+            <time datetime={screen.screenedAt}>{screenedDate}</time>
+          </dd>
+        </div>
+      </dl>
+      {screen.reasons.length > 1 && (
+        <ul>
+          {screen.reasons.slice(1).map((reason) => (
+            <li>{reason}</li>
+          ))}
+        </ul>
+      )}
+      <p>
+        US copyright in the character as first published. Trademarks, later
+        versions and individual images need separate research.
+      </p>
+      <a href="/verification">Read the verification standard</a>
+      <p class="standard-version">Standard version: {screen.standardVersion}</p>
+    </div>
+  </details>
+)}
+<style>
+  .verification-badge {
+    --badge-fill: var(--color-yellow);
+    --badge-mark: var(--color-ink);
+    min-width: 0;
+    color: var(--color-ink);
+    background: var(--color-paper);
+    font: 400 1rem/1.5 var(--font-lettering);
+    overflow-wrap: anywhere;
+  }
+  .verified {
+    --badge-fill: var(--color-verification-green);
+  }
+  .probably {
+    --badge-fill: var(--color-blue);
+    --badge-mark: var(--color-paper);
+  }
+  .complicated {
+    --badge-fill: var(--color-verification-orange);
+  }
+  .badge-icon {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    fill: var(--badge-fill);
+    stroke: var(--color-ink);
+    stroke-width: 2;
+  }
+  .badge-mark {
+    fill: none;
+    stroke: var(--badge-mark);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .badge-dot {
+    fill: var(--badge-mark);
+    stroke: var(--badge-mark);
+  }
+  .compact,
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  summary {
+    min-height: 64px;
+    padding: 0.5rem;
+    cursor: pointer;
+    border: 2px solid var(--color-ink);
+  }
+  .compact {
+    padding: 0.5rem;
+  }
+  .badge-reason {
+    display: block;
+  }
+  .badge-details {
+    padding: 1rem;
+    border: 2px solid var(--color-ink);
+    border-top: 0;
+  }
+  .deciding-reason {
+    font-weight: 700;
+  }
+  dl {
+    display: grid;
+    gap: 0.75rem;
+    margin-block: 1rem;
+  }
+  dt {
+    font-weight: 700;
+  }
+  .badge-details ul {
+    padding-left: 1.25rem;
+  }
+  .badge-details p + p,
+  .badge-details ul + p {
+    margin-top: 1rem;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: underline;
+    font-weight: 700;
+  }
+  .standard-version {
+    font-size: 0.9rem;
+  }
+</style>

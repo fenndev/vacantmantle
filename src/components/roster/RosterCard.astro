@@ -1,5 +1,5 @@
 ---
-import { getCharacterBundle } from "../../lib/content";
+import { getContentGraph } from "../../lib/content";
 import ProfileArt from "../profile/ProfileArt.astro";
 import SavedAction from "../saved/SavedAction.astro";
 import CoverCard from "../cover/CoverCard.astro";
@@ -8,7 +8,9 @@ interface Props {
   entry: RosterEntry;
 }
 const { entry } = Astro.props;
-const { assets } = await getCharacterBundle(entry.slug);
+const assets = (await getContentGraph()).assets.filter(
+  (a) => a.characterId === entry.slug,
+);
 ---
 
 <li class="roster-item" data-roster-slug={entry.slug}>

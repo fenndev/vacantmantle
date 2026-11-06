@@ -1,0 +1,131 @@
+---
+import { render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Panel from "../components/ui/Panel.astro";
+import NarrationCaption from "../components/comic/NarrationCaption.astro";
+import Folio from "../components/comic/Folio.astro";
+import { getVerificationStandard } from "../lib/content";
+
+const standard = await getVerificationStandard();
+if (!standard) throw new Error("The verification standard is missing");
+const { Content } = await render(standard);
+---
+
+<BaseLayout
+  title="Verification standard"
+  description="How Vacant Mantle's four copyright badges are decided, which evidence they use, and where uncertainty remains."
+>
+  <main class="site-container verification-page">
+    <Panel>
+      <NarrationCaption>The research desk · Badge rules</NarrationCaption>
+      <p class="advice-note">This is not legal advice.</p>
+      <div class="standard-copy">
+        <Content />
+      </div>
+    </Panel>
+    <Folio
+      title="Verification standard"
+      section="The research desk"
+      next={{ href: "/characters", label: "Character archive" }}
+    />
+  </main>
+</BaseLayout>
+<style>
+  .verification-page {
+    max-width: 76rem;
+    padding-block: 2.5rem;
+  }
+  .advice-note {
+    margin-block: 1rem;
+    font-family: var(--font-lettering);
+    font-weight: 700;
+  }
+  .standard-copy {
+    max-width: 78ch;
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+  }
+  .standard-copy :global(h1) {
+    font: clamp(3rem, 7vw, 5rem)/1.05 var(--font-display);
+    margin-block: 1rem 1.5rem;
+  }
+  .standard-copy :global(h2) {
+    font: 2.5rem/1.1 var(--font-display);
+    margin-block: 2rem 1rem;
+    border-top: 3px solid var(--color-ink);
+    padding-top: 1rem;
+  }
+  .standard-copy :global(h3) {
+    font: 700 1.35rem/1.3 var(--font-lettering);
+    margin-block: 1.75rem 0.75rem;
+  }
+  .standard-copy :global(p),
+  .standard-copy :global(ul),
+  .standard-copy :global(ol) {
+    margin-block: 1rem;
+  }
+  .standard-copy :global(ul),
+  .standard-copy :global(ol) {
+    padding-left: 1.5rem;
+  }
+  .standard-copy :global(li + li) {
+    margin-top: 0.5rem;
+  }
+  .standard-copy :global(table) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin-block: 1.5rem;
+  }
+  .standard-copy :global(th),
+  .standard-copy :global(td) {
+    border: 2px solid var(--color-ink);
+    padding: 0.75rem;
+    text-align: left;
+    min-width: 8rem;
+  }
+  .standard-copy :global(th) {
+    background: var(--color-paper-deep);
+    font-family: var(--font-lettering);
+  }
+  .standard-copy :global(code) {
+    overflow-wrap: anywhere;
+  }
+  .verification-page :global(.folio) {
+    margin-top: 2rem;
+  }
+  @media (max-width: 40rem) {
+    .standard-copy :global(table),
+    .standard-copy :global(tbody),
+    .standard-copy :global(tr),
+    .standard-copy :global(td) {
+      display: block;
+      min-width: 0;
+      width: 100%;
+      overflow: visible;
+    }
+    .standard-copy :global(thead) {
+      display: none;
+    }
+    .standard-copy :global(tr) {
+      border: 2px solid var(--color-ink);
+      margin-bottom: 1rem;
+    }
+    .standard-copy :global(td) {
+      border: 0;
+    }
+    .standard-copy :global(td:first-child) {
+      background: var(--color-paper-deep);
+      font: 700 1.1rem/1.5 var(--font-lettering);
+    }
+    .standard-copy :global(td:nth-child(2))::before {
+      content: "Icon: ";
+      font-weight: 700;
+    }
+    .standard-copy :global(td:nth-child(3))::before {
+      content: "Meaning: ";
+      font-weight: 700;
+    }
+  }
+</style>

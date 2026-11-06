@@ -1,0 +1,253 @@
+---
+import type { DatabaseCharacter } from "../../lib/database";
+import { firstIssueLabel } from "../../lib/database-roster";
+import { countryName, NOT_ESTABLISHED } from "../../lib/format";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Panel from "../ui/Panel.astro";
+import ArtworkPending from "../ui/ArtworkPending.astro";
+import VerificationBadge from "../ui/VerificationBadge.astro";
+import PanelGrid from "../comic/PanelGrid.astro";
+import NarrationCaption from "../comic/NarrationCaption.astro";
+import Folio from "../comic/Folio.astro";
+import ProfileSave from "./ProfileSave.astro";
+interface Props {
+  character: DatabaseCharacter;
+}
+const { character: c } = Astro.props;
+const paragraphs =
+  c.description?.overview.split(/\n\s*\n/).filter(Boolean) ?? [];
+---
+
+<BaseLayout
+  title={c.name}
+  description={
+    c.description?.pitch ??
+    `Publication references and copyright screening for ${c.name}.`
+  }
+  noindex={c.fixture}
+>
+  <main class="site-container database-profile">
+    {c.fixture && (
+      <Panel tone="yellow">
+        <p>
+          <strong>Synthetic fixture preview.</strong> This invented record tests
+          the layout and rules engine. It is not a historical character or a
+          rights finding.
+        </p>
+      </Panel>
+    )}
+    <PanelGrid layout="splash">
+      <Panel>
+        <NarrationCaption>
+          Character dossier · Database edition
+        </NarrationCaption>
+        <h1>{c.name}</h1>
+        <p class="deck">{c.description?.pitch ?? NOT_ESTABLISHED}</p>
+        <ProfileSave slug={c.slug} name={c.name} />
+        <dl>
+          <div>
+            <dt>Country of origin</dt>
+            <dd>
+              {c.originCountry ? countryName(c.originCountry) : NOT_ESTABLISHED}
+            </dd>
+          </div>
+          <div>
+            <dt>First-appearance reference</dt>
+            <dd>{firstIssueLabel(c)}</dd>
+          </div>
+          <div>
+            <dt>Aliases</dt>
+            <dd>{c.aliases.join(" · ") || NOT_ESTABLISHED}</dd>
+          </div>
+        </dl>
+      </Panel>
+      <ArtworkPending />
+      <Panel>
+        <VerificationBadge
+          screen={c.verification}
+          firstAppearanceLabel={firstIssueLabel(c)}
+        />
+      </Panel>
+    </PanelGrid>
+    <PanelGrid>
+      <section aria-labelledby="overview-title">
+        <Panel>
+          <NarrationCaption as="h2" id="overview-title">
+            Historical overview
+          </NarrationCaption>
+          {paragraphs.length ? (
+            paragraphs.map((p) => <p>{p}</p>)
+          ) : (
+            <p>{NOT_ESTABLISHED}</p>
+          )}
+          {c.description?.generatedAt && (
+            <p class="record-note">
+              Description grounding snapshot:{" "}
+              <time datetime={c.description.generatedAt}>
+                {c.description.generatedAt.slice(0, 10)}
+              </time>
+              .
+            </p>
+          )}
+        </Panel>
+      </section>
+      <section aria-labelledby="publication-title">
+        <Panel>
+          <NarrationCaption as="h2" id="publication-title">
+            Publication reference
+          </NarrationCaption>
+          <h3>{firstIssueLabel(c)}</h3>
+          <dl>
+            <div>
+              <dt>Publisher</dt>
+              <dd>{c.debut?.publisher ?? NOT_ESTABLISHED}</dd>
+            </div>
+            <div>
+              <dt>Cover date</dt>
+              <dd>{c.debut?.coverDate ?? NOT_ESTABLISHED}</dd>
+            </div>
+            <div>
+              <dt>On-sale date</dt>
+              <dd>{c.debut?.onSaleDate ?? NOT_ESTABLISHED}</dd>
+            </div>
+            <div>
+              <dt>GCD key date (sorting reference)</dt>
+              <dd>{c.debut?.keyDate ?? NOT_ESTABLISHED}</dd>
+            </div>
+            <div>
+              <dt>Date precision</dt>
+              <dd>{c.debut?.datePrecision ?? NOT_ESTABLISHED}</dd>
+            </div>
+          </dl>
+          <h3>Indexed first-issue story credits</h3>
+          <p>
+            Story contributor credits do not by themselves establish who created
+            the character.
+          </p>
+          {c.creators.length ? (
+            <ul>
+              {c.creators.map((credit) => (
+                <li>
+                  {credit.name} · {credit.role}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p>{NOT_ESTABLISHED}</p>
+          )}
+        </Panel>
+      </section>
+    </PanelGrid>
+    <section id="rights" aria-labelledby="verification-title">
+      <Panel>
+        <NarrationCaption as="h2" id="verification-title">
+          Verification evidence
+        </NarrationCaption>
+        <VerificationBadge
+          screen={c.verification}
+          firstAppearanceLabel={firstIssueLabel(c)}
+        />
+        <p>
+          These rules describe US copyright in the character as first published.
+          Trademarks, later versions and individual assets need separate
+          research. This is not legal advice.
+        </p>
+      </Panel>
+    </section>
+    <section aria-labelledby="sources-title">
+      <Panel>
+        <NarrationCaption as="h2" id="sources-title">
+          Sources and field provenance
+        </NarrationCaption>
+        {c.fixture ? (
+          <p>Synthetic fixture inputs, not GCD or Wikidata research.</p>
+        ) : (
+          <p>
+            Data credit:{" "}
+            <a href="https://www.comics.org/">Grand Comics Database</a> (CC
+            BY-SA 4.0) and <a href="https://www.wikidata.org/">Wikidata</a>{" "}
+            (CC0). Database shared under{" "}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+              CC BY-SA 4.0
+            </a>
+            .
+          </p>
+        )}
+        {c.provenance.length ? (
+          <ul class="provenance">
+            {c.provenance.map((p) => (
+              <li>
+                <strong>
+                  {p.entity}.{p.field}
+                </strong>
+                : {p.sourceName} · record {p.sourceRecordId ?? NOT_ESTABLISHED}{" "}
+                · retrieved {p.retrievedAt}. <a href={p.sourceUrl}>Source</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>
+            {c.fixture
+              ? "Fixture data has no historical provenance."
+              : "Field provenance: Not established."}
+          </p>
+        )}
+      </Panel>
+    </section>
+    <Folio
+      title={c.name}
+      section="Character dossier"
+      next={{ href: "/characters", label: "Explore the roster" }}
+    />
+  </main>
+</BaseLayout>
+<style>
+  .database-profile {
+    padding-block: 2.5rem;
+  }
+  .database-profile :global(.panel-grid),
+  section {
+    margin-block: 2rem;
+  }
+  h1 {
+    font: clamp(3rem, 7vw, 5.5rem)/1.05 var(--font-display);
+    margin-block: 1rem;
+    overflow-wrap: anywhere;
+  }
+  h3 {
+    font: 700 1.4rem/1.3 var(--font-lettering);
+    margin-block: 1.5rem 0.75rem;
+  }
+  .deck {
+    font-size: 1.15rem;
+  }
+  p + p,
+  dl,
+  ul {
+    margin-top: 1rem;
+  }
+  dl {
+    display: grid;
+    gap: 1rem;
+  }
+  dt {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  dd,
+  .provenance {
+    overflow-wrap: anywhere;
+  }
+  ul {
+    padding-left: 1.5rem;
+  }
+  .provenance {
+    display: grid;
+    gap: 1rem;
+  }
+  a {
+    text-decoration: underline;
+  }
+  .record-note {
+    font-family: var(--font-lettering);
+  }
+</style>
