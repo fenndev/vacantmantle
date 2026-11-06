@@ -1,0 +1,221 @@
+---
+import ReadingLayout from "../../layouts/ReadingLayout.astro";
+import Panel from "../../components/ui/Panel.astro";
+import Caption from "../../components/ui/Caption.astro";
+import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
+import { getSourceMap, getCharacterBundle } from "../../lib/content";
+import {
+  EVIDENCE_ROLE_LABELS,
+  formatPartialDate,
+  sourceAnchor,
+} from "../../lib/format";
+const sources = await getSourceMap();
+const woman = await getCharacterBundle("woman-in-red");
+const terror = await getCharacterBundle("black-terror");
+const ogon = await getCharacterBundle("ogon-bat");
+const refs = [
+  "usco-circular-14",
+  "usco-circular-22",
+  "usco-circular-38b",
+  "ndl-copyright",
+  "dc-database-peggy-allen-earth-abc",
+  "cbp-thrilling-comics-2",
+  "gcd-black-terror-exciting",
+  "commons-exciting-comics-9-cover",
+  "eidolon-station-ogon-bat",
+].map((id) => sources.get(id)!);
+---
+
+<ReadingLayout
+  title="Public domain: follow the work"
+  description="A character's age is a starting question. Keep the work, version, territory and asset in view."
+  eyebrow="Practical guide · Rights research"
+>
+  <SpeechBalloon>Which work? Which version? Where?</SpeechBalloon>
+  <p>
+    This guide is not legal advice. Vacant Mantle's research statuses describe
+    evidence, not permission or a guarantee. None clears a character worldwide.
+  </p>
+  <nav aria-label="In this guide">
+    <ul>
+      <li>
+        <a href="#work">Name the work</a>
+      </li>
+      <li>
+        <a href="#version">Separate versions</a>
+      </li>
+      <li>
+        <a href="#territory">Research each territory</a>
+      </li>
+      <li>
+        <a href="#method">Build an evidence trail</a>
+      </li>
+      <li>
+        <a href="#sources">Reference leads</a>
+      </li>
+    </ul>
+  </nav>
+  <section id="work">
+    <Panel>
+      <Caption>First panel · Start with an artifact</Caption>
+      <h2>A character name is not an edition.</h2>
+      <p>
+        Begin by identifying the publication or other artifact you want to use:
+        title, issue, contribution, date and the particular copy you inspected.
+        An archive entry can point you toward it. It does not substitute for
+        examining the work and its notices. The Copyright Office's investigation
+        guidance describes that kind of records-based research.{" "}
+        <a href="#source-usco-circular-22">[S14]</a>
+      </p>
+      <p>
+        In our pilot record, {terror.character.data.name}'s debut display is{" "}
+        {terror.character.data.debutDisplay}. The publication notes retain a
+        January/May disagreement. Do not quietly replace that uncertainty with a
+        precise month or confuse a cover date with an on-sale date.{" "}
+        <a href="#source-gcd-black-terror-exciting">[S7]</a>
+      </p>
+      <p>
+        The Commons cover record reports someone else's nonrenewal search
+        assertion. Our assessment still has independent evidence pending. A
+        claim about one cover is not a conclusion about every story,
+        contribution or later appearance.{" "}
+        <a href="#source-commons-exciting-comics-9-cover">[S8]</a>
+      </p>
+    </Panel>
+  </section>
+  <section id="version">
+    <Panel>
+      <Caption>Second panel · Keep the layers apart</Caption>
+      <h2>Underlying material and new expression</h2>
+      <p>
+        The Copyright Office's derivative-work guidance explains that protection
+        for new authorship does not extend to underlying public domain material.
+        That reference is a reason to identify the layers carefully, not a
+        finding that a particular character or edition is available.{" "}
+        <a href="#source-usco-circular-14">[S15]</a>
+      </p>
+      <p>
+        Our {woman.character.data.name} record separates the original from a
+        later Earth-ABC research lead. Secondary references describe
+        ruby-granted flight and energy blasts for that later version; those
+        powers are not the Golden Age profile's original trait inventory. The
+        original story still needs inspection.{" "}
+        <a href="#source-dc-database-peggy-allen-earth-abc">[S5]</a>{" "}
+        <a href="#source-cbp-thrilling-comics-2">[S3]</a>
+      </p>
+      <p>
+        For your own project, keep a list of what comes from the identified
+        source work and what you add. Research modern covers, introductions,
+        translations and redesigns separately. A character-level assessment does
+        not license any of those assets.
+      </p>
+    </Panel>
+  </section>
+  <section id="territory">
+    <Panel>
+      <Caption>Third panel · Place matters</Caption>
+      <h2>Origin country is not assessment territory.</h2>
+      <p>
+        {ogon.character.data.name} is our open international case. Its Japan and
+        United States assessments both remain research pending. The exact first
+        material and publication year are unresolved; there is no reusable
+        source-work finding here.{" "}
+        <a href="#source-eidolon-station-ogon-bat">[S11]</a>
+      </p>
+      <p>
+        The National Diet Library's guidance describes Japan's
+        copyright-duration framework. Separately, the U.S. Copyright Office's
+        URAA circular describes restoration of certain foreign copyrights in the
+        United States. Neither source specifically clears Ōgon Bat. Do not
+        transfer a conclusion from one territory to another, or assume foreign
+        origin settles the U.S. question.{" "}
+        <a href="#source-ndl-copyright">[S12]</a>{" "}
+        <a href="#source-usco-circular-38b">[S13]</a>
+      </p>
+    </Panel>
+  </section>
+  <section id="method">
+    <Panel>
+      <Caption>Fourth panel · Record what you did</Caption>
+      <h2>A useful research trail</h2>
+      <ol>
+        <li>
+          Identify the exact work and version; preserve a bibliographic record
+          and any date disagreement.
+        </li>
+        <li>
+          Obtain and inspect the relevant material. Record notices, contributors
+          and page locators without guessing missing facts.
+        </li>
+        <li>
+          Define the intended territory. Use the appropriate official guidance
+          and records; record searches, dates, queries and identifiers.
+        </li>
+        <li>
+          Separate a source you inspected from a listing you read and a lead you
+          have not examined. Keep limitations beside the claim.
+        </li>
+        <li>
+          Assess assets individually. Retain originals and document any crop,
+          cleanup or other transformation.
+        </li>
+        <li>
+          Keep copyright evidence separate from branding and trademark research.
+          Leave unresolved questions visible and seek qualified advice when you
+          need a decision.
+        </li>
+      </ol>
+      <p>
+        This workflow follows the research approach described by the Copyright
+        Office's investigation circular, alongside our evidence policy. It is
+        not a substitute for the underlying records.{" "}
+        <a href="#source-usco-circular-22">[S14]</a>
+      </p>
+    </Panel>
+  </section>
+  <section id="sources">
+    <h2>Reference leads and their limits</h2>
+    <ol>
+      {refs.map((s) => (
+        <li id={sourceAnchor(s.id)}>
+          <a href={s.url}>
+            {s.label} · {s.title}
+          </a>
+          <p>
+            {s.organization} · {EVIDENCE_ROLE_LABELS[s.evidenceRole]} · Access
+            date:{" "}
+            <time datetime={s.accessDate}>
+              {formatPartialDate(s.accessDate)}
+            </time>
+          </p>
+          <p>{s.limitations}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <p>
+    <a href="/guides/trademarks">
+      Continue with branding research in Trademark Minefield →
+    </a>
+  </p>
+</ReadingLayout>
+<style>
+  h2 {
+    font: 2.25rem/1.15 var(--font-display);
+  }
+  section {
+    scroll-margin-top: 1rem;
+    margin-block: 2rem;
+  }
+  nav a,
+  #sources a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  #sources li {
+    border-top: 2px solid var(--color-ink);
+    padding-top: 1rem;
+    scroll-margin-top: 1rem;
+  }
+</style>
