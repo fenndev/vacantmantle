@@ -1,0 +1,40 @@
+---
+interface Props {
+  text: string;
+  decorative?: boolean;
+}
+const { text, decorative = false } = Astro.props;
+---
+
+<svg
+  viewBox="0 0 320 180"
+  class="burst"
+  role={decorative ? undefined : "img"}
+  aria-label={decorative ? undefined : text}
+  aria-hidden={decorative ? "true" : undefined}
+  focusable="false"
+>
+  <polygon points="160,10 185,35 225,8 226,43 291,29 266,65 310,84 277,104 305,145 248,135 246,171 201,148 173,173 144,149 96,174 98,138 25,153 51,115 10,96 45,75 21,33 84,49 89,14 127,39" />
+  <text x="160" y="105" text-anchor="middle">
+    {text}
+  </text>
+</svg>
+<style>
+  .burst {
+    display: block;
+    width: min(100%, 20rem);
+    height: auto;
+    overflow: visible;
+  }
+  polygon {
+    fill: var(--color-yellow);
+    stroke: var(--color-ink);
+    stroke-width: 4;
+    stroke-linejoin: round;
+  }
+  text {
+    fill: var(--color-ink);
+    font: 36px var(--font-display);
+    letter-spacing: 0.02em;
+  }
+</style>
