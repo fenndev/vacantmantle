@@ -1,6 +1,6 @@
 # Roadmap — first release
 
-Each work package (WP) is one PR. Issues mirror this file; keep both in sync when a WP merges.
+Each work package (WP) is one PR. Issues mirror this file (WP-NN is issue #NN, e.g. WP-03 → #3); keep both in sync when a WP merges.
 
 ```
 WP-00 foundation ─┬─► WP-01 design system ─┬─► WP-03 roster ──┬─► WP-05 home ───┐
