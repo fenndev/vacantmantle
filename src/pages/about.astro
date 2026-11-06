@@ -1,0 +1,296 @@
+---
+import ReadingLayout from "../layouts/ReadingLayout.astro";
+import Panel from "../components/ui/Panel.astro";
+import Caption from "../components/ui/Caption.astro";
+import SpeechBalloon from "../components/ui/SpeechBalloon.astro";
+import StatusBadge from "../components/ui/StatusBadge.astro";
+import { getVisibleCharacters, getContentGraph } from "../lib/content";
+import {
+  countryName,
+  formatPartialDate,
+  EVIDENCE_ROLE_LABELS,
+} from "../lib/format";
+import type { RightsStatus } from "../schemas";
+const characters = await getVisibleCharacters();
+const graph = await getContentGraph();
+const statuses: { status: RightsStatus; description: string }[] = [
+  {
+    status: "research-pending",
+    description:
+      "We have not established a source work or a basis for a conclusion. Treat the position as unknown.",
+  },
+  {
+    status: "archive-supported",
+    description:
+      "An archive or bibliographic record points to an early publication that may be in the public domain in the assessed territory. The material and copyright records have not been independently examined.",
+  },
+  {
+    status: "evidence-reviewed",
+    description:
+      "We obtained the source material, recorded its notices and contributors, and documented a copyright or renewal search with its scope and results. This requires at least one source whose material was inspected.",
+  },
+  {
+    status: "disputed",
+    description:
+      "Credible evidence points in different directions. The assessment explains the conflict instead of picking a convenient answer.",
+  },
+];
+---
+
+<ReadingLayout
+  title="About & methodology"
+  description="Forgotten heroes. New stories. A creator's archive that keeps the evidence and the open questions in view."
+  eyebrow="Behind the archive · Our method"
+>
+  <SpeechBalloon>Curiosity first. Evidence beside it.</SpeechBalloon>
+  <section aria-labelledby="purpose">
+    <Panel>
+      <Caption>Our purpose</Caption>
+      <h2 id="purpose">A starting point for your next story.</h2>
+      <p>
+        Vacant Mantle helps independent comic creators, writers, artists, game
+        developers and history enthusiasts discover characters and explore new
+        adaptations. The attraction is the creative possibility; the research
+        record tells you what still needs work.
+      </p>
+      <p>
+        Our scope includes superheroes, costumed mystery characters, villains
+        and direct superhero precursors worldwide, including closely related
+        media. This is not a general mythology or literary-character
+        encyclopedia.
+      </p>
+      <p>
+        We are an independent project, not affiliated with the original
+        publishers or later rights holders. This site is not legal advice and
+        does not provide clearance verdicts.
+      </p>
+    </Panel>
+  </section>
+  <section aria-labelledby="method">
+    <Panel>
+      <Caption>How we work</Caption>
+      <h2 id="method">Keep the trail beside the claim.</h2>
+      <p>
+        We separate characters, publications, rights assessments, assets,
+        sources and later revivals. A claim should point to its source; a
+        missing fact stays “Not established”. We do not fill gaps with a
+        plausible story.
+      </p>
+      <p>
+        Every assessment names one subject, one territory and a scope. Country
+        of origin does not establish where a work is available. An assessment of
+        a character does not clear every appearance, translation, later version
+        or asset.
+      </p>
+      <p>
+        Publication dates retain their precision. Cover dates and on-sale dates
+        are different fields, and disagreements remain in the notes. Read the
+        scope and unresolved questions before using a record.
+      </p>
+    </Panel>
+  </section>
+  <section aria-labelledby="statuses">
+    <h2 id="statuses">What the four statuses mean</h2>
+    <p>
+      These are definitions of research states, not assessments of this page.
+      None is a guarantee.
+    </p>
+    <dl class="status-definitions">
+      {statuses.map(({ status, description }) => (
+        <div>
+          <dt>
+            <StatusBadge status={status} />
+          </dt>
+          <dd>{description}</dd>
+        </div>
+      ))}
+    </dl>
+    <p>
+      Upgrades require inspected sources, a documented search scope and results,
+      and an updated review date. Only the human owner approves upgrades. A
+      label never replaces the evidence behind it.
+    </p>
+  </section>
+  <section aria-labelledby="sources">
+    <Panel>
+      <Caption>Reading the references</Caption>
+      <h2 id="sources">A lead is not an inspected artifact.</h2>
+      <dl>
+        <div>
+          <dt>{EVIDENCE_ROLE_LABELS.inspected}</dt>
+          <dd>
+            The cited material itself was examined, such as the comic pages or
+            an official circular.
+          </dd>
+        </div>
+        <div>
+          <dt>{EVIDENCE_ROLE_LABELS["metadata-only"]}</dt>
+          <dd>
+            Only a listing, index or file record was examined. It can establish
+            what the listing says, without showing that the story panels were
+            inspected.
+          </dd>
+        </div>
+        <div>
+          <dt>{EVIDENCE_ROLE_LABELS["discovery-lead"]}</dt>
+          <dd>
+            A pointer for further research. Claims relying only on a lead are
+            described as what the reference says, not as independently verified
+            facts.
+          </dd>
+        </div>
+      </dl>
+      <p>
+        Each source entry records its role, access date and limitations. A
+        famous archive, a modern publisher or an official institution is not a
+        character-specific clearance just because we link to it.
+      </p>
+    </Panel>
+  </section>
+  <section aria-labelledby="boundaries">
+    <Panel>
+      <Caption>Keep the boundaries visible</Caption>
+      <h2 id="boundaries">New stories and historical evidence</h2>
+      <p>
+        Adaptation ideas are new Vacant Mantle proposals, visually separated
+        from historical facts. They are not original canon. Original editorial
+        worksheets use CC BY 4.0; that licence does not cover historical
+        sources, characters, art or later versions.
+      </p>
+      <p>
+        Historical scans and cutouts need their own asset-level assessment
+        before download is enabled. Originals must be preserved and
+        transformations such as cropping or recolouring recorded. An enlarged
+        image does not become a high-resolution original. Where art is missing,
+        we show “Artwork pending”.
+      </p>
+      <p>
+        Trademark research has not been performed for the pilot records. It is
+        tracked separately from copyright evidence, with territory,
+        goods/services, queries, dates and record identifiers if a search is
+        later documented. Modern publishing activity does not establish
+        trademark ownership.
+      </p>
+    </Panel>
+  </section>
+  <section aria-labelledby="corrections">
+    <Panel>
+      <Caption>Help improve the record</Caption>
+      <h2 id="corrections">Corrections need a trail, too.</h2>
+      <p>
+        Use the repository's Research correction issue template to identify the
+        record, explain the concern and link evidence. Include the work or
+        version, relevant territory and page locators when available. A pointer
+        is useful even when the answer is still uncertain; label it as a lead.
+      </p>
+      <p>
+        Corrections are reviewed and made through pull requests. A corrected
+        record gets an updated review date. Reports do not automatically upgrade
+        a rights assessment.
+      </p>
+      <p>
+        <a href="https://github.com/fenndev/vacantmantle/issues">
+          Repository issues and research corrections →
+        </a>
+      </p>
+    </Panel>
+  </section>
+  <section aria-labelledby="reviews">
+    <h2 id="reviews">Read the dates with the scope.</h2>
+    <p>
+      These dates come from the current records. A character's editorial review
+      date, a source's access date and an assessment's review date describe
+      different activities; none implies a new legal search.
+    </p>
+    <h3>Character records last reviewed</h3>
+    <ul class="review-list">
+      {characters.map((c) => (
+        <li>
+          <div class="record-review">
+            <strong>{c.data.name}</strong>
+            <span>
+              Editorial review:{" "}
+              <time datetime={c.data.reviewedAt}>
+                {formatPartialDate(c.data.reviewedAt)}
+              </time>
+            </span>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <h3>Rights assessment dates</h3>
+    <ul class="assessment-dates">
+      {graph.rights
+        .filter(
+          (r) =>
+            r.subjectType === "character" &&
+            characters.some((c) => c.id === r.subjectId),
+        )
+        .map((r) => (
+          <li>
+            <strong>
+              {graph.characters.get(r.subjectId)!.data.name} ·{" "}
+              {countryName(r.territory)}
+            </strong>
+            <span>
+              Assessed{" "}
+              <time datetime={r.assessedAt}>
+                {formatPartialDate(r.assessedAt)}
+              </time>
+              ; reviewed{" "}
+              <time datetime={r.reviewedAt}>
+                {formatPartialDate(r.reviewedAt)}
+              </time>
+              .
+            </span>
+          </li>
+        ))}
+    </ul>
+  </section>
+</ReadingLayout>
+<style>
+  section {
+    margin-block: 2rem;
+  }
+  h2 {
+    font: 2.25rem/1.15 var(--font-display);
+  }
+  .status-definitions {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .status-definitions > div {
+    padding: 1rem;
+    border: 3px solid var(--color-ink);
+    background: var(--color-paper);
+    box-shadow: var(--shadow-panel-sm);
+  }
+  dt {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  dd {
+    margin-top: 0.5rem;
+  }
+  dl > div + div {
+    margin-top: 1rem;
+  }
+  .review-list,
+  .assessment-dates {
+    list-style: none;
+    padding-left: 0;
+  }
+  .review-list li,
+  .assessment-dates li {
+    border-top: 2px solid var(--color-ink);
+    padding-block: 0.75rem;
+  }
+  .record-review {
+    display: grid;
+    gap: 0.25rem;
+    min-height: 44px;
+  }
+  .assessment-dates li {
+    display: grid;
+    gap: 0.25rem;
+  }
+</style>
