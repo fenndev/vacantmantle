@@ -1,0 +1,30 @@
+---
+import CoverCard from "../cover/CoverCard.astro";
+import type { RosterEntry } from "../../lib/roster";
+interface Props {
+  entries: RosterEntry[];
+}
+const { entries } = Astro.props;
+---
+
+<ul class="related-covers">
+  {entries.map((entry) => (
+    <li>
+      <CoverCard entry={entry} heading="h3" />
+    </li>
+  ))}
+</ul>
+<style>
+  .related-covers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+  }
+  @media (max-width: 47rem) {
+    .related-covers {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

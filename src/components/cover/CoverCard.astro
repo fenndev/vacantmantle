@@ -1,0 +1,167 @@
+---
+import Panel from "../ui/Panel.astro";
+import Caption from "../ui/Caption.astro";
+import StatusBadge from "../ui/StatusBadge.astro";
+import ArtworkPending from "../ui/ArtworkPending.astro";
+import { countryName, NOT_ESTABLISHED } from "../../lib/format";
+import type { RosterEntry } from "../../lib/roster";
+interface Props {
+  entry: RosterEntry;
+  heading?: "h2" | "h3";
+}
+const { entry, heading: Heading = "h2" } = Astro.props;
+const titleId = `cover-${entry.slug}`;
+---
+
+<a
+  href={`/characters/${entry.slug}`}
+  class="cover-card"
+  aria-labelledby={titleId}
+>
+  <article>
+    <Panel>
+      {entry.researchCase && (
+        <div class="research-banner">
+          <Caption>International research desk</Caption>
+        </div>
+      )}
+      <header class="cover-header">
+        <Heading id={titleId}>{entry.name}</Heading>
+        <dl class="cover-box">
+          <div>
+            <dt>Origin</dt>
+            <dd>
+              {entry.originCountry
+                ? countryName(entry.originCountry)
+                : NOT_ESTABLISHED}
+            </dd>
+          </div>
+          <div>
+            <dt>Debut</dt>
+            <dd>{entry.debutLabel ?? NOT_ESTABLISHED}</dd>
+          </div>
+        </dl>
+      </header>
+      <div class="archetype">
+        <Caption>
+          {entry.archetypes.map((a) => a.replaceAll("-", " ")).join(" · ") ||
+            NOT_ESTABLISHED}
+        </Caption>
+      </div>
+      <div class="cover-art">
+        <ArtworkPending />
+      </div>
+      <div class="cover-copy">
+        {entry.aliases.length > 0 && (
+          <p class="aliases">Also known as: {entry.aliases.join(" · ")}</p>
+        )}
+        <p>{entry.summary}</p>
+        <div class="assessment-captions">
+          <p class="assessment-heading">Rights assessments by territory</p>
+          {entry.assessments.length > 0 ? (
+            entry.assessments.map((a) => (
+              <p class="assessment">
+                <span>{countryName(a.territory)}</span>
+                <StatusBadge status={a.status} />
+              </p>
+            ))
+          ) : (
+            <p>{NOT_ESTABLISHED}</p>
+          )}
+        </div>
+        <p class="cover-action">
+          Open the dossier <span aria-hidden="true">→</span>
+        </p>
+      </div>
+    </Panel>
+  </article>
+</a>
+<style>
+  .cover-card {
+    display: block;
+    color: var(--color-ink);
+    text-decoration: none;
+    height: 100%;
+  }
+  article {
+    height: 100%;
+  }
+  article :global(.comic-panel) {
+    height: calc(100% - 6px);
+    padding: 3px;
+  }
+  .cover-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(5.5rem, 7rem);
+    align-items: start;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: var(--color-yellow);
+    border-bottom: 3px solid var(--color-ink);
+  }
+  h2,
+  h3 {
+    font: clamp(2rem, 4vw, 3.25rem)/1.05 var(--font-display);
+    letter-spacing: 0.025em;
+    overflow-wrap: anywhere;
+  }
+  .cover-card:hover :is(h2, h3) {
+    text-decoration: underline;
+  }
+  .cover-box {
+    border: 2px solid var(--color-ink);
+    background: var(--color-paper);
+    padding: 0.5rem;
+    font: 700 0.875rem/1.4 var(--font-lettering);
+  }
+  .cover-box div + div {
+    border-top: 1px solid var(--color-ink);
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+  }
+  dt {
+    font-weight: 400;
+  }
+  .archetype {
+    padding: 0.75rem 1.25rem;
+    background: var(--color-paper);
+  }
+  .cover-art :global(.artwork-pending) {
+    min-height: 13rem;
+    border-inline: 0;
+  }
+  .cover-copy {
+    padding: 1.25rem;
+  }
+  .aliases {
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+  }
+  .assessment-captions {
+    display: grid;
+    gap: 0.75rem;
+    border-top: 2px solid var(--color-ink);
+    padding-top: 1rem;
+    margin-top: 1rem;
+  }
+  .assessment-heading {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  .assessment {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .cover-action {
+    font: 700 1.1rem/1.5 var(--font-lettering);
+    margin-top: 1.25rem;
+    text-decoration: underline;
+  }
+  .research-banner {
+    padding: 0.75rem 1.25rem;
+    background: var(--color-paper);
+    border-bottom: 3px solid var(--color-ink);
+  }
+</style>

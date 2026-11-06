@@ -8,8 +8,13 @@ import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
 import StatusBadge from "../../components/ui/StatusBadge.astro";
 import ProfileSection from "../../components/profile/ProfileSection.astro";
 import CitationLinks from "../../components/profile/CitationLinks.astro";
+import RelatedCharacters from "../../components/profile/RelatedCharacters.astro";
 import SourceList from "../../components/profile/SourceList.astro";
-import { getCharacterBundle, getVisibleCharacters } from "../../lib/content";
+import {
+  buildRosterIndex,
+  getCharacterBundle,
+  getVisibleCharacters,
+} from "../../lib/content";
 import {
   countryName,
   formatPartialDate,
@@ -24,6 +29,10 @@ const bundle = await getCharacterBundle(Astro.params.slug!);
 const { character, debut, rights, revivals, related, sources, sourceList } =
   bundle;
 const d = character.data;
+const relatedSlugs = new Set(related.map((c) => c.id));
+const relatedEntries = (await buildRosterIndex()).filter((e) =>
+  relatedSlugs.has(e.slug),
+);
 const { Content } = await render(character);
 const sections = [
   ["overview", "Historical overview", true],
@@ -359,18 +368,8 @@ const sections = [
       </ProfileSection>
     )}
     {related.length > 0 && (
-      <ProfileSection id="related" title="Related characters">
-        <ul class="related-list">
-          {related.map((c) => (
-            <li>
-              <a href={`/characters/${c.id}`}>
-                <strong>{c.data.name}</strong>
-                <span>{c.data.shortPitch}</span>
-                <span aria-hidden="true">Read the dossier →</span>
-              </a>
-            </li>
-          ))}
-        </ul>
+      <ProfileSection id="related" title="Related characters" prose={false}>
+        <RelatedCharacters entries={relatedEntries} />
       </ProfileSection>
     )}
   </main>
@@ -446,17 +445,6 @@ const sections = [
     border-top: 3px solid var(--color-ink);
     margin-top: 2rem;
     padding-top: 0.5rem;
-  }
-  .related-list {
-    list-style: none;
-    padding-left: 0;
-  }
-  .related-list a {
-    display: grid;
-    gap: 0.5rem;
-    border: 2px solid var(--color-ink);
-    padding: 1rem;
-    background: var(--color-paper);
   }
   @media (max-width: 47rem) {
     .profile-intro {
