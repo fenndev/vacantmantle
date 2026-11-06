@@ -1,0 +1,33 @@
+---
+import type { Asset } from "../../schemas";
+import ArchivalArt from "../ui/ArchivalArt.astro";
+import ArtworkPending from "../ui/ArtworkPending.astro";
+interface Props {
+  assets: Asset[];
+  characterId: string;
+  kind?: "panel" | "cover";
+  part?: "full" | "image" | "caption";
+  loading?: "eager" | "lazy";
+}
+const {
+  assets,
+  characterId,
+  kind = "panel",
+  part = "full",
+  loading = "lazy",
+} = Astro.props;
+const webp = assets.find((a) => a.id === `${characterId}-${kind}-webp`);
+const jpeg = assets.find((a) => a.id === `${characterId}-${kind}-jpg`);
+---
+
+{webp && jpeg ? (
+  <ArchivalArt
+    asset={webp}
+    fallback={jpeg}
+    rightsHref={`/characters/${characterId}#rights`}
+    part={part}
+    loading={loading}
+  />
+) : kind === "panel" && part !== "caption" ? (
+  <ArtworkPending />
+) : null}

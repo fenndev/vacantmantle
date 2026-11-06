@@ -1,0 +1,83 @@
+---
+import type { Asset } from "../../schemas";
+import provenance from "../../../public/art/provenance.json";
+interface Props {
+  asset: Asset;
+  fallback: Asset;
+  rightsHref: string;
+  loading?: "eager" | "lazy";
+  /** Cards keep the caption outside their single dossier link. */
+  part?: "full" | "image" | "caption";
+}
+const {
+  asset,
+  fallback,
+  rightsHref,
+  loading = "lazy",
+  part = "full",
+} = Astro.props;
+const record = provenance.derivatives.find((d) => d.assetId === asset.id);
+if (
+  !record ||
+  !asset.localPath ||
+  !fallback.localPath ||
+  !asset.pixelDimensions ||
+  fallback.pixelDimensions?.width !== asset.pixelDimensions.width ||
+  fallback.pixelDimensions?.height !== asset.pixelDimensions.height
+)
+  throw new Error(`Incomplete archival art pair: ${asset.id}`);
+const { width, height } = asset.pixelDimensions;
+---
+
+<div class="archival-art">
+  {part !== "caption" && (
+    <picture style={`max-width: ${width}px`}>
+      <source srcset={asset.localPath} type="image/webp" />
+      <img
+        src={fallback.localPath}
+        width={width}
+        height={height}
+        alt={record.alt}
+        loading={loading}
+        decoding="async"
+      />
+    </picture>
+  )}
+  {part !== "image" && (
+    <p class="archival-caption">
+      {record.publicationTitle} · {record.pageLocator}. Archival scan via
+      Internet Archive. <a href={record.sourceUrl}>Source scan</a> ·{" "}
+      <a href={rightsHref}>Rights research</a>. Display does not grant reuse
+      rights.
+    </p>
+  )}
+</div>
+<style>
+  .archival-art {
+    min-width: 0;
+    background: var(--color-paper);
+  }
+  picture {
+    display: block;
+    width: 100%;
+    margin-inline: auto;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .archival-caption a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  .archival-caption {
+    padding: 0.75rem;
+    font: 400 1rem/1.5 var(--font-lettering);
+    overflow-wrap: anywhere;
+    border: 2px solid var(--color-ink);
+  }
+</style>

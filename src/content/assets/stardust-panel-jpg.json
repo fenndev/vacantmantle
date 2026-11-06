@@ -1,0 +1,23 @@
+{
+  "id": "stardust-panel-jpg",
+  "characterId": "stardust",
+  "assetType": "cutout",
+  "title": "Stardust in a blue-gray suit and broad yellow belt stands over two frightened men after the light disappears.",
+  "localPath": "/art/stardust-panel-jpg.jpg",
+  "fileType": "image/jpeg",
+  "creator": "Fletcher Hanks (printed byline on Fantastic_01_16.jpg)",
+  "originalEditorial": false,
+  "sourcePublicationId": "fantastic-comics-1",
+  "pageLocator": "Fantastic_01_18.jpg, printed page 18, panel 4 (middle left)",
+  "pixelDimensions": {
+    "width": 513,
+    "height": 360
+  },
+  "transformations": [
+    "Crop: x=30, y=427, width=513, height=360 pixels from 865 x 1194 original.",
+    "Resize: 513 x 360 to 513 x 360 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+    "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+  ],
+  "rightsBasis": "Display derivative of WP-18 original from ia-fantastic-01-63. Internet Archive's Public Domain Mark is an uploader assertion, not an independent rights finding. No asset-level rights assessment or renewal/trademark search; character status does not clear this asset. Downloads disabled.",
+  "downloadEnabled": false
+}
