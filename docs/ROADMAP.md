@@ -27,7 +27,7 @@ Two tracks. **Track A** launches the pilot site, done well. **Track B** builds t
 
 | WP  | Title                                                     | Owner  | Depends on | Issue | Status  |
 | --- | --------------------------------------------------------- | ------ | ---------- | ----- | ------- |
-| 34  | Woman in Red: inspect the 1967 renewal entry, page-cite   | claude | —          | #65   | ready   |
+| 34  | Woman in Red: inspect the 1967 renewal entry, page-cite   | claude | —          | #65   | merged  |
 | 35  | Choose 2–3 additional pilots with clean renewal records   | claude | —          | #66   | ready   |
 | 36  | Research and write the new pilot characters               | codex  | 35         | #67   | blocked |
 | 37  | Real verification badges for the pilot characters         | claude | 34         | #68   | ready   |
@@ -37,16 +37,18 @@ Two tracks. **Track A** launches the pilot site, done well. **Track B** builds t
 
 Design: `docs/decisions/0002-automated-database-pipeline.md`. Rights badges: `docs/VERIFICATION_STANDARD.md`.
 
-| WP  | Title                                                        | Owner  | Depends on | Issue | Status  |
-| --- | ------------------------------------------------------------ | ------ | ---------- | ----- | ------- |
-| 23  | Database schema and rights-screening rules engine            | claude | ADR 0002   | #45   | merged  |
-| 24  | GCD ingest                                                   | codex  | 23         | #46   | merged  |
-| 25  | Renewal records ingest, matcher, coverage map                | codex  | 23         | #47   | merged  |
-| 30  | Site from the database, verification badges                  | codex  | 23         | #52   | merged  |
-| 33  | GCD data: dump from a release asset, budgeted API top-ups    | codex  | 24         | #62   | ready   |
-| 38  | Penn periodical renewal inventory ingest                     | codex  | 23         | #63   | ready   |
-| 39  | CCE periodical renewals from IA scans (column-aware OCR)     | codex  | 25         | #64   | ready   |
-| 40  | Wire Penn and CCE renewals into matcher, coverage and screen | claude | 38, 39     | #69   | blocked |
+| WP  | Title                                                        | Owner  | Depends on | Issue | Status |
+| --- | ------------------------------------------------------------ | ------ | ---------- | ----- | ------ |
+| 23  | Database schema and rights-screening rules engine            | claude | ADR 0002   | #45   | merged |
+| 24  | GCD ingest                                                   | codex  | 23         | #46   | merged |
+| 25  | Renewal records ingest, matcher, coverage map                | codex  | 23         | #47   | merged |
+| 30  | Site from the database, verification badges                  | codex  | 23         | #52   | merged |
+| 33  | GCD data: dump from a release asset, budgeted API top-ups    | codex  | 24         | #62   | merged |
+| 38  | Penn periodical renewal inventory ingest                     | codex  | 23         | #63   | merged |
+| 39  | CCE periodical renewals from IA scans (column-aware OCR)     | codex  | 25         | #64   | merged |
+| 40  | Wire Penn and CCE renewals into matcher, coverage and screen | claude | 38, 39     | #69   | ready  |
+| 41  | GCD API cursor and staging tables (schema)                   | claude | 33         | #74   | ready  |
+| 42  | Raise CCE OCR acceptance before human review                 | codex  | 39         | #75   | ready  |
 
 ### Parked until after launch (`status:parked`)
 
