@@ -19,36 +19,42 @@ The pilot built and proved the design, evidence vocabulary and agent workflow on
 
 In review as Phase 1 completions, feeding the Phase 2 editorial override layer: #33 → PR #42 (page-cited evidence for Stardust and Black Terror) and #32 → PR #44 (archival art for the same two). Superseded by Phase 2 and closed: #34 (renewal-search fields → WP-23/25) and #43 (manual scan acquisition; may return for gap-filling).
 
-## Phase 2: automated database (current)
+## Current plan (owner decision, 2026-11-06)
 
-Design: `docs/decisions/0002-automated-database-pipeline.md`. Rights badges: `docs/VERIFICATION_STANDARD.md`. Scope of the first wave: every character first appearing in a US comic published in or before 1963.
+Two tracks. **Track A** launches the pilot site, done well. **Track B** builds the scaling pipeline alongside it and does not block launch.
 
-```
-WP-23 schema + screen ─┬─► WP-24 GCD ─┬─► WP-26 Wikidata ─┐
-                       │              ├─► WP-27 IA scans ─┼─► WP-29 assembly + QA ─► WP-32 scheduled releases
-                       │              └─► WP-28 descriptions┘
-                       ├─► WP-25 renewals ─────────────────┘
-                       └─► WP-30 site from DB ─► WP-31 roster/search at scale
-```
+### Track A: pilot launch
 
-| WP  | Title                                                | Owner  | Depends on | Issue | Status  |
-| --- | ---------------------------------------------------- | ------ | ---------- | ----- | ------- |
-| 23  | Database schema and rights-screening rules engine    | claude | ADR 0002   | #45   | merged  |
-| 24  | GCD ingest (US ≤ 1963)                               | codex  | 23         | #46   | ready   |
-| 25  | Renewal records ingest, matcher, coverage map        | codex  | 23         | #47   | ready   |
-| 26  | Wikidata enrichment and It's Complicated signals     | codex  | 23, 24     | #48   | blocked |
-| 27  | Internet Archive scan matching and cover derivatives | codex  | 23, 24     | #49   | blocked |
-| 28  | Descriptions: facts text + agent-session prose cache | codex  | 23, 24     | #50   | blocked |
-| 29  | Pipeline assembly, first full run, QA report         | claude | 24–28      | #51   | blocked |
-| 30  | Site from the database, verification badges          | codex  | 23         | #52   | ready   |
-| 31  | Roster and search at scale                           | codex  | 30         | #53   | blocked |
-| 32  | Scheduled pipeline workflow and data releases        | codex  | 29         | #54   | blocked |
-| 10  | QA, README, handoff                                  | claude | 29–32      | #10   | blocked |
+| WP  | Title                                                     | Owner  | Depends on | Issue | Status  |
+| --- | --------------------------------------------------------- | ------ | ---------- | ----- | ------- |
+| 34  | Woman in Red: inspect the 1967 renewal entry, page-cite   | claude | —          | #65   | ready   |
+| 35  | Choose 2–3 additional pilots with clean renewal records   | claude | —          | #66   | ready   |
+| 36  | Research and write the new pilot characters               | codex  | 35         | #67   | blocked |
+| 37  | Real verification badges for the pilot characters         | claude | 34         | #68   | ready   |
+| 10  | Pilot launch: QA, README, licence, deploy to GitHub Pages | claude | 34–37      | #10   | blocked |
 
-WP-24/25 and WP-30 can run in parallel once WP-23 merges.
+### Track B: scaling pipeline
+
+Design: `docs/decisions/0002-automated-database-pipeline.md`. Rights badges: `docs/VERIFICATION_STANDARD.md`.
+
+| WP  | Title                                                        | Owner  | Depends on | Issue | Status  |
+| --- | ------------------------------------------------------------ | ------ | ---------- | ----- | ------- |
+| 23  | Database schema and rights-screening rules engine            | claude | ADR 0002   | #45   | merged  |
+| 24  | GCD ingest                                                   | codex  | 23         | #46   | merged  |
+| 25  | Renewal records ingest, matcher, coverage map                | codex  | 23         | #47   | merged  |
+| 30  | Site from the database, verification badges                  | codex  | 23         | #52   | merged  |
+| 33  | GCD data: dump from a release asset, budgeted API top-ups    | codex  | 24         | #62   | ready   |
+| 38  | Penn periodical renewal inventory ingest                     | codex  | 23         | #63   | ready   |
+| 39  | CCE periodical renewals from IA scans (column-aware OCR)     | codex  | 25         | #64   | ready   |
+| 40  | Wire Penn and CCE renewals into matcher, coverage and screen | claude | 38, 39     | #69   | blocked |
+
+### Parked until after launch (`status:parked`)
+
+#48 Wikidata signals (WP-26) · #49 IA scan matching at scale (WP-27) · #50 descriptions (WP-28) · #51 first full run (WP-29) · #53 roster at scale (WP-31) · #54 scheduled releases (WP-32) · #59 renewal coverage follow-up · community contributions (not yet an issue) · first appearances from 1950 on and renewals filed from 1978 on.
 
 ### Owner prerequisites
 
-- Repository secrets: `GCD_USERNAME`, `GCD_PASSWORD` (free GCD account). ✅ Added. No model API key is needed (descriptions: facts text plus agent-session prose).
-- Confirm the site-code licence (proposed: MIT). The data is CC BY-SA 4.0 and the editorial prose CC BY 4.0.
-- Optional: the `scans-v1` release (#35).
+- Repository secrets `GCD_USERNAME`, `GCD_PASSWORD`. ✅ Added.
+- One manual GCD dump download for #62.
+- Confirm the site-code licence (proposed: MIT) and the host (proposed: GitHub Pages) before WP-10.
+- Pick the new pilots from the WP-35 shortlist.
