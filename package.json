@@ -15,7 +15,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "verify": "npm run format:check && npm run check && npm run test && npm run build",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "pipeline:fixture": "node pipeline/fixtures/fixture.ts pipeline/fixtures/fixture.sqlite"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

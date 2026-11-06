@@ -11,3 +11,6 @@ test-results/
 playwright-report/
 # Internet Archive originals and local verification manifests; never commit scans.
 .scans/
+# Generated fixture and pipeline databases
+*.sqlite
+*.sqlite-journal
