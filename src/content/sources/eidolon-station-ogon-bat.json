@@ -1,0 +1,12 @@
+{
+  "id": "eidolon-station-ogon-bat",
+  "label": "S11",
+  "title": "Ōgon Bat",
+  "organization": "Eidolon Station",
+  "url": "https://eidolonstation.com/eidolon_posts/ogon-bat/",
+  "sourceType": "secondary-reference",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": ["A 1931 debut date", "Chronology of later versions"],
+  "limitations": "Secondary chronology. Its 1931 date conflicts with other references, illustrating an unresolved dating problem."
+}

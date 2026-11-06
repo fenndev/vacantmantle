@@ -1,0 +1,12 @@
+{
+  "id": "cbp-thrilling-comics-2",
+  "label": "S3",
+  "title": "Thrilling Comics #2",
+  "organization": "Comic Book Plus",
+  "url": "https://comicbookplus.com/?dlid=85325",
+  "sourceType": "archive-listing",
+  "evidenceRole": "metadata-only",
+  "accessDate": "2026-11-06",
+  "supportsClaims": ["March 1940 cover date", "Eight-page Woman in Red story"],
+  "limitations": "Archive listing accessed; story panels not independently analyzed."
+}

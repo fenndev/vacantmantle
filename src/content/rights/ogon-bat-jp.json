@@ -1,0 +1,18 @@
+{
+  "id": "ogon-bat-jp",
+  "subjectType": "character",
+  "subjectId": "ogon-bat",
+  "territory": "JP",
+  "status": "research-pending",
+  "scope": "Early Ōgon Bat kamishibai material in Japan. Excludes later manga, film and animation.",
+  "rationale": "No reusable source work has been established. The authorship and death dates relevant to Japan's term rules have not been researched.",
+  "evidenceIds": ["ndl-copyright", "commons-ogon-bat-category"],
+  "unresolvedQuestions": [
+    "Which card set is the first material?",
+    "Who are the authors of record, and when did they die?",
+    "How do Japanese term rules apply to kamishibai of this period?"
+  ],
+  "assessedAt": "2026-11-06",
+  "reviewedAt": "2026-11-06",
+  "trademarkSearchStatus": "not-researched"
+}

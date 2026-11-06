@@ -1,0 +1,14 @@
+{
+  "id": "usco-circular-22",
+  "label": "S14",
+  "title": "Circular 22: How to Investigate the Copyright Status of a Work",
+  "organization": "U.S. Copyright Office",
+  "url": "https://www.copyright.gov/circs/circ22.pdf",
+  "sourceType": "primary-legal-guidance",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "Research methodology: inspect works, notices, catalogs and records rather than relying on age alone"
+  ],
+  "limitations": "General methodology guidance."
+}

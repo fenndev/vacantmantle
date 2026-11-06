@@ -1,0 +1,13 @@
+{
+  "id": "fantastic-comics-1",
+  "title": "Fantastic Comics",
+  "issue": "1",
+  "publisher": "Fox Publications",
+  "medium": "comic-book",
+  "coverDate": "1939-12",
+  "datePrecision": "month",
+  "displayYear": 1939,
+  "originalLanguage": "en",
+  "sourceIds": ["cbp-fantastic-comics-1"],
+  "bibliographicNotes": "December 1939 is the cover date. On-sale date not established."
+}

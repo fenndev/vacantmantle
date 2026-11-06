@@ -1,0 +1,18 @@
+{
+  "id": "stardust-us",
+  "subjectType": "character",
+  "subjectId": "stardust",
+  "territory": "US",
+  "status": "archive-supported",
+  "scope": "The Stardust character as he appears in Fox-published stories beginning with Fantastic Comics #1. Excludes modern collections, their introductions and packaging, and any downloadable art.",
+  "rationale": "An archive listing identifies the debut issue. No independent copyright renewal search has been conducted, and the story pages have not been examined page by page.",
+  "evidenceIds": ["cbp-fantastic-comics-1", "usco-circular-22"],
+  "unresolvedQuestions": [
+    "Independent renewal search not performed.",
+    "Page-specific references for abilities and visual traits not established.",
+    "Archival art source and rights basis not established."
+  ],
+  "assessedAt": "2026-11-06",
+  "reviewedAt": "2026-11-06",
+  "trademarkSearchStatus": "not-researched"
+}

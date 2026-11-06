@@ -1,0 +1,15 @@
+{
+  "id": "cbp-fantastic-comics-1",
+  "label": "S1",
+  "title": "Fantastic Comics #1",
+  "organization": "Comic Book Plus",
+  "url": "https://comicbookplus.com/?dlid=30182",
+  "sourceType": "archive-listing",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "Debut publication of Stardust",
+    "Six-page Stardust feature titled “The Arrival of Stardust”"
+  ],
+  "limitations": "Indexed archive metadata only; direct retrieval was blocked during the November 2026 research pass. Story panels not inspected."
+}

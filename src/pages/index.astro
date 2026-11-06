@@ -1,0 +1,28 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+// Foundation placeholder. Replaced by the homepage work package (see docs/ROADMAP.md).
+const characters = await getCollection(
+  "characters",
+  (c) => c.data.editorialState !== "draft",
+);
+---
+
+<BaseLayout
+  title="Vacant Mantle"
+  description="Forgotten heroes. New stories. A research-first archive of public domain superheroes for creators."
+>
+  <main class="mx-auto max-w-3xl p-6">
+    <h1 class="font-display text-6xl tracking-wide">Vacant Mantle</h1>
+    <p class="mt-4 text-lg">Forgotten heroes. New stories.</p>
+    <p class="mt-2">
+      Under construction. {characters.length} character records.
+    </p>
+    <ul class="mt-4 list-disc pl-6">
+      {characters.map((c) => (
+        <li>{c.data.name}</li>
+      ))}
+    </ul>
+  </main>
+</BaseLayout>

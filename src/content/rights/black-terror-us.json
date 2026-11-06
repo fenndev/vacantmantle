@@ -1,0 +1,24 @@
+{
+  "id": "black-terror-us",
+  "subjectType": "character",
+  "subjectId": "black-terror",
+  "territory": "US",
+  "status": "archive-supported",
+  "scope": "The Black Terror as published beginning in Exciting Comics #9. Excludes Dynamite's Black Terror: Dark Years and any other modern material, including covers.",
+  "rationale": "An archive index lists the debut feature. A Wikimedia Commons record asserts that no renewal was found for the cover; that is a third-party assertion about the cover only, and the underlying records have not been independently checked.",
+  "evidenceIds": [
+    "cbp-exciting-comics-9",
+    "gcd-black-terror-exciting",
+    "commons-exciting-comics-9-cover",
+    "usco-circular-22",
+    "usco-circular-14"
+  ],
+  "unresolvedQuestions": [
+    "Cover month disputed (January vs. May 1941).",
+    "Independent renewal search not performed.",
+    "Story-specific details of the origin and powers not checked against the original issue."
+  ],
+  "assessedAt": "2026-11-06",
+  "reviewedAt": "2026-11-06",
+  "trademarkSearchStatus": "not-researched"
+}

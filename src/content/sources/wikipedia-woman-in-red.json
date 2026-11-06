@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-woman-in-red",
+  "label": "S4",
+  "title": "Woman in Red (comics)",
+  "organization": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Woman_in_Red_(comics)",
+  "sourceType": "secondary-reference",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "Peggy Allen identity",
+    "Policewoman occupation",
+    "Original incarnation described as having no superpowers"
+  ],
+  "limitations": "Secondary overview. Original panels still require review. Do not copy prose."
+}

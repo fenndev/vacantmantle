@@ -1,0 +1,12 @@
+{
+  "id": "ndl-copyright",
+  "label": "S12",
+  "title": "Copyright information",
+  "organization": "National Diet Library, Japan",
+  "url": "https://www.ndl.go.jp/en/copy/copyright",
+  "sourceType": "primary-legal-guidance",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": ["Framework for copyright duration in Japan"],
+  "limitations": "Institutional guidance about terms in general. Not a determination about any character."
+}

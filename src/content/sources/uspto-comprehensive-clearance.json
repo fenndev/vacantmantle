@@ -1,0 +1,14 @@
+{
+  "id": "uspto-comprehensive-clearance",
+  "label": "S16",
+  "title": "Comprehensive clearance search for similar trademarks",
+  "organization": "U.S. Patent and Trademark Office",
+  "url": "https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks",
+  "sourceType": "primary-legal-guidance",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "A federal search alone is incomplete; state records and common-law use also matter"
+  ],
+  "limitations": "General guidance; no search was performed for any Vacant Mantle record."
+}

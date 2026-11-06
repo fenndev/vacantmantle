@@ -1,0 +1,18 @@
+{
+  "id": "woman-in-red-us",
+  "subjectType": "character",
+  "subjectId": "woman-in-red",
+  "territory": "US",
+  "status": "archive-supported",
+  "scope": "The Golden Age Woman in Red as published beginning in Thrilling Comics #2. Excludes later versions, including the Earth-ABC version and its ruby-granted powers.",
+  "rationale": "An accessible archive listing records the issue date and story. Independent renewal evidence is pending, and the story panels have not been analyzed.",
+  "evidenceIds": ["cbp-thrilling-comics-2", "usco-circular-22"],
+  "unresolvedQuestions": [
+    "Independent renewal search not performed.",
+    "Comparison with modern versions pending source review.",
+    "Motives, equipment and departmental relationship not yet verified against the original story."
+  ],
+  "assessedAt": "2026-11-06",
+  "reviewedAt": "2026-11-06",
+  "trademarkSearchStatus": "not-researched"
+}

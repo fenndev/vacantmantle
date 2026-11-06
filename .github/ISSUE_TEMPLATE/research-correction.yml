@@ -1,0 +1,25 @@
+name: Research correction
+description: Report a factual, bibliographic or rights-related error in a record.
+title: "content: "
+labels: ["research"]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: File path or page URL, e.g. src/content/characters/stardust.md
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim that is wrong or unsupported
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links or citations. Say whether you inspected the material itself or only a listing.
+    validations:
+      required: true

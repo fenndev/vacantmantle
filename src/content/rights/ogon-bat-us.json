@@ -1,0 +1,18 @@
+{
+  "id": "ogon-bat-us",
+  "subjectType": "character",
+  "subjectId": "ogon-bat",
+  "territory": "US",
+  "status": "research-pending",
+  "scope": "Early Ōgon Bat kamishibai material, as assessed in the United States. Excludes later manga, film and animation.",
+  "rationale": "The publication year (1930 vs. 1931) is unresolved and URAA restoration of foreign works has not been analyzed.",
+  "evidenceIds": ["usco-circular-38b", "eidolon-station-ogon-bat"],
+  "unresolvedQuestions": [
+    "Exact publication year.",
+    "Whether URAA restoration applies.",
+    "Whether the material was published in a sense relevant to U.S. law."
+  ],
+  "assessedAt": "2026-11-06",
+  "reviewedAt": "2026-11-06",
+  "trademarkSearchStatus": "not-researched"
+}

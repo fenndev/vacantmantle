@@ -1,0 +1,14 @@
+{
+  "id": "dc-database-peggy-allen-earth-abc",
+  "label": "S5",
+  "title": "Peggy Allen (Earth-ABC)",
+  "organization": "DC Database (Fandom)",
+  "url": "https://dc.fandom.com/wiki/Peggy_Allen_(Earth-ABC)",
+  "sourceType": "fan-wiki",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "A later version with a ruby granting flight and energy blasts"
+  ],
+  "limitations": "Fan wiki describing a later version only. Not a verified inventory of where those elements first appeared. Never merge into the Golden Age profile."
+}
