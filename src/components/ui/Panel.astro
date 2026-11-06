@@ -1,0 +1,21 @@
+---
+interface Props {
+  angled?: boolean;
+  tone?: "paper" | "yellow" | "blue" | "ink";
+  class?: string;
+}
+const { angled = false, tone = "paper", class: className } = Astro.props;
+---
+
+<div
+  class:list={[
+    "comic-panel",
+    `tone-${tone}`,
+    { "is-angled": angled },
+    className,
+  ]}
+>
+  <div class="panel-content">
+    <slot />
+  </div>
+</div>

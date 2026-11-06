@@ -1,0 +1,20 @@
+---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+
+<a
+  class:list={["wordmark", { compact }]}
+  href="/"
+  aria-label="Vacant Mantle — home"
+>
+  <span class="wordmark-vacant">Vacant</span>
+  <span class="wordmark-mantle">
+    Mantle
+    <span class="wordmark-dot" aria-hidden="true">
+      •
+    </span>
+  </span>
+</a>

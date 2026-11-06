@@ -1,0 +1,46 @@
+---
+import Wordmark from "./Wordmark.astro";
+const links = [
+  ["/characters", "The roster"],
+  ["/toolkits", "Creator toolkits"],
+  ["/guides/trademarks", "Trademark guide"],
+  ["/guides/public-domain", "Public domain guide"],
+  ["/about", "About & methodology"],
+];
+const current = Astro.url.pathname.replace(/\/$/, "") || "/";
+---
+
+<a class="skip-link" href="#main-content">
+  Skip to content
+</a>
+<header class="site-header">
+  <div class="masthead site-container">
+    <Wordmark />
+    <p class="masthead-note">
+      Forgotten heroes.
+      <br />
+      <strong>New stories.</strong>
+    </p>
+  </div>
+  <div class="nav-strip">
+    <nav class="desktop-nav site-container" aria-label="Main navigation">
+      {links.map(([href, label]) => (
+        <a href={href} aria-current={current === href ? "page" : undefined}>
+          {label}
+        </a>
+      ))}
+    </nav>
+    <details class="mobile-nav site-container">
+      <summary>
+        Explore Vacant Mantle <span aria-hidden="true">＋</span>
+      </summary>
+      <nav aria-label="Main navigation">
+        {links.map(([href, label]) => (
+          <a href={href} aria-current={current === href ? "page" : undefined}>
+            {label}
+          </a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>

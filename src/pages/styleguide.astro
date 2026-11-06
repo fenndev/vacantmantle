@@ -1,0 +1,176 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Panel from "../components/ui/Panel.astro";
+import Caption from "../components/ui/Caption.astro";
+import SpeechBalloon from "../components/ui/SpeechBalloon.astro";
+import Button from "../components/ui/Button.astro";
+import ButtonLink from "../components/ui/ButtonLink.astro";
+import StatusBadge from "../components/ui/StatusBadge.astro";
+import ArtworkPending from "../components/ui/ArtworkPending.astro";
+import Halftone from "../components/ui/Halftone.astro";
+const statuses = [
+  "research-pending",
+  "archive-supported",
+  "evidence-reviewed",
+  "disputed",
+] as const;
+---
+
+<BaseLayout
+  title="Design system"
+  description="The visual vocabulary of Vacant Mantle. An internal component reference."
+  noindex
+>
+  <main class="site-container styleguide">
+    <header class="guide-intro">
+      <Caption>Behind the panels · Design reference</Caption>
+      <h1>Paper. Ink. Possibility.</h1>
+      <p>
+        A comic magazine vocabulary for stories worth rediscovering. Components
+        below are design samples, not character assessments.
+      </p>
+    </header>
+    <section aria-labelledby="panels">
+      <h2 id="panels">01 / Panels & captions</h2>
+      <div class="sample-grid">
+        <Panel>
+          <Caption>Paper panel</Caption>
+          <h3>A place for a new story.</h3>
+          <p>
+            Heavy borders. Crisp shadows. A clean surface for the details that
+            matter.
+          </p>
+        </Panel>
+        <Panel tone="yellow" angled>
+          <Caption>Angled decoration</Caption>
+          <h3>Fresh angles. Upright text.</h3>
+          <p>A shaped frame adds energy while keeping reading order clear.</p>
+        </Panel>
+        <Panel tone="blue">
+          <h3>A blue interlude</h3>
+          <p>Paper text keeps this saturated panel readable.</p>
+        </Panel>
+        <Panel tone="ink">
+          <h3>From the archive</h3>
+          <p>The same vocabulary in ink, for moments that need emphasis.</p>
+        </Panel>
+      </div>
+    </section>
+    <section aria-labelledby="controls">
+      <h2 id="controls">02 / Actions & conversation</h2>
+      <div class="action-row">
+        <ButtonLink href="#artwork">
+          See the artwork fallback <span aria-hidden="true">↓</span>
+        </ButtonLink>
+        <ButtonLink href="#reading" variant="secondary">
+          Visit the reading room
+        </ButtonLink>
+      </div>
+      <form action="/styleguide" method="get" class="action-row">
+        <Button type="submit">Reload this reference</Button>
+        <Button disabled>Unavailable action</Button>
+      </form>
+      <SpeechBalloon>What story could you tell next?</SpeechBalloon>
+    </section>
+    <section aria-labelledby="statuses">
+      <h2 id="statuses">03 / Research status</h2>
+      <div class="action-row">
+        {statuses.map((status) => (
+          <StatusBadge status={status} />
+        ))}
+      </div>
+      <p>
+        Every badge names its status. No status is a guarantee; each assessment
+        has a subject, scope and territory.
+      </p>
+    </section>
+    <section aria-labelledby="artwork" class="sample-grid">
+      <div>
+        <h2 id="artwork">04 / The honest fallback</h2>
+        <ArtworkPending />
+      </div>
+      <div>
+        <h2>05 / Decorative halftone</h2>
+        <Halftone />
+        <p>
+          Dots belong in decorative margins. Long text gets a clean paper
+          surface.
+        </p>
+      </div>
+    </section>
+    <section aria-labelledby="reading" class="reading-sheet">
+      <header class="reading-header">
+        <Caption>The reading room</Caption>
+        <h2 id="reading">Space for the small print.</h2>
+        <p class="reading-deck">
+          A sample of the typography shared by ReadingLayout.
+        </p>
+      </header>
+      <div class="reading-copy">
+        <p>
+          A good research page gives each idea room. Paragraphs stay on a clean
+          surface, with a comfortable measure and a steady rhythm.
+        </p>
+        <h3>Follow the evidence</h3>
+        <p>
+          A source, its scope and the questions still open should be easy to
+          distinguish. <a href="/about">Read the methodology</a> for the
+          project's evidence policy.
+        </p>
+        <ul>
+          <li>Keep historical facts separate from new proposals.</li>
+          <li>Make uncertainty visible in ordinary language.</li>
+        </ul>
+        <blockquote>
+          Start with a question. Leave room for a better answer.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+  .styleguide {
+    padding-top: 3rem;
+  }
+  .guide-intro {
+    max-width: 48rem;
+    margin-bottom: 3rem;
+  }
+  h1 {
+    font: clamp(3rem, 8vw, 6rem)/1 var(--font-display);
+    margin-block: 1.25rem;
+  }
+  h2 {
+    font: 2rem/1.15 var(--font-display);
+    letter-spacing: 0.025em;
+    margin-bottom: 1.25rem;
+  }
+  h3 {
+    font: 2rem/1.15 var(--font-display);
+    margin-block: 1rem;
+  }
+  section {
+    margin-block: 3rem;
+    scroll-margin-top: 1rem;
+  }
+  .sample-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  .reading-sheet {
+    margin-top: 4rem;
+  }
+  @media (max-width: 47rem) {
+    .sample-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
