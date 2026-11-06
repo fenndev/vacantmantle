@@ -17,7 +17,7 @@ WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run
 | --- | --------------------------------------------- | ------ | ---------- | ------- |
 | 00  | Foundation: tooling, schemas, seed data, docs | claude | —          | merged  |
 | 01  | Design system and site shell                  | codex  | 00         | ready   |
-| 02  | Data access layer and roster filter logic     | claude | 00         | ready   |
+| 02  | Data access layer and roster filter logic     | claude | 00         | merged  |
 | 03  | Roster page and search island                 | codex  | 01, 02     | blocked |
 | 04  | Character profile pages                       | codex  | 01, 02     | blocked |
 | 05  | Homepage                                      | codex  | 03, 04     | blocked |
