@@ -1,0 +1,44 @@
+---
+interface Props {
+  layout?: "two-up" | "three-up" | "wide-plus-two" | "splash";
+  class?: string;
+}
+const { layout = "two-up", class: className } = Astro.props;
+---
+
+<div class:list={["panel-grid", `layout-${layout}`, className]}>
+  <slot />
+</div>
+<style>
+  .panel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.25rem, 3vw, 2rem);
+    align-items: stretch;
+  }
+  .panel-grid > :global(*) {
+    min-width: 0;
+  }
+  .layout-three-up,
+  .layout-splash {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .layout-wide-plus-two > :global(:first-child) {
+    grid-column: 1 / -1;
+  }
+  .layout-splash > :global(:first-child) {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  @media (max-width: 47rem) {
+    .panel-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .panel-grid > :global(*),
+    .layout-wide-plus-two > :global(:first-child),
+    .layout-splash > :global(:first-child) {
+      grid-column: auto;
+      grid-row: auto;
+    }
+  }
+</style>
