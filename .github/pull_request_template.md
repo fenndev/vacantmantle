@@ -17,7 +17,7 @@ Closes #
 
 - [ ] Targets `main` and is up to date with it
 
-- [ ] `npm run verify` passes locally (format, check, test, build)
+- [ ] `npm run verify` and `npm run test:e2e` pass locally (format, check, test, build, browser smoke tests)
 - [ ] New logic has focused tests (filters, gating, query state, missing records…)
 - [ ] Checked at 375px and 1280px wide; no horizontal scroll
 - [ ] Keyboard-only pass: visible focus, logical order
