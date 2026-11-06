@@ -57,3 +57,20 @@ Note: `location` is not available during server rendering. Initialise the island
 - Roster order: principal entries, then research cases; alphabetical ignoring a leading "The".
 - Decades come from the debut publication's `displayYear`; entries without one never match a decade filter.
 - `parseRosterQuery` drops unknown or invalid values instead of throwing.
+
+## Database edition (WP-30)
+
+`src/loaders/database.ts` reads SQLite into `databaseCharacters` once per content sync with `node:sqlite`. `src/lib/database.ts` validates the page contract; it never writes badges. Only stored, screened listed tiers are accepted. No screen, not-public, and fixture rows are excluded from release builds.
+
+- `getDatabaseCharacters()` / `getDatabaseCharacter(slug)` expose the imported dossier and stored rule inputs, dates and provenance.
+- `buildRosterIndex()` combines imported records and the pilot. Exact slug matches receive editorial fields individually; screened-out identities cannot be relisted by an override; editorial text wins and computed verification stays unchanged. No fuzzy identity matching is performed. Pilots retain their Markdown and detailed research sections.
+- `getCharacterBundle()` / `getVisibleCharacters()` continue to serve the hand-written editorial collection. The character route uses the combined roster for static paths and chooses the editorial or database profile.
+- `getVerificationStandard()` supplies the Markdown standard to `/verification`.
+
+Production: provide the latest data-release SQLite file at `data/vacantmantle.sqlite` or set `VACANTMANTLE_DB=/absolute/path/vacantmantle.sqlite`. A missing explicit path fails the build; this loader makes no remote requests. Release downloading/orchestration belongs to WP-29.
+
+Local/CI preview: `VACANTMANTLE_FIXTURE=1 npm run verify` then `npm run test:e2e`. The existing `npm run pipeline:fixture` can create the fixture file first; if absent, preview creates it. Synthetic records are visibly labelled, carry noindex, and are excluded from the sitemap. Without the preview flag, they are excluded from the collection entirely. CI explicitly enables preview; deployment must use the release DB without that flag.
+
+The loader reads records in one snapshot; no per-page DB connections. Browser tests sample character routes deterministically and retain every non-character route and the four editorial pilots. The full build still generates every listed character page. Sharded roster search is WP-31; this change retains the compact existing index contract.
+
+The existing roster status control filters pilot rights assessments only; four-tier database filtering and sharded search are WP-31. Database cards show their computed badge and deciding reason.

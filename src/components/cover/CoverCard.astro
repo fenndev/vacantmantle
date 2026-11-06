@@ -1,4 +1,5 @@
 ---
+import VerificationBadge from "../ui/VerificationBadge.astro";
 import Panel from "../ui/Panel.astro";
 import Caption from "../ui/Caption.astro";
 import StatusBadge from "../ui/StatusBadge.astro";
@@ -58,19 +59,31 @@ const titleId = `cover-${entry.slug}`;
           <p class="aliases">Also known as: {entry.aliases.join(" · ")}</p>
         )}
         <p>{entry.summary}</p>
-        <div class="assessment-captions">
-          <p class="assessment-heading">Rights assessments by territory</p>
-          {entry.assessments.length > 0 ? (
-            entry.assessments.map((a) => (
-              <p class="assessment">
-                <span>{countryName(a.territory)}</span>
-                <StatusBadge status={a.status} />
-              </p>
-            ))
-          ) : (
-            <p>{NOT_ESTABLISHED}</p>
-          )}
-        </div>
+        {entry.fixture && (
+          <p class="fixture-note">Synthetic fixture · layout preview only</p>
+        )}
+        {entry.verification && (
+          <VerificationBadge
+            screen={entry.verification}
+            compact
+            firstAppearanceLabel={entry.firstAppearanceLabel}
+          />
+        )}
+        {!entry.verification && (
+          <div class="assessment-captions">
+            <p class="assessment-heading">Rights assessments by territory</p>
+            {entry.assessments.length > 0 ? (
+              entry.assessments.map((a) => (
+                <p class="assessment">
+                  <span>{countryName(a.territory)}</span>
+                  <StatusBadge status={a.status} />
+                </p>
+              ))
+            ) : (
+              <p>{NOT_ESTABLISHED}</p>
+            )}
+          </div>
+        )}
         <p class="cover-action">
           Open the dossier <span aria-hidden="true">→</span>
         </p>

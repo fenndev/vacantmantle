@@ -3,6 +3,7 @@
  * so they run in the Svelte island, at build time and in Vitest alike.
  */
 import type { Archetype, EditorialState, RightsStatus } from "../schemas";
+import type { VerificationScreen } from "./database";
 
 export const ARCHETYPES = [
   "cosmic",
@@ -33,6 +34,9 @@ export interface TerritoryStatus {
 /** Small, serializable record passed to the roster island. No long-form text. */
 export interface RosterEntry {
   slug: string;
+  verification?: VerificationScreen;
+  firstAppearanceLabel?: string;
+  fixture?: boolean;
   name: string;
   /** Aliases and civilian name, for search and display. */
   aliases: string[];
