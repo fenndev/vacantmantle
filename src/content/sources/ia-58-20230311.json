@@ -2,15 +2,16 @@
   "id": "ia-58-20230311",
   "label": "S17",
   "title": "Internet Archive item: Exciting Comics 09 (1941)",
-  "organization": "Internet Archive (uploader-supplied item metadata)",
+  "organization": "Internet Archive (digitized issue; uploader-supplied item metadata)",
   "url": "https://archive.org/details/58_20230311",
   "sourceType": "archive-listing",
-  "evidenceRole": "metadata-only",
+  "evidenceRole": "inspected",
   "accessDate": "2026-11-06",
   "supportsClaims": [
     "Item identifier 58_20230311; title Exciting Comics 09 (1941); date field 1941; creator field Standard/Better/Nedor; uploader licenseurl https://creativecommons.org/publicdomain/mark/1.0/.",
     "Ingest completed at 2026-11-06T14:41:30.766Z: 69 eligible source:original image files verified against metadata MD5 and byte counts. The count includes the item's original thumbnail; it is not a story-page count.",
-    "Cover file 01.jpg: 397507 bytes; MD5 3a83b7d53ef82a100640d6e93e181796; SHA-256 b222b82dcd71e31be40f2e152f80e8f66cc08306725cb854f4f7403a03185bba; measured JPEG dimensions 800 x 1141 pixels. No transformations."
+    "Cover file 01.jpg: 397507 bytes; MD5 3a83b7d53ef82a100640d6e93e181796; SHA-256 b222b82dcd71e31be40f2e152f80e8f66cc08306725cb854f4f7403a03185bba; measured JPEG dimensions 800 x 1141 pixels. No transformations.",
+    "Visually inspected 03.jpg\u201317.jpg (15 story pages); indicia on 02.jpg, bottom strip. Page/panel evidence, printed credits and notice transcription are recorded in docs/research/exciting-comics-9.md. Only these pages and the identified covers were inspected for this research; no claim of a whole-issue reading."
   ],
-  "limitations": "The Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/) is the uploader's third-party assertion, not a Vacant Mantle rights finding. This record covers item metadata, checksum verification and JPEG header dimensions; the debut story and indicia have not been read for page-level claims. No independent renewal or trademark search was performed. Existing character assessment black-terror-us remains archive-supported and does not clear this scan or later versions. Originals and the complete local MANIFEST.json remain outside Git under .scans/58_20230311/."
+  "limitations": "The Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/) is the uploader's third-party assertion, not a Vacant Mantle rights finding. Inspection supports only the page-specific narrative, visual and bibliographic observations documented in the research note. Printed notices are transcriptions, not evidence of renewal or current rights. No independent renewal or trademark search was performed. Existing character assessment black-terror-us remains archive-supported and does not clear this scan or later versions. Originals and the complete local MANIFEST.json remain outside Git under .scans/58_20230311/."
 }
