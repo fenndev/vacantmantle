@@ -1,5 +1,7 @@
 # Evidence policy
 
+> **Phase 2 note (2026-11-06):** public rights badges for database characters are defined by `docs/VERIFICATION_STANDARD.md` and computed by `pipeline/screen/`. The statuses below still apply to the hand-written pilot records (the editorial override layer). The provenance principles (no guessed facts, sources beside claims, assets assessed separately) apply to everything, including pipeline output.
+
 This is the editorial contract for every record on Vacant Mantle. The `/about` page presents a reader-facing version of it. Nothing on the site is legal advice or a clearance.
 
 ## Rights assessment statuses
