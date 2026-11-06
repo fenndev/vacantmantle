@@ -4,7 +4,7 @@ Instructions for any coding agent (Codex, Claude, others) working in this reposi
 
 ## What this is
 
-A static, content-first website for discovering and adapting public domain superhero characters, with transparent rights research. The full product brief is `docs/brief/BUILD_BRIEF.md` — it is the requirements document. When this file and the brief disagree on process, this file wins; on product requirements, the brief wins.
+A static website backed by an automated database of public domain superheroes, villains and other costumed characters (Phase 2: every US comics character first appearing in or before 1963), with rule-based rights badges and archival images. Architecture: `docs/decisions/0002-automated-database-pipeline.md`. Badges: `docs/VERIFICATION_STANDARD.md`. The full product brief is `docs/brief/BUILD_BRIEF.md` — it is the requirements document. When this file and the brief disagree on process, this file wins; on product requirements, the brief wins.
 
 ## Team and roles
 
@@ -31,9 +31,9 @@ CI (`.github/workflows/ci.yml`) runs the same steps. A red PR is not reviewable.
 
 ## Stack (fixed — do not change without an ADR in `docs/decisions/`)
 
-Astro 7 (static output) · Svelte 5 islands via `@astrojs/svelte` · TypeScript (strictest) · Tailwind CSS 4 via `@tailwindcss/vite` · Vitest. Go + SQLite only for future dynamic features (none exist yet).
+Astro 7 (static output) · Svelte 5 islands via `@astrojs/svelte` · TypeScript (strictest) · Tailwind CSS 4 via `@tailwindcss/vite` · Vitest. Data pipeline: Node/TypeScript in `pipeline/` producing a build-time SQLite database via `node:sqlite` (ADR 0002). Go is reserved for future runtime APIs (none exist yet).
 
-Never add: React, SvelteKit, Next.js, an SSR adapter, a Node production server, component libraries, animation libraries, CSS-in-JS, an ORM, a database for build-time content, analytics, or placeholder API/auth code. New runtime dependencies need a one-line justification in the PR.
+Never add: React, SvelteKit, Next.js, an SSR adapter, a Node production server, component libraries, animation libraries, CSS-in-JS, an ORM, a runtime database server, analytics, or placeholder API/auth code. New runtime dependencies need a one-line justification in the PR.
 
 ## Layout
 
@@ -45,6 +45,7 @@ src/
     characters/*.md     Frontmatter = structured record; body = historical overview.
     publications/*.json sources/*.json rights/*.json revivals/*.json assets/*.json
   lib/                  Pure TS helpers (data access, filtering, URL state). Unit-tested.
+pipeline/               Data pipeline (fetch → normalize → link → screen → describe → export) and schema.sql.
   components/           .astro (static) and .svelte (interactive islands).
   layouts/  pages/  styles/global.css (design tokens via @theme)
 public/                 Static files; downloads under public/downloads/.
@@ -67,15 +68,16 @@ One file per entity; file name == `id`. Cross-references are plain ids and are v
 
 ## Evidence rules (non-negotiable)
 
-Read `docs/EVIDENCE_POLICY.md`. Summary:
+Read `docs/VERIFICATION_STANDARD.md` and `docs/EVIDENCE_POLICY.md`. Summary:
 
-1. Never fill a missing fact with a plausible guess. Omit the field or show "Not established".
-2. Every factual claim in structured data cites `sourceIds`. Do not add claims you cannot cite to an existing source record.
-3. Do not upgrade any `status` in `src/content/rights/`. Do not set `trademarkSearchStatus` to anything but `not-researched`.
-4. Do not invent images, archival scans, statistics, testimonials, contact addresses, submission forms, or download links. Missing art gets the "Artwork pending" panel.
-5. Adaptation ideas are new Vacant Mantle proposals and must be visually separate from historical facts.
-6. Write fresh prose; never copy wiki text, publisher blurbs or modern guides.
-7. Origin country ≠ assessment territory. Character-level status does not clear later versions or assets.
+1. Never fill a missing fact with a plausible guess. Pipeline stages store only what a source says, with a `provenance` row (source, record id, retrieval date). Unknown stays unknown.
+2. Rights badges come only from the rules engine in `pipeline/screen/`. Never hand-set a tier or edit screen output; change a rule (with its tests and the standard) or its input data instead.
+3. `trademarkSearchStatus` stays `not-researched` unless a documented search exists. Badges never say "cleared", "safe" or "legal".
+4. Do not invent images, scans, statistics, testimonials, contact addresses, submission forms or download links. Images come only from matched, verified archive items; missing art gets "Artwork pending". Never upscale.
+5. Generated descriptions use only facts in their grounding packet and must pass the validator. Supplementary text comes only from CC BY-SA or CC0 sources, with credit. Never copy publisher blurbs or copyrighted references.
+6. Adaptation ideas are new Vacant Mantle proposals and stay visually separate from historical facts.
+7. Respect sites' access controls: throttle, identify the client in its User-Agent, cache, and never bypass bot protection (no stealth browsers, challenge solvers or cookie replay).
+8. Credit GCD and Wikidata wherever their data is shown; the database is CC BY-SA 4.0.
 
 If a task seems to require breaking one of these, stop and say so in the PR instead.
 
