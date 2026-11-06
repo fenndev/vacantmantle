@@ -1,19 +1,30 @@
-# GCD snapshot ingest (WP-24)
+# GCD snapshot ingest (WP-24 / WP-33)
 
-Uses Node's built-in `node:sqlite`. Downloaded snapshots are the **GCD SQLite dump**, selected through the site's normal Django login and licence-acceptance form, not HTML scraped issue pages or a MySQL server. `unzip` must be installed for the ZIP container (standard on GitHub's Ubuntu runners).
+Uses Node's built-in `node:sqlite`. Source order: explicit `--dump`, newest dated
+GitHub release asset (including pre-releases), then the existing direct download.
+Local files and release assets may be ZIP or SQLite. `unzip` streams exactly one
+SQLite member; arbitrary archive paths are never expanded. The original file is
+hashed before extraction. Build a fresh target for a different snapshot.
+
+See [GCD_DUMP.md](../../../docs/research/GCD_DUMP.md) for the monthly owner browser
+step, release naming, attribution, budgeted API usage and the **schema boundary**
+that currently blocks refresh/discovery and a database cursor.
 
 ```sh
-# Once secrets are available to the process (never put them on the command line):
 node pipeline/fetch-gcd.ts --db vacantmantle.sqlite
-
-# Offline/reproducible import of an already obtained SQLite snapshot:
 node pipeline/fetch-gcd.ts --dump /outside/git/gcd.sqlite --retrieved-at 2026-11-06T00:00:00Z --db vacantmantle.sqlite
-
-# Test the parser without credentials or network:
+node pipeline/sources/gcd/cross-check.ts vacantmantle.sqlite .cache/gcd/api
 npx vitest run tests/pipeline/gcd-*.test.ts
 ```
 
-`GCD_USERNAME` and `GCD_PASSWORD` are read only for an uncached fetch. The default `.cache/gcd/<UTC-date>/` is ignored by Git: `current.zip`, checksum/retrieval metadata, and extracted `snapshot.sqlite`. The original ZIP is preserved; extraction streams one SQLite member into a separate file. Do not commit dumps, metadata or generated databases. Override cache directories must also stay outside Git. Cache hits verify size and SHA-256 before reuse. Runs on the same UTC date reuse the snapshot; a later date gets a fresh snapshot. Set `--cache-dir` explicitly to replay an older snapshot. There is one dump request at most, a one-second pause between HTTP requests, and no automatic retry. The client identifies itself and stops on 401/403/429, challenges, unexpected redirects, or changed forms. It never solves challenges, imports browser cookies or replays bot-protection cookies; only a fresh normal login's csrf/session cookies are held temporarily in memory.
+`GITHUB_TOKEN` downloads release assets. GCD Basic auth variables are optional
+for the API in managed sessions (proxy injection), and used in Actions when
+present. The existing direct Django dump fallback still requires its ordinary
+form credentials. It stops on challenges; no automated challenge solving,
+stealth browser or protection-cookie replay. Raw dumps, response caches and
+request ledgers stay in ignored `.cache/gcd/`. Every request uses an identifying
+User-Agent. Tokens are never logged. The owner should publish a new monthly
+asset rather than try to circumvent the downloads-page challenge.
 
 The source DB opens read-only. Connection-local TEMP scope tables do not modify it. The target writes in one transaction. Re-running the same retrieval snapshot is idempotent. **Build a fresh target DB for a different snapshot**: the importer refuses to mix snapshots and leave stale facts behind. Later stages may then enrich that database.
 
@@ -37,4 +48,9 @@ Every imported target column has a `provenance` row: source `gcd`, upstream tabl
 
 ## Live run status
 
-On 2026-11-06 the implementer's normal identified request to `https://www.comics.org/downloads/` returned HTTP 403 with a Cloudflare challenge. No further request to that site was made. The execution environment did not contain either GCD credential (presence checked without printing values); GitHub repository secrets do not automatically become local environment variables. Offline tests exercise the real table shape with synthetic records, plus a mocked ordinary login/download/cache sequence. The real account flow and complete dump counts are **not yet established** and must be validated in an authorized environment that permits automation. Do not bypass the challenge.
+The earlier direct downloads/form preparation requests returned HTTP 403 with a
+Cloudflare challenge and stopped. The API's documented managed-proxy Basic-auth
+flow was exercised successfully on 2026-11-06: `/api/issue/1/` returned JSON;
+cache-only replay used zero requests. No API character identities were created.
+A complete real dump import still requires the owner's monthly release asset.
+See the WP-33 PR for measured validation and explicit schema deferrals.
