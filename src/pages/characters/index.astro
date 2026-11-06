@@ -1,7 +1,9 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Panel from "../../components/ui/Panel.astro";
-import Caption from "../../components/ui/Caption.astro";
+import PanelGrid from "../../components/comic/PanelGrid.astro";
+import NarrationCaption from "../../components/comic/NarrationCaption.astro";
+import Folio from "../../components/comic/Folio.astro";
 import Button from "../../components/ui/Button.astro";
 import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
 import RosterCard from "../../components/roster/RosterCard.astro";
@@ -15,28 +17,33 @@ const entries = await buildRosterIndex();
   description="Explore the character archive by name, country, debut decade, archetype and research status. Find a starting point for your next story."
 >
   <main class="site-container roster-page">
-    <Panel>
-      <Caption>The character archive</Caption>
-      <h1>Pick up a mantle.</h1>
-      <p class="intro">
-        Old characters. New possibilities. Explore the roster, follow the
-        sources and find the questions behind each story.
-      </p>
-    </Panel>
-    <aside class="research-note" aria-label="About the research">
-      <SpeechBalloon>A starting point, not a clearance.</SpeechBalloon>
-      <p>
-        Rights vary by work, version, asset and territory. International
-        research cases remain open questions.{" "}
-        <a href="/about">Read the methodology</a>.
-      </p>
-    </aside>
+    <PanelGrid layout="wide-plus-two">
+      <Panel>
+        <NarrationCaption>The character archive</NarrationCaption>
+        <h1>Pick up a mantle.</h1>
+        <p class="intro">
+          Old characters. New possibilities. Explore the roster, follow the
+          sources and find the questions behind each story.
+        </p>
+      </Panel>
+      <aside class="research-note" aria-label="About the research">
+        <SpeechBalloon>A starting point, not a clearance.</SpeechBalloon>
+      </aside>
+      <Panel>
+        <p class="scope-copy">
+          Rights vary by work, version, asset and territory. International
+          research cases remain open questions.{" "}
+          <a href="/about">Read the methodology</a>.
+        </p>
+      </Panel>
+    </PanelGrid>
     <noscript>
       <p class="no-script">
         Search and filters need JavaScript. All {entries.length} character
         records are listed below, with normal dossier links.
       </p>
     </noscript>
+    <NarrationCaption as="h2">Browse the records</NarrationCaption>
     <RosterIsland entries={entries} client:load>
       <Button slot="clear" type="reset" variant="secondary">
         Clear filters
@@ -47,7 +54,7 @@ const entries = await buildRosterIndex();
         ))}
       </ul>
       <Panel slot="empty">
-        <Caption>No matches in this panel</Caption>
+        <NarrationCaption>No matches in this panel</NarrationCaption>
         <h2>Another lead awaits.</h2>
         <p>
           Try a broader search, change a filter, or use “Clear filters” above to
@@ -55,6 +62,11 @@ const entries = await buildRosterIndex();
         </p>
       </Panel>
     </RosterIsland>
+    <Folio
+      title="The roster"
+      section="Character archive"
+      next={{ href: "/toolkits", label: "Creator toolkits" }}
+    />
   </main>
 </BaseLayout>
 <style>
@@ -76,17 +88,15 @@ const entries = await buildRosterIndex();
   }
   .research-note {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-    align-items: center;
-    gap: 2rem;
-    margin-block: 2.5rem;
+    place-items: center;
+    min-width: 0;
   }
-  .research-note p {
-    max-width: 65ch;
-  }
-  .research-note a {
+  .scope-copy a {
     text-decoration: underline;
     font-weight: 700;
+  }
+  .roster-page :global(.folio) {
+    margin-top: 2rem;
   }
   .roster-cards {
     display: grid;

@@ -1,21 +1,27 @@
 ---
 import Panel from "../ui/Panel.astro";
 import Caption from "../ui/Caption.astro";
+import NarrationCaption from "../comic/NarrationCaption.astro";
+import SpeechBalloon from "../ui/SpeechBalloon.astro";
 interface Props {
   id: string;
   title: string;
   editorial?: boolean;
+  prose?: boolean;
 }
-const { id, title, editorial = false } = Astro.props;
+const { id, title, editorial = false, prose = true } = Astro.props;
 ---
 
 <section id={id} aria-labelledby={`${id}-heading`} class="profile-section">
   <Panel tone={editorial ? "yellow" : "paper"}>
+    {editorial && <SpeechBalloon>What if…?</SpeechBalloon>}
     {editorial && (
       <Caption>New Vacant Mantle material · Not historical canon</Caption>
     )}
-    <h2 id={`${id}-heading`}>{title}</h2>
-    <div class="profile-prose">
+    <NarrationCaption as="h2" id={`${id}-heading`}>
+      {title}
+    </NarrationCaption>
+    <div class:list={{ "profile-prose": prose }}>
       <slot />
     </div>
   </Panel>
@@ -24,11 +30,6 @@ const { id, title, editorial = false } = Astro.props;
   .profile-section {
     scroll-margin-top: 1.25rem;
     margin-block: 2rem;
-  }
-  h2 {
-    font: 2.5rem/1.1 var(--font-display);
-    letter-spacing: 0.02em;
-    margin-block: 0.75rem 1.5rem;
   }
   .profile-prose {
     max-width: 75ch;

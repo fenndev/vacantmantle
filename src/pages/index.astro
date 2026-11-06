@@ -1,28 +1,308 @@
 ---
-import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-
-// Foundation placeholder. Replaced by the homepage work package (see docs/ROADMAP.md).
-const characters = await getCollection(
-  "characters",
-  (c) => c.data.editorialState !== "draft",
+import Panel from "../components/ui/Panel.astro";
+import ButtonLink from "../components/ui/ButtonLink.astro";
+import Button from "../components/ui/Button.astro";
+import Caption from "../components/ui/Caption.astro";
+import StatusBadge from "../components/ui/StatusBadge.astro";
+import SpeechBalloon from "../components/ui/SpeechBalloon.astro";
+import PanelGrid from "../components/comic/PanelGrid.astro";
+import NarrationCaption from "../components/comic/NarrationCaption.astro";
+import Burst from "../components/comic/Burst.astro";
+import Folio from "../components/comic/Folio.astro";
+import FeaturedHero from "../components/home/FeaturedHero.astro";
+import { buildRosterIndex, getVisibleCharacters } from "../lib/content";
+import { countryName } from "../lib/format";
+const entries = await buildRosterIndex();
+const featured = entries
+  .filter((e) => e.featured && !e.researchCase)
+  .slice(0, 3);
+const researchCases = (await getVisibleCharacters()).filter(
+  (c) => c.data.editorialState === "research-case",
 );
 ---
 
 <BaseLayout
   title="Vacant Mantle"
-  description="Forgotten heroes. New stories. A research-first archive of public domain superheroes for creators."
+  description="Forgotten heroes. New stories. Explore a research-first character archive and original adaptation worksheets for your next creative project."
 >
-  <main class="mx-auto max-w-3xl p-6">
-    <h1 class="font-display text-6xl tracking-wide">Vacant Mantle</h1>
-    <p class="mt-4 text-lg">Forgotten heroes. New stories.</p>
-    <p class="mt-2">
-      Under construction. {characters.length} character records.
-    </p>
-    <ul class="mt-4 list-disc pl-6">
-      {characters.map((c) => (
-        <li>{c.data.name}</li>
-      ))}
-    </ul>
+  <main class="site-container home-page">
+    <PanelGrid layout="splash">
+      <Panel>
+        <NarrationCaption>
+          {entries.length} character records · An archive for creators
+        </NarrationCaption>
+        <h1>
+          Forgotten heroes.
+          <br />
+          New stories.
+        </h1>
+        <p class="intro">
+          Find a character that sparks an idea. Follow the old pages, explore a
+          new direction and keep the research questions in view.
+        </p>
+        <div class="actions">
+          <ButtonLink href="/characters">
+            Explore the roster <span aria-hidden="true">→</span>
+          </ButtonLink>
+          <ButtonLink href="/toolkits" variant="secondary">
+            Start creating <span aria-hidden="true">→</span>
+          </ButtonLink>
+        </div>
+      </Panel>
+      <div class="feature-burst screen-m-25" aria-hidden="true">
+        <Burst text="New stories!" decorative />
+      </div>
+      <Panel tone="yellow">
+        <SpeechBalloon>The next chapter could be yours.</SpeechBalloon>
+        <p>
+          Historical material and modern additions need separate research. These
+          records are a starting point, not a clearance.
+        </p>
+      </Panel>
+    </PanelGrid>
+    <section aria-labelledby="search-heading" class="roster-search">
+      <Panel>
+        <NarrationCaption as="h2" id="search-heading">
+          Follow a lead
+        </NarrationCaption>
+        <form action="/characters" method="get" role="search">
+          <label for="home-search">Search names, aliases and summaries</label>
+          <div class="search-controls">
+            <input
+              id="home-search"
+              name="q"
+              type="search"
+              maxlength="100"
+              placeholder="A name, a power, a story idea…"
+            />
+            <Button type="submit">Search the roster</Button>
+          </div>
+        </form>
+        <noscript>
+          <p>
+            The search form opens the full roster without JavaScript. All
+            character dossier links remain available there.
+          </p>
+        </noscript>
+      </Panel>
+    </section>
+    {featured.length > 0 && (
+      <section aria-labelledby="featured-heading">
+        <NarrationCaption as="h2" id="featured-heading">
+          From the pilot roster
+        </NarrationCaption>
+        <PanelGrid layout="wide-plus-two">
+          {featured.map((entry) => (
+            <FeaturedHero entry={entry} />
+          ))}
+        </PanelGrid>
+      </section>
+    )}
+    {researchCases.length > 0 && (
+      <section aria-labelledby="research-heading">
+        <NarrationCaption as="h2" id="research-heading">
+          International research desk
+        </NarrationCaption>
+        <p class="section-deck">
+          Open questions deserve their own panel. Research cases are presented
+          separately from the featured stories.
+        </p>
+        <PanelGrid>
+          {researchCases.map((c) => (
+            <a class="research-case" href={`/characters/${c.id}`}>
+              <Panel>
+                <Caption>
+                  Open research case · {countryName(c.data.originCountry)}
+                </Caption>
+                <h3>{c.data.name}</h3>
+                <p>{c.data.shortPitch}</p>
+                <ul>
+                  {c.data.openQuestions.map((q) => (
+                    <li>{q}</li>
+                  ))}
+                </ul>
+                <div class="case-statuses">
+                  {entries
+                    .find((e) => e.slug === c.id)
+                    ?.assessments.map((a) => (
+                      <p>
+                        {countryName(a.territory)}:{" "}
+                        <StatusBadge status={a.status} />
+                      </p>
+                    ))}
+                </div>
+                <p class="read-case">
+                  Read the research dossier <span aria-hidden="true">→</span>
+                </p>
+              </Panel>
+            </a>
+          ))}
+        </PanelGrid>
+      </section>
+    )}
+    <section aria-labelledby="how-heading">
+      <NarrationCaption as="h2" id="how-heading">
+        How to pick up a mantle
+      </NarrationCaption>
+      <ol class="mantle-steps">
+        <li>
+          <Panel>
+            <h3>01 / Find the spark</h3>
+            <p>
+              Explore a name, an unusual premise or a visual idea. Read the
+              content notes and open questions alongside the historical
+              overview.
+            </p>
+          </Panel>
+        </li>
+        <li>
+          <Panel>
+            <h3>02 / Follow the evidence</h3>
+            <p>
+              Identify the exact work, version, territory and asset. Treat
+              archive listings as leads and keep a record of what you inspect.
+            </p>
+          </Panel>
+        </li>
+        <li>
+          <Panel tone="yellow">
+            <h3>03 / Make something new</h3>
+            <p>
+              Use an original worksheet to shape your own conflict, cast and
+              direction. Keep your additions separate from historical facts.
+            </p>
+          </Panel>
+        </li>
+      </ol>
+    </section>
+    <section aria-labelledby="guides-heading">
+      <NarrationCaption as="h2" id="guides-heading">
+        Keep a guide beside the drawing board
+      </NarrationCaption>
+      <PanelGrid>
+        <a class="guide-link" href="/guides/public-domain">
+          <Panel>
+            <h3>Follow the work.</h3>
+            <p>
+              Work, version, territory: a practical guide to organizing public
+              domain research.
+            </p>
+            <span aria-hidden="true">Read the public domain guide →</span>
+          </Panel>
+        </a>
+        <a class="guide-link" href="/guides/trademarks">
+          <Panel>
+            <h3>Mind the masthead.</h3>
+            <p>
+              Keep story research separate from names, emblems and the way you
+              brand a new project.
+            </p>
+            <span aria-hidden="true">Read Trademark Minefield →</span>
+          </Panel>
+        </a>
+      </PanelGrid>
+    </section>
+    <Folio
+      title="Forgotten heroes. New stories."
+      section="The cover"
+      next={{ href: "/about", label: "Our methodology" }}
+    />
   </main>
 </BaseLayout>
+<style>
+  .home-page {
+    padding-top: 2.5rem;
+  }
+  h1 {
+    font: clamp(3rem, 6.5vw, 5.75rem)/1.05 var(--font-display);
+    margin-block: 1.5rem;
+  }
+  h3 {
+    font: 2rem/1.15 var(--font-display);
+    margin-block: 0.75rem 1rem;
+  }
+  .intro {
+    max-width: 48ch;
+    font-size: 1.2rem;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  .feature-burst {
+    display: grid;
+    place-items: center;
+    border: 3px solid var(--color-ink);
+    padding: 1rem;
+    min-height: 12rem;
+  }
+  section {
+    margin-block: 3rem;
+  }
+  .section-deck {
+    max-width: 60ch;
+    margin-bottom: 1.5rem;
+  }
+  label {
+    display: block;
+    font: 700 1.125rem/1.5 var(--font-lettering);
+    margin-bottom: 0.75rem;
+  }
+  .search-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+  }
+  input {
+    flex: 1 1 20rem;
+    min-width: 0;
+    min-height: 48px;
+    padding: 0.75rem;
+    border: 2px solid var(--color-ink);
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .research-case,
+  .guide-link {
+    display: block;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .research-case:hover h3,
+  .guide-link:hover h3 {
+    text-decoration: underline;
+  }
+  .research-case ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-block: 1rem;
+  }
+  .research-case li + li {
+    margin-top: 0.75rem;
+  }
+  .case-statuses {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .read-case,
+  .guide-link span {
+    display: block;
+    margin-top: 1rem;
+    font: 700 1.1rem/1.5 var(--font-lettering);
+    text-decoration: underline;
+  }
+  .mantle-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+  @media (max-width: 47rem) {
+    .mantle-steps {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
