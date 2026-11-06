@@ -120,10 +120,20 @@ const sections = [
         <Panel tone="yellow">
           <h2>International research desk</h2>
           <p>
-            No reusable source work has been established. Japan and United
-            States assessments remain research pending; this page offers no art
-            or downloads.
+            No reusable source work has been established for this research case.
           </p>
+          {rights.length > 0 ? (
+            <ul>
+              {rights.map((r) => (
+                <li>
+                  {countryName(r.territory)}: <StatusBadge status={r.status} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p>No territory has been assessed yet.</p>
+          )}
+          <p>This page offers no art or downloads.</p>
           <CitationLinks ids={d.sourceIds} sources={sources} />
         </Panel>
       </aside>
