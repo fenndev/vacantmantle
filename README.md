@@ -52,7 +52,8 @@ Read [`AGENTS.md`](AGENTS.md) and [`docs/WORKFLOW.md`](docs/WORKFLOW.md). All ch
 
 ## Licenses
 
-- Bangers font: SIL Open Font License 1.1, via `@fontsource/bangers`.
+- Bangers font: SIL Open Font License 1.1, self-hosted via `@fontsource/bangers` ([licence](https://github.com/google/fonts/blob/main/ofl/bangers/OFL.txt)).
+- Comic Neue font: SIL Open Font License 1.1, self-hosted via `@fontsource/comic-neue` ([licence](https://github.com/google/fonts/blob/main/ofl/comicneue/OFL.txt)). Both packages include their full OFL text in `LICENSE`; font CSS bundles local WOFF/WOFF2 files, without third-party font requests.
 - Original Vacant Mantle worksheets: CC BY 4.0 (added in WP-06). Historical source material is not covered by that license.
 - Site code license: not yet chosen.
 
