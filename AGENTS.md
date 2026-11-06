@@ -45,9 +45,10 @@ src/
     characters/*.md     Frontmatter = structured record; body = historical overview.
     publications/*.json sources/*.json rights/*.json revivals/*.json assets/*.json
   lib/                  Pure TS helpers (data access, filtering, URL state). Unit-tested.
-pipeline/               Data pipeline (fetch → normalize → link → screen → describe → export) and schema.sql.
   components/           .astro (static) and .svelte (interactive islands).
   layouts/  pages/  styles/global.css (design tokens via @theme)
+pipeline/               Data pipeline (fetch → normalize → link → screen → describe → export), schema.sql, db.ts. See pipeline/README.md.
+data/descriptions/      Committed prose cache for character descriptions (keyed by grounding hash).
 public/                 Static files; downloads under public/downloads/.
 tests/                  Vitest tests.
 docs/                   Brief, roadmap, workflow, evidence policy, ADRs.

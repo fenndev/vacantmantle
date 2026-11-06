@@ -33,14 +33,14 @@ WP-23 schema + screen ─┬─► WP-24 GCD ─┬─► WP-26 Wikidata ─┐
 
 | WP  | Title                                                | Owner  | Depends on | Issue | Status  |
 | --- | ---------------------------------------------------- | ------ | ---------- | ----- | ------- |
-| 23  | Database schema and rights-screening rules engine    | claude | ADR 0002   | #45   | ready   |
-| 24  | GCD ingest (US ≤ 1963)                               | codex  | 23         | #46   | blocked |
-| 25  | Renewal records ingest, matcher, coverage map        | codex  | 23         | #47   | blocked |
+| 23  | Database schema and rights-screening rules engine    | claude | ADR 0002   | #45   | merged  |
+| 24  | GCD ingest (US ≤ 1963)                               | codex  | 23         | #46   | ready   |
+| 25  | Renewal records ingest, matcher, coverage map        | codex  | 23         | #47   | ready   |
 | 26  | Wikidata enrichment and It's Complicated signals     | codex  | 23, 24     | #48   | blocked |
 | 27  | Internet Archive scan matching and cover derivatives | codex  | 23, 24     | #49   | blocked |
-| 28  | Grounded descriptions (Claude API) with validator    | codex  | 23, 24     | #50   | blocked |
+| 28  | Descriptions: facts text + agent-session prose cache | codex  | 23, 24     | #50   | blocked |
 | 29  | Pipeline assembly, first full run, QA report         | claude | 24–28      | #51   | blocked |
-| 30  | Site from the database, verification badges          | codex  | 23         | #52   | blocked |
+| 30  | Site from the database, verification badges          | codex  | 23         | #52   | ready   |
 | 31  | Roster and search at scale                           | codex  | 30         | #53   | blocked |
 | 32  | Scheduled pipeline workflow and data releases        | codex  | 29         | #54   | blocked |
 | 10  | QA, README, handoff                                  | claude | 29–32      | #10   | blocked |
@@ -49,6 +49,6 @@ WP-24/25 and WP-30 can run in parallel once WP-23 merges.
 
 ### Owner prerequisites
 
-- Repository secrets: `GCD_USERNAME`, `GCD_PASSWORD` (free GCD account) and `ANTHROPIC_API_KEY`.
+- Repository secrets: `GCD_USERNAME`, `GCD_PASSWORD` (free GCD account). ✅ Added. No model API key is needed (descriptions: facts text plus agent-session prose).
 - Confirm the site-code licence (proposed: MIT). The data is CC BY-SA 4.0 and the editorial prose CC BY 4.0.
 - Optional: the `scans-v1` release (#35).

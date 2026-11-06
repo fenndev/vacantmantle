@@ -35,7 +35,14 @@ Computed by a pure, unit-tested rules engine (`pipeline/screen/`) and shown as f
 
 ### Descriptions
 
-Generated with the Claude API from a grounding packet for each character: structured facts, GCD synopses, and the Wikidata description. Supplementary text is taken only from licence-compatible sources, with credit. The model must use only facts in the packet; an automatic validator rejects text that names people, dates, issues or powers absent from the grounding. Output is cached by a hash of the grounding packet, so only changed characters regenerate. The `ANTHROPIC_API_KEY` secret is required, and each run has a spending cap. The owner chose not to label descriptions as AI-generated.
+_Amended 2026-11-06 (owner decision): no model API calls in CI and no API key._
+
+Each character gets a grounding packet: structured facts, GCD synopses, the Wikidata description, and optional supplementary text from licence-compatible sources only (CC BY-SA or CC0, credited). The packet is hashed.
+
+1. **Facts text (automatic):** deterministic templates turn the packet into a pitch and an overview in every pipeline run. Unknown facts are omitted, never guessed, so no listed character is ever blank.
+2. **Prose (agent sessions):** Claude or Codex write prose for batches of packets during ordinary sessions. Prose is saved to a committed cache (`data/descriptions/`) keyed by grounding hash. The pipeline uses a cached entry only while its hash still matches; otherwise it falls back to facts text and queues the character for the next batch.
+
+A validator checks both kinds and rejects text that names people, dates, issues, publishers or powers absent from the packet, or that copies long passages from supplementary sources. The owner chose not to label descriptions as AI-generated; an `author` field is kept for internal audit only.
 
 ### Images
 
@@ -59,4 +66,4 @@ The first-appearance issue is matched to an Internet Archive item by series, iss
 - SQLite becomes a build-time artifact. This is the documented exception to ADR 0001's "no database for build-time content" rule, justified by scale and multi-source joins. There is still no runtime server.
 - The hand-written schemas in `src/schemas/` remain for the override layer and the page contract; the database schema lives in `pipeline/schema.sql` with generated TypeScript types.
 - `docs/EVIDENCE_POLICY.md` is superseded for public tiers by `docs/VERIFICATION_STANDARD.md`. Its provenance principles (no guessed facts, sources beside claims) still apply to pipeline output.
-- New secrets: `GCD_USERNAME`, `GCD_PASSWORD`, `ANTHROPIC_API_KEY`.
+- New secrets: `GCD_USERNAME`, `GCD_PASSWORD`. No model API key is used.
