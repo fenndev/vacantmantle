@@ -2,15 +2,16 @@
   "id": "ia-fantastic-01-63",
   "label": "S18",
   "title": "Internet Archive item: Fantastic Comics 01",
-  "organization": "Internet Archive (uploader-supplied item metadata)",
+  "organization": "Internet Archive (digitized issue; uploader-supplied item metadata)",
   "url": "https://archive.org/details/fantastic-01-63",
   "sourceType": "archive-listing",
-  "evidenceRole": "metadata-only",
+  "evidenceRole": "inspected",
   "accessDate": "2026-11-06",
   "supportsClaims": [
     "Item identifier fantastic-01-63; title Fantastic Comics 01; date field 1939; creator field Fox Feature Syndicate; uploader licenseurl https://creativecommons.org/publicdomain/mark/1.0/.",
     "Ingest completed at 2026-11-06T14:45:41.335Z: 69 eligible source:original image files verified against metadata MD5 and byte counts. The count includes the item's original thumbnail; it is not a story-page count.",
-    "Cover file Fantastic_01_00-fc   -paper.jpg: 466230 bytes; MD5 6c0eb32516ac3d9243a41b9fdfba8a72; SHA-256 d4f757a0a0d436f88398b4133a0350f390304fe13151ab7220b951b6cf7e7048; measured JPEG dimensions 881 x 1197 pixels. No transformations."
+    "Cover file Fantastic_01_00-fc   -paper.jpg: 466230 bytes; MD5 6c0eb32516ac3d9243a41b9fdfba8a72; SHA-256 d4f757a0a0d436f88398b4133a0350f390304fe13151ab7220b951b6cf7e7048; measured JPEG dimensions 881 x 1197 pixels. No transformations.",
+    "Visually inspected Fantastic_01_16.jpg\u2013Fantastic_01_21.jpg (printed pages 16\u201321, six story pages); indicia on Fantastic_01_00-ifc   -paper.jpg, bottom box; front cover Fantastic_01_00-fc   -paper.jpg. Page/panel evidence, printed credits and notice transcription are recorded in docs/research/fantastic-comics-1.md. Only these pages and the identified covers were inspected for this research; no claim of a whole-issue reading."
   ],
-  "limitations": "The Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/) is the uploader's third-party assertion, not a Vacant Mantle rights finding. This record covers item metadata, checksum verification and JPEG header dimensions; the debut story and indicia have not been read for page-level claims. No independent renewal or trademark search was performed. Existing character assessment stardust-us remains archive-supported and does not clear this scan or later versions. Originals and the complete local MANIFEST.json remain outside Git under .scans/fantastic-01-63/."
+  "limitations": "The Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/) is the uploader's third-party assertion, not a Vacant Mantle rights finding. Inspection supports only the page-specific narrative, visual and bibliographic observations documented in the research note. Printed notices are transcriptions, not evidence of renewal or current rights. No independent renewal or trademark search was performed. Existing character assessment stardust-us remains archive-supported and does not clear this scan or later versions. Originals and the complete local MANIFEST.json remain outside Git under .scans/fantastic-01-63/."
 }
