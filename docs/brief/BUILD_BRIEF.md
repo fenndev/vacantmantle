@@ -7,6 +7,7 @@ Prepared November 6, 2026. Give this entire document to Claude or Codex. Part 1 
 > - **Colour:** restricted to what a Golden Age four-step CMYK press could print: cyan, magenta and yellow plates at 0, 25, 50 or 100%, plus solid black, on newsprint (64 + 1 colours). The listed hex values are replaced by their nearest printable mixes. `src/lib/palette.ts` defines the allowed set and is the source of truth.
 > - **Halftone:** real halftone dot screens (single-plate dots at traditional screen angles) are part of the look for decorative fills and margins. Long and small text stays on flat colour.
 > - **Fonts:** accurate comic lettering using open-licensed, self-hosted fonts: Bangers for display, Comic Neue for balloons, captions and labels. Body copy stays a highly readable sans.
+> - **The whole site reads like a comic book**, not just the homepage. Every page is composed as comic pages: panel grids with gutters, narration caption boxes, speech balloons for asides, original sound-effect bursts for emphasis, and folio-style page furniture. Research pages keep this vocabulary but give long text clean, flat panels. Accessibility, reading order, no-JS readability and the evidence rules still take priority over effect.
 
 ## Part 1 — Implementation prompt
 
