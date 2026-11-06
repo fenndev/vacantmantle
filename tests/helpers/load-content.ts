@@ -1,5 +1,5 @@
 /** Load and validate src/content from disk, mirroring Astro's glob loaders. */
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, extname, join } from "node:path";
 import { parse as parseYaml } from "yaml";
 import {
@@ -19,6 +19,8 @@ export function load<T>(
   schema: { parse: (v: unknown) => T },
 ): Map<string, T> {
   const out = new Map<string, T>();
+  // Git does not track empty directories; a missing one is an empty collection.
+  if (!existsSync(join(ROOT, dir))) return out;
   for (const file of readdirSync(join(ROOT, dir))) {
     const ext = extname(file);
     if (ext !== ".json" && ext !== ".md") continue;
