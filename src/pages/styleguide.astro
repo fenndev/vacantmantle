@@ -8,6 +8,12 @@ import ButtonLink from "../components/ui/ButtonLink.astro";
 import StatusBadge from "../components/ui/StatusBadge.astro";
 import ArtworkPending from "../components/ui/ArtworkPending.astro";
 import Halftone from "../components/ui/Halftone.astro";
+import tokenCss from "../styles/global.css?raw";
+import { cssColorTokens, PRINTABLE, mixLabel } from "../lib/palette";
+const tokens = cssColorTokens(tokenCss);
+const plates = ["c", "m", "y", "k"] as const;
+const coverages = [25, 50] as const;
+const angles = { c: 15, m: 75, y: 0, k: 45 };
 const statuses = [
   "research-pending",
   "archive-supported",
@@ -30,12 +36,76 @@ const statuses = [
         below are design samples, not character assessments.
       </p>
     </header>
+    <section aria-labelledby="palette">
+      <h2 id="palette">The press room / Four-step colour</h2>
+      <div class="swatch-grid">
+        {Array.from(tokens, ([name, hex]) => (
+          <figure>
+            <div
+              class="swatch"
+              style={`background-color: var(--color-${name})`}
+              aria-hidden="true"
+            ></div>
+            <figcaption>
+              <strong>{name}</strong>
+              <br />
+              {mixLabel(PRINTABLE.get(hex)!)}
+              <br />
+              <code>{hex}</code>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p>
+        Sixty-four CMY mixes plus solid black, modeled over newsprint. These
+        eight tokens keep the same names throughout the site.
+      </p>
+    </section>
+    <section aria-labelledby="screens">
+      <h2 id="screens">Dots on the page / Single-plate screens</h2>
+      <div class="screen-grid">
+        {plates.flatMap((plate) =>
+          coverages.map((coverage) => (
+            <figure>
+              <Halftone plate={plate} coverage={coverage} />
+              <figcaption>
+                <code>
+                  .screen-{plate}-{coverage}
+                </code>{" "}
+                · {angles[plate]}° · {coverage}% coverage
+              </figcaption>
+            </figure>
+          )),
+        )}
+      </div>
+      <div class="display-screen screen-m-25">
+        <h3>New stories!</h3>
+      </div>
+      <p>
+        Each ink uses its traditional screen angle. Dots are still, single-plate
+        decorations; all body copy and small labels sit on flat colour.
+      </p>
+    </section>
+    <section aria-labelledby="lettering">
+      <h2 id="lettering">Two voices / Comic lettering</h2>
+      <Panel>
+        <h3 class="display-sample">Bangers: Into the next panel!</h3>
+        <p class="lettering-sample">
+          Comic Neue: “There's another story on this page.”
+        </p>
+        <p>
+          System sans keeps the research readable. Display lettering is reserved
+          for titles; Comic Neue carries captions, balloons and short labels.
+        </p>
+      </Panel>
+    </section>
     <section aria-labelledby="panels">
       <h2 id="panels">01 / Panels & captions</h2>
       <div class="sample-grid">
         <Panel>
           <Caption>Paper panel</Caption>
           <h3>A place for a new story.</h3>
+          <ButtonLink href="#palette">Focus on paper</ButtonLink>
           <p>
             Heavy borders. Crisp shadows. A clean surface for the details that
             matter.
@@ -44,14 +114,21 @@ const statuses = [
         <Panel tone="yellow" angled>
           <Caption>Angled decoration</Caption>
           <h3>Fresh angles. Upright text.</h3>
+          <ButtonLink href="#palette" variant="secondary">
+            Focus on yellow
+          </ButtonLink>
           <p>A shaped frame adds energy while keeping reading order clear.</p>
         </Panel>
         <Panel tone="blue">
           <h3>A blue interlude</h3>
+          <ButtonLink href="#palette" variant="secondary">
+            Focus on blue
+          </ButtonLink>
           <p>Paper text keeps this saturated panel readable.</p>
         </Panel>
         <Panel tone="ink">
           <h3>From the archive</h3>
+          <ButtonLink href="#palette">Focus on ink</ButtonLink>
           <p>The same vocabulary in ink, for moments that need emphasis.</p>
         </Panel>
       </div>
@@ -129,6 +206,42 @@ const statuses = [
   </main>
 </BaseLayout>
 <style>
+  .swatch-grid,
+  .screen-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .swatch {
+    min-height: 7rem;
+    border: 3px solid var(--color-ink);
+  }
+  figcaption {
+    padding-top: 0.5rem;
+    font-family: var(--font-lettering);
+    font-weight: 700;
+  }
+  figcaption code {
+    font-family: inherit;
+  }
+  .display-screen {
+    margin-block: 1.5rem;
+    padding: 2rem;
+    border: 3px solid var(--color-ink);
+  }
+  .display-screen h3 {
+    display: inline-block;
+    margin: 0;
+    padding: 0.5rem;
+    background: var(--color-paper);
+    font-size: 3rem;
+  }
+  .lettering-sample {
+    font-family: var(--font-lettering);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
   .styleguide {
     padding-top: 3rem;
   }
@@ -169,6 +282,10 @@ const statuses = [
     margin-top: 4rem;
   }
   @media (max-width: 47rem) {
+    .swatch-grid,
+    .screen-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
     .sample-grid {
       grid-template-columns: 1fr;
     }

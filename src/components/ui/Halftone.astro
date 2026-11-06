@@ -1,11 +1,17 @@
 ---
 interface Props {
   class?: string;
+  plate?: "c" | "m" | "y" | "k";
+  coverage?: 25 | 50;
 }
-const { class: className } = Astro.props;
+const { class: className, plate = "k", coverage = 25 } = Astro.props;
 ---
 
 <div
-  class:list={["halftone-decoration halftone", className]}
+  class:list={[
+    "halftone-decoration halftone",
+    `screen-${plate}-${coverage}`,
+    className,
+  ]}
   aria-hidden="true"
 ></div>
