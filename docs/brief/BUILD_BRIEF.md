@@ -2,6 +2,14 @@
 
 Prepared November 6, 2026. Give this entire document to Claude or Codex. Part 1 is the implementation prompt; Part 2 supplies seed content and research boundaries. This is a build brief, not an assertion that every candidate has been cleared for commercial reuse.
 
+> **Amendment 2, owner direction, 2026-11-06. This supersedes the pilot's scope, the rights-status vocabulary, the "write fresh prose by hand" model and the "no database for build-time content" rule.**
+>
+> - **Scope:** a comprehensive, mostly automated database. The first wave covers every character whose first appearance is in a US comic published in or before 1963. Archival images stay.
+> - **Pipeline:** Grand Comics Database + Wikidata + Internet Archive + copyright renewal records → one SQLite database → thousands of static pages. See `docs/decisions/0002-automated-database-pipeline.md`.
+> - **Rights badges:** four circular badges inspired by Steam Deck Verified (Verified Public, Probably Public, Maybe Public, It's Complicated), computed by rules defined in `docs/VERIFICATION_STANDARD.md`. No "automated screen" or "human-reviewed" labels. Badges cover US copyright in the character as first published.
+> - **Descriptions:** grounded AI-generated text with no AI disclosure, supplemented by licence-compatible text from elsewhere (CC BY-SA or CC0, credited).
+> - **Licensing:** the database is CC BY-SA 4.0 (GCD's licence requires it), with credit to GCD and Wikidata.
+
 > **Amendment 1, owner direction, 2026-11-06. This supersedes the colour and font guidance under "Visual direction".**
 >
 > - **Colour:** restricted to what a Golden Age four-step CMYK press could print: cyan, magenta and yellow plates at 0, 25, 50 or 100%, plus solid black, on newsprint (64 + 1 colours). The listed hex values are replaced by their nearest printable mixes. `src/lib/palette.ts` defines the allowed set and is the source of truth.
