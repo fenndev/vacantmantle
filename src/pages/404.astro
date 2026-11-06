@@ -1,16 +1,88 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Panel from "../components/ui/Panel.astro";
+import ButtonLink from "../components/ui/ButtonLink.astro";
+import SpeechBalloon from "../components/ui/SpeechBalloon.astro";
+import PanelGrid from "../components/comic/PanelGrid.astro";
+import NarrationCaption from "../components/comic/NarrationCaption.astro";
+import Burst from "../components/comic/Burst.astro";
+import Folio from "../components/comic/Folio.astro";
 ---
 
-<BaseLayout title="Page not found" description="This page could not be found.">
-  <main class="mx-auto max-w-3xl p-6">
-    <h1 class="font-display text-5xl">This mantle is vacant.</h1>
-    <p class="mt-4">
-      We couldn't find that page.{" "}
-      <a class="underline" href="/">
-        Return home
-      </a>
-      .
-    </p>
+<BaseLayout
+  title="Page not found"
+  description="This page could not be found. Return home or explore the Vacant Mantle character roster."
+>
+  <main class="site-container not-found">
+    <PanelGrid layout="wide-plus-two">
+      <Panel>
+        <NarrationCaption>404 · Page not found</NarrationCaption>
+        <h1>
+          This mantle
+          <br />
+          is vacant.
+        </h1>
+        <p class="deck">
+          The page you were looking for could not be found. There's another
+          story waiting in the archive.
+        </p>
+      </Panel>
+      <div class="lost-panel screen-c-25" aria-hidden="true">
+        <Burst text="Wrong turn!" decorative />
+      </div>
+      <Panel tone="yellow">
+        <SpeechBalloon>Let's turn to the next page.</SpeechBalloon>
+        <p>
+          Start again at the cover, or browse the character dossiers for a new
+          lead.
+        </p>
+        <div class="return-links">
+          <ButtonLink href="/" variant="secondary">
+            Return home <span aria-hidden="true">→</span>
+          </ButtonLink>
+          <ButtonLink href="/characters" variant="secondary">
+            Explore the roster <span aria-hidden="true">→</span>
+          </ButtonLink>
+        </div>
+      </Panel>
+    </PanelGrid>
+    <Folio title="This mantle is vacant" section="Page not found" />
   </main>
 </BaseLayout>
+<style>
+  .not-found {
+    padding-block: 2.5rem 1rem;
+  }
+  h1 {
+    font: clamp(3.5rem, 10vw, 8rem)/0.95 var(--font-display);
+    letter-spacing: 0.02em;
+    margin-block: 1.5rem;
+  }
+  .deck {
+    max-width: 50ch;
+    font-size: 1.2rem;
+  }
+  .lost-panel {
+    display: grid;
+    place-items: center;
+    min-height: 20rem;
+    border: 3px solid var(--color-ink);
+    box-shadow: var(--shadow-panel);
+    margin: 0 6px 6px 0;
+    padding: 1.5rem;
+  }
+  .return-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  .not-found :global(.folio) {
+    margin-top: 2rem;
+  }
+  @media (max-width: 47rem) {
+    .lost-panel {
+      min-height: 12rem;
+    }
+  }
+</style>
