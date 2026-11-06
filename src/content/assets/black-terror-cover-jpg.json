@@ -1,0 +1,23 @@
+{
+  "id": "black-terror-cover-jpg",
+  "characterId": "black-terror",
+  "assetType": "cutout",
+  "title": "Exciting Comics #9 cover: the Black Terror and his costumed partner confront a gunman beside a bound woman.",
+  "localPath": "/art/black-terror-cover-jpg.jpg",
+  "fileType": "image/jpeg",
+  "creator": "Not established",
+  "originalEditorial": false,
+  "sourcePublicationId": "exciting-comics-9",
+  "pageLocator": "01.jpg, front cover",
+  "pixelDimensions": {
+    "width": 800,
+    "height": 1141
+  },
+  "transformations": [
+    "Crop: x=0, y=0, width=800, height=1141 pixels from 800 x 1141 original (full image; no crop).",
+    "Resize: 800 x 1141 to 800 x 1141 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+    "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+  ],
+  "rightsBasis": "Display derivative of WP-18 original from ia-58-20230311. Internet Archive's Public Domain Mark is an uploader assertion, not an independent rights finding. No asset-level rights assessment or renewal/trademark search; character status does not clear this asset. Downloads disabled.",
+  "downloadEnabled": false
+}
