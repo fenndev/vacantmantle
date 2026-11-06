@@ -1,0 +1,1267 @@
+{
+  "source": "https://archive.org/advancedsearch.php",
+  "discoveredAt": "2026-11-06",
+  "volumes": [
+    {
+      "year": 1958,
+      "half": 1,
+      "identifier": "catalogofcopyrig3122libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1958: Vol 12 No 1-2",
+      "firstLeaf": 193,
+      "lastLeaf": 200,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3122libr",
+      "metadataSha256": "1b9f5b53545e7419c0c0ca5cbf77dd5e255aa0f06875165f072ca59e4eb1820d",
+      "retrievedAt": "2026-11-06T19:43:38.977Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_pageindex.json.gz",
+          "sha256": "d49adaf9d143a5f88319451b4b9d173a90ff04283752c7dfb494ffe2fc8a5ba8",
+          "retrievedAt": "2026-11-06T19:43:46.832Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_searchtext.txt.gz",
+          "sha256": "dbff95b08fdb79f6c15475d86501adccd0b9f1d091a840fa5a565d95aef14861",
+          "retrievedAt": "2026-11-06T19:43:48.272Z"
+        }
+      ]
+    },
+    {
+      "year": 1958,
+      "half": 2,
+      "identifier": "catalogofcopyrig3122libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1958: Vol 12 No 1-2",
+      "firstLeaf": 413,
+      "lastLeaf": 420,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3122libr",
+      "metadataSha256": "1b9f5b53545e7419c0c0ca5cbf77dd5e255aa0f06875165f072ca59e4eb1820d",
+      "retrievedAt": "2026-11-06T19:43:38.977Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_pageindex.json.gz",
+          "sha256": "d49adaf9d143a5f88319451b4b9d173a90ff04283752c7dfb494ffe2fc8a5ba8",
+          "retrievedAt": "2026-11-06T19:43:46.832Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3122libr/catalogofcopyrig3122libr_hocr_searchtext.txt.gz",
+          "sha256": "dbff95b08fdb79f6c15475d86501adccd0b9f1d091a840fa5a565d95aef14861",
+          "retrievedAt": "2026-11-06T19:43:48.272Z"
+        }
+      ]
+    },
+    {
+      "year": 1959,
+      "half": 1,
+      "identifier": "catalogofcopyrig3132libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals July-Dec 1959: Vol 13 No 2",
+      "firstLeaf": 425,
+      "lastLeaf": 432,
+      "verification": "checked",
+      "note": "IA metadata labels July\u2013December, but the bound volume contains both halves in reverse order. Source title pages _0009 (Jul\u2013Dec) and _0239 (Jan\u2013Jun) checked. Half 1 is the later bound section.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3132libr",
+      "metadataSha256": "899e36024cbd8f4b694ef4a32a749bd1e25e35ae6abaf061a06a90059b6bd6a9",
+      "retrievedAt": "2026-11-06T19:50:56.203Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0243.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "e4e3a349e060a3350077764f45cad6698dd62e1f7ac5c4f4d156456ff34f852d",
+          "retrievedAt": "2026-11-06T20:00:58.514Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0005.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "d0032e6787848e374f2415cc164724852e053effb338beb9ca0f5df3ea6900db",
+          "retrievedAt": "2026-11-06T20:00:57.663Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3132libr/catalogofcopyrig3132libr_hocr_pageindex.json.gz",
+          "sha256": "941ff81be650debaf68cec12cff68afc4ea5d29babb4bf7bbacefd7ddb95d25e",
+          "retrievedAt": "2026-11-06T19:50:58.699Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3132libr/catalogofcopyrig3132libr_hocr_searchtext.txt.gz",
+          "sha256": "eea02f9a79c42021314c40012addbb2e6c3a03910a5fddf44956a9e7bbacc854",
+          "retrievedAt": "2026-11-06T19:50:59.518Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0239.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "1557eb6a1050ab230df8abe0f5beb6375110d925804e2fa6181fc31839e7cd48",
+          "retrievedAt": "2026-11-06T20:04:19.243Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0009.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "dfc82a757cd9cd5e8a3d49ee075900d2a2b3ad530e705509811062dc99b2938e",
+          "retrievedAt": "2026-11-06T20:04:18.608Z"
+        }
+      ]
+    },
+    {
+      "year": 1959,
+      "half": 2,
+      "identifier": "catalogofcopyrig3132libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals July-Dec 1959: Vol 13 No 2",
+      "firstLeaf": 179,
+      "lastLeaf": 186,
+      "verification": "checked",
+      "note": "IA metadata labels July\u2013December, but the bound volume contains both halves in reverse order. Source title pages _0009 (Jul\u2013Dec) and _0239 (Jan\u2013Jun) checked. Half 1 is the later bound section.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3132libr",
+      "metadataSha256": "899e36024cbd8f4b694ef4a32a749bd1e25e35ae6abaf061a06a90059b6bd6a9",
+      "retrievedAt": "2026-11-06T19:50:56.203Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0243.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "e4e3a349e060a3350077764f45cad6698dd62e1f7ac5c4f4d156456ff34f852d",
+          "retrievedAt": "2026-11-06T20:00:58.514Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0005.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "d0032e6787848e374f2415cc164724852e053effb338beb9ca0f5df3ea6900db",
+          "retrievedAt": "2026-11-06T20:00:57.663Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3132libr/catalogofcopyrig3132libr_hocr_pageindex.json.gz",
+          "sha256": "941ff81be650debaf68cec12cff68afc4ea5d29babb4bf7bbacefd7ddb95d25e",
+          "retrievedAt": "2026-11-06T19:50:58.699Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3132libr/catalogofcopyrig3132libr_hocr_searchtext.txt.gz",
+          "sha256": "eea02f9a79c42021314c40012addbb2e6c3a03910a5fddf44956a9e7bbacc854",
+          "retrievedAt": "2026-11-06T19:50:59.518Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0239.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "1557eb6a1050ab230df8abe0f5beb6375110d925804e2fa6181fc31839e7cd48",
+          "retrievedAt": "2026-11-06T20:04:19.243Z"
+        },
+        {
+          "url": "https://ia902808.us.archive.org/BookReader/BookReaderImages.php?zip=%2F28%2Fitems%2Fcatalogofcopyrig3132libr%2Fcatalogofcopyrig3132libr_jp2.zip&file=catalogofcopyrig3132libr_jp2%2Fcatalogofcopyrig3132libr_0009.jp2&id=catalogofcopyrig3132libr&scale=4&rotate=0",
+          "sha256": "dfc82a757cd9cd5e8a3d49ee075900d2a2b3ad530e705509811062dc99b2938e",
+          "retrievedAt": "2026-11-06T20:04:18.608Z"
+        }
+      ]
+    },
+    {
+      "year": 1960,
+      "half": 1,
+      "identifier": "catalogofcopyrig3142libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1960: Vol 14 No 1-2",
+      "firstLeaf": 183,
+      "lastLeaf": 190,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3142libr",
+      "metadataSha256": "95a066b5ca3a1f484bbe7b9d1cd94abfab98248a6e328180e4b7972a8f1cc5ca",
+      "retrievedAt": "2026-11-06T19:43:48.948Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_pageindex.json.gz",
+          "sha256": "03e1b0e9c5ef178180f9a31d5147762ded48efee4ba1e2d05265af52e2379c12",
+          "retrievedAt": "2026-11-06T19:43:50.609Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_searchtext.txt.gz",
+          "sha256": "ea5a4ba66aae5535e0772c4aac3c38e46595396647c16ebae634f86633acb5af",
+          "retrievedAt": "2026-11-06T19:43:51.839Z"
+        }
+      ]
+    },
+    {
+      "year": 1960,
+      "half": 2,
+      "identifier": "catalogofcopyrig3142libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1960: Vol 14 No 1-2",
+      "firstLeaf": 389,
+      "lastLeaf": 394,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3142libr",
+      "metadataSha256": "95a066b5ca3a1f484bbe7b9d1cd94abfab98248a6e328180e4b7972a8f1cc5ca",
+      "retrievedAt": "2026-11-06T19:43:48.948Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_pageindex.json.gz",
+          "sha256": "03e1b0e9c5ef178180f9a31d5147762ded48efee4ba1e2d05265af52e2379c12",
+          "retrievedAt": "2026-11-06T19:43:50.609Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3142libr/catalogofcopyrig3142libr_hocr_searchtext.txt.gz",
+          "sha256": "ea5a4ba66aae5535e0772c4aac3c38e46595396647c16ebae634f86633acb5af",
+          "retrievedAt": "2026-11-06T19:43:51.839Z"
+        }
+      ]
+    },
+    {
+      "year": 1961,
+      "half": 1,
+      "identifier": "catalogofcopyrig3152libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1961: Vol 15 No 1-2",
+      "firstLeaf": 183,
+      "lastLeaf": 190,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3152libr",
+      "metadataSha256": "f808948cba4515673106f1d6352b1e9c42d47af8f1eff4a3b551f6798095c417",
+      "retrievedAt": "2026-11-06T19:43:52.089Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_searchtext.txt.gz",
+          "sha256": "470d810d870e9b78c1e2298098e01e4a4fe4e2eddecf00febc76f07291896ae8",
+          "retrievedAt": "2026-11-06T19:43:54.488Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_pageindex.json.gz",
+          "sha256": "2384099ba46c2d5e511ad7bbfab8114672513c3731c7250696db502c39bc1ea9",
+          "retrievedAt": "2026-11-06T19:43:53.349Z"
+        }
+      ]
+    },
+    {
+      "year": 1961,
+      "half": 2,
+      "identifier": "catalogofcopyrig3152libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1961: Vol 15 No 1-2",
+      "firstLeaf": 415,
+      "lastLeaf": 428,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3152libr",
+      "metadataSha256": "f808948cba4515673106f1d6352b1e9c42d47af8f1eff4a3b551f6798095c417",
+      "retrievedAt": "2026-11-06T19:43:52.089Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_searchtext.txt.gz",
+          "sha256": "470d810d870e9b78c1e2298098e01e4a4fe4e2eddecf00febc76f07291896ae8",
+          "retrievedAt": "2026-11-06T19:43:54.488Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3152libr/catalogofcopyrig3152libr_hocr_pageindex.json.gz",
+          "sha256": "2384099ba46c2d5e511ad7bbfab8114672513c3731c7250696db502c39bc1ea9",
+          "retrievedAt": "2026-11-06T19:43:53.349Z"
+        }
+      ]
+    },
+    {
+      "year": 1962,
+      "half": 1,
+      "identifier": "catalogofcopyrig3162libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1962: Vol 16 No 1-2",
+      "firstLeaf": 225,
+      "lastLeaf": 238,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3162libr",
+      "metadataSha256": "8c055869aec4595d3dad5a6cc99c7084f1cfc0bba1b01f8631b8f474c4248c05",
+      "retrievedAt": "2026-11-06T19:43:55.301Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_pageindex.json.gz",
+          "sha256": "e9b8ee3e14fa9c9dfc7af6cab6c2d76754033f8f44cea9664c923fd47fe3b4e4",
+          "retrievedAt": "2026-11-06T19:44:01.855Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_searchtext.txt.gz",
+          "sha256": "f426d9f0ec8c177d3981e3f614c159bfc2f334789a5dd945cdb88338793ef7ed",
+          "retrievedAt": "2026-11-06T19:44:05.122Z"
+        }
+      ]
+    },
+    {
+      "year": 1962,
+      "half": 2,
+      "identifier": "catalogofcopyrig3162libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1962: Vol 16 No 1-2",
+      "firstLeaf": 493,
+      "lastLeaf": 508,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3162libr",
+      "metadataSha256": "8c055869aec4595d3dad5a6cc99c7084f1cfc0bba1b01f8631b8f474c4248c05",
+      "retrievedAt": "2026-11-06T19:43:55.301Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_pageindex.json.gz",
+          "sha256": "e9b8ee3e14fa9c9dfc7af6cab6c2d76754033f8f44cea9664c923fd47fe3b4e4",
+          "retrievedAt": "2026-11-06T19:44:01.855Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3162libr/catalogofcopyrig3162libr_hocr_searchtext.txt.gz",
+          "sha256": "f426d9f0ec8c177d3981e3f614c159bfc2f334789a5dd945cdb88338793ef7ed",
+          "retrievedAt": "2026-11-06T19:44:05.122Z"
+        }
+      ]
+    },
+    {
+      "year": 1963,
+      "half": 1,
+      "identifier": "catalogofcopyrig3172libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1963: Vol 17 No 1-2",
+      "firstLeaf": 213,
+      "lastLeaf": 224,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3172libr",
+      "metadataSha256": "d46a90b69a3262fb64c5a6e9cad0873300518c1e5e222535a903592083136900",
+      "retrievedAt": "2026-11-06T19:44:06.471Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_pageindex.json.gz",
+          "sha256": "d3721ca7e50b7fa6a9d76bf7c2e61f68e550685eabbba588658172aa35aaa1ef",
+          "retrievedAt": "2026-11-06T19:44:11.482Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_searchtext.txt.gz",
+          "sha256": "d01b6bf1219684b3ad04fd38613685de774858284085d6117d881e350d9b8b9f",
+          "retrievedAt": "2026-11-06T19:44:13.577Z"
+        }
+      ]
+    },
+    {
+      "year": 1963,
+      "half": 2,
+      "identifier": "catalogofcopyrig3172libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1963: Vol 17 No 1-2",
+      "firstLeaf": 471,
+      "lastLeaf": 490,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3172libr",
+      "metadataSha256": "d46a90b69a3262fb64c5a6e9cad0873300518c1e5e222535a903592083136900",
+      "retrievedAt": "2026-11-06T19:44:06.471Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_pageindex.json.gz",
+          "sha256": "d3721ca7e50b7fa6a9d76bf7c2e61f68e550685eabbba588658172aa35aaa1ef",
+          "retrievedAt": "2026-11-06T19:44:11.482Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3172libr/catalogofcopyrig3172libr_hocr_searchtext.txt.gz",
+          "sha256": "d01b6bf1219684b3ad04fd38613685de774858284085d6117d881e350d9b8b9f",
+          "retrievedAt": "2026-11-06T19:44:13.577Z"
+        }
+      ]
+    },
+    {
+      "year": 1964,
+      "half": 1,
+      "identifier": "catalogofcopy19643182libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1964: Vol 18",
+      "firstLeaf": 411,
+      "lastLeaf": 444,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19643182libr",
+      "metadataSha256": "1f82efd746f4dc496e6609a67dc79905d7fc860c669694afbd2c540babd510f5",
+      "retrievedAt": "2026-11-06T19:44:13.963Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_pageindex.json.gz",
+          "sha256": "66ff62a3ffc27775254b7c673dbf72aa1fc4ff6727c869eef983ce5ed14d6aca",
+          "retrievedAt": "2026-11-06T19:44:16.813Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_searchtext.txt.gz",
+          "sha256": "1f8099e2d8ef4614ffbee260fbb098befff0571ff2f6b11bf3773763c9567f4c",
+          "retrievedAt": "2026-11-06T19:44:20.072Z"
+        }
+      ]
+    },
+    {
+      "year": 1964,
+      "half": 2,
+      "identifier": "catalogofcopy19643182libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1964: Vol 18",
+      "firstLeaf": 411,
+      "lastLeaf": 444,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19643182libr",
+      "metadataSha256": "1f82efd746f4dc496e6609a67dc79905d7fc860c669694afbd2c540babd510f5",
+      "retrievedAt": "2026-11-06T19:44:13.963Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_pageindex.json.gz",
+          "sha256": "66ff62a3ffc27775254b7c673dbf72aa1fc4ff6727c869eef983ce5ed14d6aca",
+          "retrievedAt": "2026-11-06T19:44:16.813Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19643182libr/catalogofcopy19643182libr_hocr_searchtext.txt.gz",
+          "sha256": "1f8099e2d8ef4614ffbee260fbb098befff0571ff2f6b11bf3773763c9567f4c",
+          "retrievedAt": "2026-11-06T19:44:20.072Z"
+        }
+      ]
+    },
+    {
+      "year": 1965,
+      "half": 1,
+      "identifier": "catalogofcopy19653192libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1965: Vol 19",
+      "firstLeaf": 367,
+      "lastLeaf": 402,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19653192libr",
+      "metadataSha256": "932eb0fec8c6fa69272a65d4e5d129804a476e0b3a01935b3e1aae380eee66c6",
+      "retrievedAt": "2026-11-06T19:44:20.609Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0367.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "cb76dc5c02ff2d76df323d3fc3e0f3de7240a4fe814a31e0fa58c4da8c6a3944",
+          "retrievedAt": "2026-11-06T20:04:05.384Z"
+        },
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0015.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "41091444e5a7c3a1e06a80db4199682ec3632baadbf4e516d7e9ac4a96db02e3",
+          "retrievedAt": "2026-11-06T20:04:04.572Z"
+        },
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0403.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "81210124f6625229b075dbb764c61fa990e89e0ec5a6edbec53703adb082bd8c",
+          "retrievedAt": "2026-11-06T20:04:06.213Z"
+        }
+      ]
+    },
+    {
+      "year": 1965,
+      "half": 2,
+      "identifier": "catalogofcopy19653192libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1965: Vol 19",
+      "firstLeaf": 367,
+      "lastLeaf": 402,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19653192libr",
+      "metadataSha256": "932eb0fec8c6fa69272a65d4e5d129804a476e0b3a01935b3e1aae380eee66c6",
+      "retrievedAt": "2026-11-06T19:44:20.609Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0367.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "cb76dc5c02ff2d76df323d3fc3e0f3de7240a4fe814a31e0fa58c4da8c6a3944",
+          "retrievedAt": "2026-11-06T20:04:05.384Z"
+        },
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0015.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "41091444e5a7c3a1e06a80db4199682ec3632baadbf4e516d7e9ac4a96db02e3",
+          "retrievedAt": "2026-11-06T20:04:04.572Z"
+        },
+        {
+          "url": "https://ia600608.us.archive.org/BookReader/BookReaderImages.php?zip=%2F12%2Fitems%2Fcatalogofcopy19653192libr%2Fcatalogofcopy19653192libr_jp2.zip&file=catalogofcopy19653192libr_jp2%2Fcatalogofcopy19653192libr_0403.jp2&id=catalogofcopy19653192libr&scale=4&rotate=0",
+          "sha256": "81210124f6625229b075dbb764c61fa990e89e0ec5a6edbec53703adb082bd8c",
+          "retrievedAt": "2026-11-06T20:04:06.213Z"
+        }
+      ]
+    },
+    {
+      "year": 1966,
+      "half": 1,
+      "identifier": "catalogofcopy19663202libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1966: Vol 20",
+      "firstLeaf": 415,
+      "lastLeaf": 448,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19663202libr",
+      "metadataSha256": "22d9dc5922e75c0c9b7f968207c5bfb1c27fd8c5dc2cb2d6387a2cf1934c29e6",
+      "retrievedAt": "2026-11-06T19:47:49.483Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0445.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "c4f253d7fc36f0f695a5645b427b21805c63d992639111b822ce703f16ecd851",
+          "retrievedAt": "2026-11-06T20:04:09.764Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0449.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "6253bf393aef72dd84dbf25ae0137014d8a7d6ab4a7badc0d0ba2cab9bac2f6a",
+          "retrievedAt": "2026-11-06T20:05:09.826Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0015.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "2a3d58cff3861889f705ed16e0486a3d820a524ef9388c50ecf3c59d95d7a3a7",
+          "retrievedAt": "2026-11-06T20:04:08.159Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0411.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "d8a4b8ad09c0696dd7ee60160b64eec564ad552f7865f69649a9483d5d2e5d2f",
+          "retrievedAt": "2026-11-06T20:04:08.718Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0415.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "cb391ebcb944a1d741943ed81d13ec9c8ae1678d9e4ecb1a4a3adbca97dd50ed",
+          "retrievedAt": "2026-11-06T20:05:08.961Z"
+        }
+      ]
+    },
+    {
+      "year": 1966,
+      "half": 2,
+      "identifier": "catalogofcopy19663202libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1966: Vol 20",
+      "firstLeaf": 415,
+      "lastLeaf": 448,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19663202libr",
+      "metadataSha256": "22d9dc5922e75c0c9b7f968207c5bfb1c27fd8c5dc2cb2d6387a2cf1934c29e6",
+      "retrievedAt": "2026-11-06T19:47:49.483Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0445.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "c4f253d7fc36f0f695a5645b427b21805c63d992639111b822ce703f16ecd851",
+          "retrievedAt": "2026-11-06T20:04:09.764Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0449.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "6253bf393aef72dd84dbf25ae0137014d8a7d6ab4a7badc0d0ba2cab9bac2f6a",
+          "retrievedAt": "2026-11-06T20:05:09.826Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0015.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "2a3d58cff3861889f705ed16e0486a3d820a524ef9388c50ecf3c59d95d7a3a7",
+          "retrievedAt": "2026-11-06T20:04:08.159Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0411.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "d8a4b8ad09c0696dd7ee60160b64eec564ad552f7865f69649a9483d5d2e5d2f",
+          "retrievedAt": "2026-11-06T20:04:08.718Z"
+        },
+        {
+          "url": "https://ia601407.us.archive.org/BookReader/BookReaderImages.php?zip=%2F20%2Fitems%2Fcatalogofcopy19663202libr%2Fcatalogofcopy19663202libr_jp2.zip&file=catalogofcopy19663202libr_jp2%2Fcatalogofcopy19663202libr_0415.jp2&id=catalogofcopy19663202libr&scale=4&rotate=0",
+          "sha256": "cb391ebcb944a1d741943ed81d13ec9c8ae1678d9e4ecb1a4a3adbca97dd50ed",
+          "retrievedAt": "2026-11-06T20:05:08.961Z"
+        }
+      ]
+    },
+    {
+      "year": 1967,
+      "half": 1,
+      "identifier": "catalogofcopy19673212libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1967: Vol 21",
+      "firstLeaf": 393,
+      "lastLeaf": 426,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19673212libr",
+      "metadataSha256": "eeabfe2d1a2c53cdc0e0682d28a5d5116c19215746397f042ddec040ef0cb319",
+      "retrievedAt": "2026-11-06T19:48:01.297Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_pageindex.json.gz",
+          "sha256": "846d613c653bb942ab71c4ab239d66661cac3e7861343281847715a4bfc42030",
+          "retrievedAt": "2026-11-06T19:48:18.214Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_searchtext.txt.gz",
+          "sha256": "05c31c5f008966aab23e3a65832e2d5ece6485c896bcd35c6159e81938bb6c7a",
+          "retrievedAt": "2026-11-06T19:48:26.327Z"
+        }
+      ]
+    },
+    {
+      "year": 1967,
+      "half": 2,
+      "identifier": "catalogofcopy19673212libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1967: Vol 21",
+      "firstLeaf": 393,
+      "lastLeaf": 426,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19673212libr",
+      "metadataSha256": "eeabfe2d1a2c53cdc0e0682d28a5d5116c19215746397f042ddec040ef0cb319",
+      "retrievedAt": "2026-11-06T19:48:01.297Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_pageindex.json.gz",
+          "sha256": "846d613c653bb942ab71c4ab239d66661cac3e7861343281847715a4bfc42030",
+          "retrievedAt": "2026-11-06T19:48:18.214Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19673212libr/catalogofcopy19673212libr_hocr_searchtext.txt.gz",
+          "sha256": "05c31c5f008966aab23e3a65832e2d5ece6485c896bcd35c6159e81938bb6c7a",
+          "retrievedAt": "2026-11-06T19:48:26.327Z"
+        }
+      ]
+    },
+    {
+      "year": 1968,
+      "half": 1,
+      "identifier": "catalogofcopy19683222libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1968: Vol 22",
+      "firstLeaf": 401,
+      "lastLeaf": 438,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19683222libr",
+      "metadataSha256": "dd3106bd753ab88d133cf680985a5c7a60f2a61820e1fe78c8cf02e832961182",
+      "retrievedAt": "2026-11-06T19:48:27.012Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_pageindex.json.gz",
+          "sha256": "db35376f621c6555ba6e4b70c62bdfdafc24ec7a32fa7f190fb38757e87461a8",
+          "retrievedAt": "2026-11-06T19:48:38.045Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_searchtext.txt.gz",
+          "sha256": "b3039721754fd84cc00b8b85a545f9146ed1a1208b83b81dfba84fc7c54dbf2e",
+          "retrievedAt": "2026-11-06T19:48:40.832Z"
+        }
+      ]
+    },
+    {
+      "year": 1968,
+      "half": 2,
+      "identifier": "catalogofcopy19683222libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1968: Vol 22",
+      "firstLeaf": 401,
+      "lastLeaf": 438,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19683222libr",
+      "metadataSha256": "dd3106bd753ab88d133cf680985a5c7a60f2a61820e1fe78c8cf02e832961182",
+      "retrievedAt": "2026-11-06T19:48:27.012Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_pageindex.json.gz",
+          "sha256": "db35376f621c6555ba6e4b70c62bdfdafc24ec7a32fa7f190fb38757e87461a8",
+          "retrievedAt": "2026-11-06T19:48:38.045Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19683222libr/catalogofcopy19683222libr_hocr_searchtext.txt.gz",
+          "sha256": "b3039721754fd84cc00b8b85a545f9146ed1a1208b83b81dfba84fc7c54dbf2e",
+          "retrievedAt": "2026-11-06T19:48:40.832Z"
+        }
+      ]
+    },
+    {
+      "year": 1969,
+      "half": 1,
+      "identifier": "catalogofcopy19693232libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1969: Vol 23",
+      "firstLeaf": 401,
+      "lastLeaf": 436,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19693232libr",
+      "metadataSha256": "f99426a7229e1ff683d92c3ce68b38efd2f3819543eefcdf1ec7e27fd30c9486",
+      "retrievedAt": "2026-11-06T19:48:41.694Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_pageindex.json.gz",
+          "sha256": "d7621521c34b11f814451b7e570c73351665997afffba30fe1696e4d75b0193b",
+          "retrievedAt": "2026-11-06T19:48:47.650Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_searchtext.txt.gz",
+          "sha256": "11ba135454ceddb38f1f6374a488aca0018a7b53f08050b6482748eb64759af1",
+          "retrievedAt": "2026-11-06T19:48:55.884Z"
+        }
+      ]
+    },
+    {
+      "year": 1969,
+      "half": 2,
+      "identifier": "catalogofcopy19693232libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1969: Vol 23",
+      "firstLeaf": 401,
+      "lastLeaf": 436,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19693232libr",
+      "metadataSha256": "f99426a7229e1ff683d92c3ce68b38efd2f3819543eefcdf1ec7e27fd30c9486",
+      "retrievedAt": "2026-11-06T19:48:41.694Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_pageindex.json.gz",
+          "sha256": "d7621521c34b11f814451b7e570c73351665997afffba30fe1696e4d75b0193b",
+          "retrievedAt": "2026-11-06T19:48:47.650Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19693232libr/catalogofcopy19693232libr_hocr_searchtext.txt.gz",
+          "sha256": "11ba135454ceddb38f1f6374a488aca0018a7b53f08050b6482748eb64759af1",
+          "retrievedAt": "2026-11-06T19:48:55.884Z"
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "half": 1,
+      "identifier": "catalogofcopy19703242libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1970: Vol 24",
+      "firstLeaf": 417,
+      "lastLeaf": 456,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19703242libr",
+      "metadataSha256": "1265bbfd10b715c9c78ae238f316606f71c4a43d34ba7fe5b920431ad5bdd022",
+      "retrievedAt": "2026-11-06T19:48:56.328Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_pageindex.json.gz",
+          "sha256": "56ac0622d233120888ef4a44c88664c5ac74755784f246e86d6c204e7440caf7",
+          "retrievedAt": "2026-11-06T19:49:04.800Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_searchtext.txt.gz",
+          "sha256": "9f71e2bcf83ee087ce54bda66e41896e76531bee9ee72183374ebd65acfa74b7",
+          "retrievedAt": "2026-11-06T19:49:06.585Z"
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "half": 2,
+      "identifier": "catalogofcopy19703242libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1970: Vol 24",
+      "firstLeaf": 417,
+      "lastLeaf": 456,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19703242libr",
+      "metadataSha256": "1265bbfd10b715c9c78ae238f316606f71c4a43d34ba7fe5b920431ad5bdd022",
+      "retrievedAt": "2026-11-06T19:48:56.328Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_pageindex.json.gz",
+          "sha256": "56ac0622d233120888ef4a44c88664c5ac74755784f246e86d6c204e7440caf7",
+          "retrievedAt": "2026-11-06T19:49:04.800Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19703242libr/catalogofcopy19703242libr_hocr_searchtext.txt.gz",
+          "sha256": "9f71e2bcf83ee087ce54bda66e41896e76531bee9ee72183374ebd65acfa74b7",
+          "retrievedAt": "2026-11-06T19:49:06.585Z"
+        }
+      ]
+    },
+    {
+      "year": 1971,
+      "half": 1,
+      "identifier": "catalogofcopy19713252libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1971: Vol 25",
+      "firstLeaf": 423,
+      "lastLeaf": 460,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19713252libr",
+      "metadataSha256": "20552a4da134a0f07baa11c94540c30f3255ac0d9aeebd8547f2b3fe7b6a5273",
+      "retrievedAt": "2026-11-06T19:49:13.352Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0015.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "e96348ee4a28110d5798da28267f8cd62723abb7d0302eee39f04fb24afb2696",
+          "retrievedAt": "2026-11-06T20:04:10.914Z"
+        },
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0423.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "fcb15c510cc837dd873b40879841e6f53f532b9e67703909130303679ebdc0a3",
+          "retrievedAt": "2026-11-06T20:05:10.813Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19713252libr/catalogofcopy19713252libr_hocr_pageindex.json.gz",
+          "sha256": "c52a90529a458a837407b1fda37d149f0270e6ecd2a90261f87043c72dada528",
+          "retrievedAt": "2026-11-06T19:49:15.304Z"
+        },
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0461.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "b90241690846b8d76cb2466c806a1a6392c04d32404c7c5c0cbb3cb219c3a2bf",
+          "retrievedAt": "2026-11-06T20:05:11.805Z"
+        }
+      ]
+    },
+    {
+      "year": 1971,
+      "half": 2,
+      "identifier": "catalogofcopy19713252libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1971: Vol 25",
+      "firstLeaf": 423,
+      "lastLeaf": 460,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19713252libr",
+      "metadataSha256": "20552a4da134a0f07baa11c94540c30f3255ac0d9aeebd8547f2b3fe7b6a5273",
+      "retrievedAt": "2026-11-06T19:49:13.352Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0015.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "e96348ee4a28110d5798da28267f8cd62723abb7d0302eee39f04fb24afb2696",
+          "retrievedAt": "2026-11-06T20:04:10.914Z"
+        },
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0423.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "fcb15c510cc837dd873b40879841e6f53f532b9e67703909130303679ebdc0a3",
+          "retrievedAt": "2026-11-06T20:05:10.813Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19713252libr/catalogofcopy19713252libr_hocr_pageindex.json.gz",
+          "sha256": "c52a90529a458a837407b1fda37d149f0270e6ecd2a90261f87043c72dada528",
+          "retrievedAt": "2026-11-06T19:49:15.304Z"
+        },
+        {
+          "url": "https://ia601609.us.archive.org/BookReader/BookReaderImages.php?zip=%2F1%2Fitems%2Fcatalogofcopy19713252libr%2Fcatalogofcopy19713252libr_jp2.zip&file=catalogofcopy19713252libr_jp2%2Fcatalogofcopy19713252libr_0461.jp2&id=catalogofcopy19713252libr&scale=4&rotate=0",
+          "sha256": "b90241690846b8d76cb2466c806a1a6392c04d32404c7c5c0cbb3cb219c3a2bf",
+          "retrievedAt": "2026-11-06T20:05:11.805Z"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "half": 1,
+      "identifier": "catalogofcopy19723262libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1972: Vol 26",
+      "firstLeaf": 445,
+      "lastLeaf": 478,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19723262libr",
+      "metadataSha256": "ad87ca8bf1a70505ba2bacc127eba4c01bafac6a57e301767d05f5297e479bf7",
+      "retrievedAt": "2026-11-06T19:49:28.307Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_searchtext.txt.gz",
+          "sha256": "75a5f2b7f7071efcc2628f6c0a2d1dffb4d26378377193904914f45d0db2a6d5",
+          "retrievedAt": "2026-11-06T19:49:39.671Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_pageindex.json.gz",
+          "sha256": "1a5eb7495e857d20bbf265053a547185e5fec1290cc34c43ff11e4a1ef4b1ed6",
+          "retrievedAt": "2026-11-06T19:49:38.572Z"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "half": 2,
+      "identifier": "catalogofcopy19723262libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1972: Vol 26",
+      "firstLeaf": 445,
+      "lastLeaf": 478,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19723262libr",
+      "metadataSha256": "ad87ca8bf1a70505ba2bacc127eba4c01bafac6a57e301767d05f5297e479bf7",
+      "retrievedAt": "2026-11-06T19:49:28.307Z",
+      "boundarySource": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_searchtext.txt.gz",
+          "sha256": "75a5f2b7f7071efcc2628f6c0a2d1dffb4d26378377193904914f45d0db2a6d5",
+          "retrievedAt": "2026-11-06T19:49:39.671Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopy19723262libr/catalogofcopy19723262libr_hocr_pageindex.json.gz",
+          "sha256": "1a5eb7495e857d20bbf265053a547185e5fec1290cc34c43ff11e4a1ef4b1ed6",
+          "retrievedAt": "2026-11-06T19:49:38.572Z"
+        }
+      ]
+    },
+    {
+      "year": 1973,
+      "half": 1,
+      "identifier": "catalogofcopy19733272libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1973: Vol 27",
+      "firstLeaf": 463,
+      "lastLeaf": 504,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19733272libr",
+      "metadataSha256": "6d655270515583cb24878ca212b5b6453ff19f7b223eb1321fff39b36ad49866",
+      "retrievedAt": "2026-11-06T19:49:44.464Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0505.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "baa37b0779a236ced004e4ed2707328495f7f7bc72dda70641fc7c35529a3f14",
+          "retrievedAt": "2026-11-06T20:04:14.397Z"
+        },
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0463.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "5ef34d0f00f374faea9db903d989694dd07836528137ff1d9266acd552f68c7f",
+          "retrievedAt": "2026-11-06T20:04:12.815Z"
+        },
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0015.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "4f3b23a63a56d49ab38b82379e4cdb2eb40a3b0cca918d782e602b994fb92d95",
+          "retrievedAt": "2026-11-06T20:04:12.295Z"
+        }
+      ]
+    },
+    {
+      "year": 1973,
+      "half": 2,
+      "identifier": "catalogofcopy19733272libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1973: Vol 27",
+      "firstLeaf": 463,
+      "lastLeaf": 504,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopy19733272libr",
+      "metadataSha256": "6d655270515583cb24878ca212b5b6453ff19f7b223eb1321fff39b36ad49866",
+      "retrievedAt": "2026-11-06T19:49:44.464Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0505.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "baa37b0779a236ced004e4ed2707328495f7f7bc72dda70641fc7c35529a3f14",
+          "retrievedAt": "2026-11-06T20:04:14.397Z"
+        },
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0463.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "5ef34d0f00f374faea9db903d989694dd07836528137ff1d9266acd552f68c7f",
+          "retrievedAt": "2026-11-06T20:04:12.815Z"
+        },
+        {
+          "url": "https://ia601904.us.archive.org/BookReader/BookReaderImages.php?zip=%2F27%2Fitems%2Fcatalogofcopy19733272libr%2Fcatalogofcopy19733272libr_jp2.zip&file=catalogofcopy19733272libr_jp2%2Fcatalogofcopy19733272libr_0015.jp2&id=catalogofcopy19733272libr&scale=4&rotate=0",
+          "sha256": "4f3b23a63a56d49ab38b82379e4cdb2eb40a3b0cca918d782e602b994fb92d95",
+          "retrievedAt": "2026-11-06T20:04:12.295Z"
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "half": 1,
+      "identifier": "catalogofcopyrig3282libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1974: Vol 28 No 1-2",
+      "firstLeaf": 485,
+      "lastLeaf": 534,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3282libr",
+      "metadataSha256": "862893cca8d5060c360c4e85f8ded6bf49da6dc62c5912d6afbb4c029cb7b82d",
+      "retrievedAt": "2026-11-06T19:49:59.052Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_pageindex.json.gz",
+          "sha256": "f0189900c6e68d7e7fd4dc20bf71431d7e302e5e42c513f275d3a37022e630c6",
+          "retrievedAt": "2026-11-06T19:50:06.637Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_searchtext.txt.gz",
+          "sha256": "e7adcf72e9d67c44c77c71de967497d81fd7f0f02204da5e671d116b413f4789",
+          "retrievedAt": "2026-11-06T19:50:15.664Z"
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "half": 2,
+      "identifier": "catalogofcopyrig3282libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1974: Vol 28 No 1-2",
+      "firstLeaf": 485,
+      "lastLeaf": 534,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. One annual section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3282libr",
+      "metadataSha256": "862893cca8d5060c360c4e85f8ded6bf49da6dc62c5912d6afbb4c029cb7b82d",
+      "retrievedAt": "2026-11-06T19:49:59.052Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_pageindex.json.gz",
+          "sha256": "f0189900c6e68d7e7fd4dc20bf71431d7e302e5e42c513f275d3a37022e630c6",
+          "retrievedAt": "2026-11-06T19:50:06.637Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3282libr/catalogofcopyrig3282libr_hocr_searchtext.txt.gz",
+          "sha256": "e7adcf72e9d67c44c77c71de967497d81fd7f0f02204da5e671d116b413f4789",
+          "retrievedAt": "2026-11-06T19:50:15.664Z"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "half": 1,
+      "identifier": "catalogofcopyrig3292libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1975: Vol 29 No 1-2",
+      "firstLeaf": 461,
+      "lastLeaf": 508,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3292libr",
+      "metadataSha256": "b9eac96319f005903b4ed4d7c743e591429c0dc2d02762ead2d4aa7790c4db83",
+      "retrievedAt": "2026-11-06T19:50:16.761Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0509.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "f28461aa7b147660f47b2539485fed963737255090481afdbc44011ea2d29fe7",
+          "retrievedAt": "2026-11-06T20:04:16.888Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0461.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "6d73b97e4e9689d863326ef8696715a8a735c4113f7ac885a24db46b41d9c56e",
+          "retrievedAt": "2026-11-06T20:04:15.957Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0015.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "76fde8cd73ee133fe8059c4da9bb283f5f376dae169fa9da18c7a0519146b15b",
+          "retrievedAt": "2026-11-06T20:04:15.155Z"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "half": 2,
+      "identifier": "catalogofcopyrig3292libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1975: Vol 29 No 1-2",
+      "firstLeaf": 461,
+      "lastLeaf": 508,
+      "verification": "checked",
+      "note": "Inclusive original JP2 filename indices checked in source images; XML OCR array indices are not reliable leaf indices. One annual renewal section shared by both half-year scopes; fetched once.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3292libr",
+      "metadataSha256": "b9eac96319f005903b4ed4d7c743e591429c0dc2d02762ead2d4aa7790c4db83",
+      "retrievedAt": "2026-11-06T19:50:16.761Z",
+      "boundarySource": "Original page images and printed table of contents; structured OCR used only to locate candidates.",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0509.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "f28461aa7b147660f47b2539485fed963737255090481afdbc44011ea2d29fe7",
+          "retrievedAt": "2026-11-06T20:04:16.888Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0461.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "6d73b97e4e9689d863326ef8696715a8a735c4113f7ac885a24db46b41d9c56e",
+          "retrievedAt": "2026-11-06T20:04:15.957Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F33%2Fitems%2Fcatalogofcopyrig3292libr%2Fcatalogofcopyrig3292libr_jp2.zip&file=catalogofcopyrig3292libr_jp2%2Fcatalogofcopyrig3292libr_0015.jp2&id=catalogofcopyrig3292libr&scale=4&rotate=0",
+          "sha256": "76fde8cd73ee133fe8059c4da9bb283f5f376dae169fa9da18c7a0519146b15b",
+          "retrievedAt": "2026-11-06T20:04:15.155Z"
+        }
+      ]
+    },
+    {
+      "year": 1976,
+      "half": 1,
+      "identifier": "catalogofcopyrig3302libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1976: Vol 30 No 1-2",
+      "firstLeaf": 387,
+      "lastLeaf": 410,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. Case/style change: section headings additionally checked in source page images.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3302libr",
+      "metadataSha256": "ef84ad7101fd66e0575f3af1c35983fe91961d18a3aca258fe7c87d7ab12db54",
+      "retrievedAt": "2026-11-06T19:50:27.121Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0411.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "dcc3bf975a59058ae324c67eac8f5bf873d369db59caf7fa908b278a81fc75e9",
+          "retrievedAt": "2026-11-06T20:05:13.282Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0949.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "1def74cc3b786bfd049f58c4b45395d163ab5287b710faaf51eeb940affa9911",
+          "retrievedAt": "2026-11-06T20:01:02.357Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_searchtext.txt.gz",
+          "sha256": "fe660dbf616fec182a86648093102366051af95cc44c7842af0ee32e0e136e41",
+          "retrievedAt": "2026-11-06T19:50:34.023Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0915.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "b9959bb0bab5d1ee83f68a5e6ca58be92b85c85e4518054f3a1cd948fc8e4d54",
+          "retrievedAt": "2026-11-06T20:01:01.288Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0917.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "e91e7588fdd80467410f6a3495ead810ab490e3c6dae8cedefe56d51bcd837c1",
+          "retrievedAt": "2026-11-06T20:05:14.162Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0387.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "ccf3b260de29cf19be41f3a5b86ccfd88773c5a3fa8c0f532474f08b59bb4461",
+          "retrievedAt": "2026-11-06T20:00:59.786Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_pageindex.json.gz",
+          "sha256": "2a9e4d43e35195baea6de4b39abe4abef49cc2f415f7efb573f866c2d77e967e",
+          "retrievedAt": "2026-11-06T19:50:31.465Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0423.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "0b7fb22476e4002c85488d25ac005256cb0612438b3bd3f8659ea33663df57c9",
+          "retrievedAt": "2026-11-06T20:01:00.523Z"
+        }
+      ]
+    },
+    {
+      "year": 1976,
+      "half": 2,
+      "identifier": "catalogofcopyrig3302libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1976: Vol 30 No 1-2",
+      "firstLeaf": 917,
+      "lastLeaf": 948,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. Case/style change: section headings additionally checked in source page images.",
+      "metadataUrl": "https://archive.org/metadata/catalogofcopyrig3302libr",
+      "metadataSha256": "ef84ad7101fd66e0575f3af1c35983fe91961d18a3aca258fe7c87d7ab12db54",
+      "retrievedAt": "2026-11-06T19:50:27.121Z",
+      "boundarySource": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_pageindex.json.gz + https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0411.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "dcc3bf975a59058ae324c67eac8f5bf873d369db59caf7fa908b278a81fc75e9",
+          "retrievedAt": "2026-11-06T20:05:13.282Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0949.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "1def74cc3b786bfd049f58c4b45395d163ab5287b710faaf51eeb940affa9911",
+          "retrievedAt": "2026-11-06T20:01:02.357Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_searchtext.txt.gz",
+          "sha256": "fe660dbf616fec182a86648093102366051af95cc44c7842af0ee32e0e136e41",
+          "retrievedAt": "2026-11-06T19:50:34.023Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0915.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "b9959bb0bab5d1ee83f68a5e6ca58be92b85c85e4518054f3a1cd948fc8e4d54",
+          "retrievedAt": "2026-11-06T20:01:01.288Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0917.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "e91e7588fdd80467410f6a3495ead810ab490e3c6dae8cedefe56d51bcd837c1",
+          "retrievedAt": "2026-11-06T20:05:14.162Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0387.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "ccf3b260de29cf19be41f3a5b86ccfd88773c5a3fa8c0f532474f08b59bb4461",
+          "retrievedAt": "2026-11-06T20:00:59.786Z"
+        },
+        {
+          "url": "https://archive.org/download/catalogofcopyrig3302libr/catalogofcopyrig3302libr_hocr_pageindex.json.gz",
+          "sha256": "2a9e4d43e35195baea6de4b39abe4abef49cc2f415f7efb573f866c2d77e967e",
+          "retrievedAt": "2026-11-06T19:50:31.465Z"
+        },
+        {
+          "url": "https://ia600700.us.archive.org/BookReader/BookReaderImages.php?zip=%2F29%2Fitems%2Fcatalogofcopyrig3302libr%2Fcatalogofcopyrig3302libr_jp2.zip&file=catalogofcopyrig3302libr_jp2%2Fcatalogofcopyrig3302libr_0423.jp2&id=catalogofcopyrig3302libr&scale=4&rotate=0",
+          "sha256": "0b7fb22476e4002c85488d25ac005256cb0612438b3bd3f8659ea33663df57c9",
+          "retrievedAt": "2026-11-06T20:01:00.523Z"
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "half": 1,
+      "identifier": "1977periodicalsj3312libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1977: Vol 31 No 1-2",
+      "firstLeaf": 450,
+      "lastLeaf": 483,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. Case/style change: section headings additionally checked in source page images.",
+      "metadataUrl": "https://archive.org/metadata/1977periodicalsj3312libr",
+      "metadataSha256": "5b5ea4b06467781d83cb76dd6e753d6a6a9033a5a46af8e3363aa28727fd68e9",
+      "retrievedAt": "2026-11-06T19:50:34.743Z",
+      "boundarySource": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_pageindex.json.gz + https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_1160.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "d190bce58b8d99c26123665b947676074ae11d0c8a8704cdae63bc9cffbcef49",
+          "retrievedAt": "2026-11-06T20:01:06.504Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_0484.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "a7d10c472fd0397626986cc0352ef82ee0f9a9ccecec8ce3ef3b6d6f79bde969",
+          "retrievedAt": "2026-11-06T20:01:04.361Z"
+        },
+        {
+          "url": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_pageindex.json.gz",
+          "sha256": "50c6eeae2310aef9fca9a59300cc2cb368161365b3085d86ddaf589cb0f24c95",
+          "retrievedAt": "2026-11-06T19:50:45.087Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_1091.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "9ca7f9a3ab7515aa7b052e8dead2fae7914bcc82e304abd7f6639be30cdd04df",
+          "retrievedAt": "2026-11-06T20:01:05.966Z"
+        },
+        {
+          "url": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_searchtext.txt.gz",
+          "sha256": "da4331aa60098bfe0b06e7dc6e6f23f340fe3eaeeba1e0fe4f9eb5bc4d523f4a",
+          "retrievedAt": "2026-11-06T19:50:54.989Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_0450.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "c2bd688d81213afa0c7d1c57400099e9571dba52aa664cf98e24265f030edb2a",
+          "retrievedAt": "2026-11-06T20:01:03.604Z"
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "half": 2,
+      "identifier": "1977periodicalsj3312libr",
+      "title": "Catalog of Copyright Entries, Third Series. Part 2: Periodicals Jan-Dec 1977: Vol 31 No 1-2",
+      "firstLeaf": 1091,
+      "lastLeaf": 1159,
+      "verification": "checked",
+      "note": "Renewal and following claimant-index boundaries checked against page-indexed IA OCR. Inclusive original JP2 filename indices; not viewer n-offsets. Case/style change: section headings additionally checked in source page images.",
+      "metadataUrl": "https://archive.org/metadata/1977periodicalsj3312libr",
+      "metadataSha256": "5b5ea4b06467781d83cb76dd6e753d6a6a9033a5a46af8e3363aa28727fd68e9",
+      "retrievedAt": "2026-11-06T19:50:34.743Z",
+      "boundarySource": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_pageindex.json.gz + https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_searchtext.txt.gz",
+      "boundaryEvidence": [
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_1160.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "d190bce58b8d99c26123665b947676074ae11d0c8a8704cdae63bc9cffbcef49",
+          "retrievedAt": "2026-11-06T20:01:06.504Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_0484.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "a7d10c472fd0397626986cc0352ef82ee0f9a9ccecec8ce3ef3b6d6f79bde969",
+          "retrievedAt": "2026-11-06T20:01:04.361Z"
+        },
+        {
+          "url": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_pageindex.json.gz",
+          "sha256": "50c6eeae2310aef9fca9a59300cc2cb368161365b3085d86ddaf589cb0f24c95",
+          "retrievedAt": "2026-11-06T19:50:45.087Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_1091.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "9ca7f9a3ab7515aa7b052e8dead2fae7914bcc82e304abd7f6639be30cdd04df",
+          "retrievedAt": "2026-11-06T20:01:05.966Z"
+        },
+        {
+          "url": "https://archive.org/download/1977periodicalsj3312libr/1977periodicalsj3312libr_hocr_searchtext.txt.gz",
+          "sha256": "da4331aa60098bfe0b06e7dc6e6f23f340fe3eaeeba1e0fe4f9eb5bc4d523f4a",
+          "retrievedAt": "2026-11-06T19:50:54.989Z"
+        },
+        {
+          "url": "https://ia600606.us.archive.org/BookReader/BookReaderImages.php?zip=%2F26%2Fitems%2F1977periodicalsj3312libr%2F1977periodicalsj3312libr_jp2.zip&file=1977periodicalsj3312libr_jp2%2F1977periodicalsj3312libr_0450.jp2&id=1977periodicalsj3312libr&scale=4&rotate=0",
+          "sha256": "c2bd688d81213afa0c7d1c57400099e9571dba52aa664cf98e24265f030edb2a",
+          "retrievedAt": "2026-11-06T20:01:03.604Z"
+        }
+      ]
+    }
+  ],
+  "leafConvention": "Zero-based original JP2 filename suffix, verified against page-indexed OCR; printed p.391 in 1968 is _0409.jp2, not _0408.jp2."
+}
