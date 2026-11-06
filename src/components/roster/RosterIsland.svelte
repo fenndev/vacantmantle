@@ -9,6 +9,12 @@
     type RosterEntry,
     type RosterState,
   } from "../../lib/roster";
+  import {
+    SAVED_KEY,
+    readSaved,
+    writeSaved,
+    toggleSaved,
+  } from "../../lib/saved";
   import { countryName, STATUS_LABELS } from "../../lib/format";
 
   let {
@@ -24,10 +30,18 @@
   } = $props();
   let filtersState = $state<RosterState>({ ...EMPTY_STATE });
   let ready = $state(false);
+  let savedIds = $state<string[]>([]);
+  let canSave = $state(false);
+  let savedOnly = $state(false);
   let cardContainer: HTMLDivElement | undefined = $state();
   let pendingSearch: ReturnType<typeof setTimeout> | undefined;
   const facets = $derived(facetOptions(entries));
-  const results = $derived(filterRoster(entries, filtersState));
+  const filtered = $derived(filterRoster(entries, filtersState));
+  const results = $derived(
+    savedOnly
+      ? filtered.filter((entry) => savedIds.includes(entry.slug))
+      : filtered,
+  );
 
   // Cards are server-rendered with the shared Astro UI components. Keep that
   // static slot intact through hydration; the island owns their visibility.
@@ -37,6 +51,24 @@
       ?.querySelectorAll<HTMLLIElement>("[data-roster-slug]")
       .forEach((card) => {
         card.hidden = !visible.has(card.dataset.rosterSlug ?? "");
+      });
+    cardContainer
+      ?.querySelectorAll<HTMLButtonElement>("button[data-save-slug]")
+      .forEach((button) => {
+        const selected = savedIds.includes(button.dataset.saveSlug ?? "");
+        button.disabled = !canSave;
+        button.setAttribute("aria-pressed", String(selected));
+        button.setAttribute(
+          "aria-label",
+          selected
+            ? `Remove ${button.dataset.saveName} from saved characters`
+            : `Save ${button.dataset.saveName} on this device`,
+        );
+        button.textContent = selected
+          ? "Saved · Remove"
+          : "Save on this device";
+        const wrapper = button.closest<HTMLElement>("[data-saved-control]");
+        if (wrapper) wrapper.hidden = !ready;
       });
   });
 
@@ -67,9 +99,34 @@
 
   function clearFilters(event: Event) {
     event.preventDefault();
+    savedOnly = false;
     update({ ...EMPTY_STATE });
   }
 
+  function refreshSaved() {
+    const result = readSaved();
+    savedIds = result.ids;
+    canSave = result.available;
+    if (!canSave) savedOnly = false;
+  }
+  function saveClick(event: MouseEvent) {
+    const button =
+      event.target instanceof Element
+        ? event.target.closest<HTMLButtonElement>("button[data-save-slug]")
+        : null;
+    if (!button || !canSave) return;
+    const next = toggleSaved(savedIds, button.dataset.saveSlug ?? "");
+    if (writeSaved(next)) {
+      const removingFromView =
+        savedOnly && savedIds.includes(button.dataset.saveSlug ?? "");
+      savedIds = next;
+      if (removingFromView)
+        document.querySelector<HTMLInputElement>("#saved-only")?.focus();
+    } else {
+      canSave = false;
+      savedOnly = false;
+    }
+  }
   onMount(() => {
     function restore() {
       cancelPendingSearch();
@@ -78,11 +135,22 @@
       );
     }
     restore();
+    refreshSaved();
     ready = true;
+    const storageChanged = (event: StorageEvent) => {
+      if (event.key === SAVED_KEY || event.key === null) refreshSaved();
+    };
+    const container = cardContainer;
+    container?.addEventListener("click", saveClick);
+    window.addEventListener("storage", storageChanged);
+    window.addEventListener("pageshow", refreshSaved);
     window.addEventListener("popstate", restore);
     return () => {
       cancelPendingSearch();
       window.removeEventListener("popstate", restore);
+      window.removeEventListener("storage", storageChanged);
+      window.removeEventListener("pageshow", refreshSaved);
+      container?.removeEventListener("click", saveClick);
     };
   });
 </script>
@@ -192,6 +260,22 @@
         >
       </div>
     </div>
+    <div hidden={!ready} class="saved-filter">
+      <label
+        ><input
+          id="saved-only"
+          type="checkbox"
+          bind:checked={savedOnly}
+          disabled={!canSave}
+        /> Saved on this device only</label
+      >
+      <p>Saved in this browser. No account or cross-device sync.</p>
+      <p role="status">
+        {canSave
+          ? ""
+          : "Saving is unavailable in this browser. You can still browse every dossier."}
+      </p>
+    </div>
     <p class="filter-note">
       Filters combine. Research status matches any assessed territory; country
       of origin is separate from rights territory.
@@ -240,6 +324,25 @@
     background: var(--color-paper);
     color: var(--color-ink);
     border-radius: 0;
+  }
+  .saved-filter {
+    margin-top: 1.5rem;
+  }
+  .saved-filter label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px;
+  }
+  .saved-filter input {
+    width: 24px;
+    height: 24px;
+    min-height: 24px;
+    flex: 0 0 24px;
+    accent-color: var(--color-ink);
+  }
+  .saved-filter p {
+    font-size: 0.9rem;
   }
   .search-field {
     margin-bottom: 1.25rem;
