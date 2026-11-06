@@ -1,15 +1,13 @@
 ---
+import type { RightsStatus } from "../../schemas";
+import { STATUS_LABELS } from "../../lib/format";
+
 interface Props {
-  status:
-    "research-pending" | "archive-supported" | "evidence-reviewed" | "disputed";
+  status: RightsStatus;
 }
 const { status } = Astro.props;
-const labels = {
-  "research-pending": "Research pending",
-  "archive-supported": "Archive supported",
-  "evidence-reviewed": "Evidence reviewed",
-  disputed: "Disputed",
-};
 ---
 
-<span class:list={["status-badge", `status-${status}`]}>{labels[status]}</span>
+<span class:list={["status-badge", `status-${status}`]}>
+  {STATUS_LABELS[status]}
+</span>
