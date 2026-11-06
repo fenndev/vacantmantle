@@ -9,7 +9,7 @@ debutDisplay: "1941"
 shortPitch: A neighborhood pharmacist turned skull-emblazoned strongman by his own chemical discovery.
 archetypes: [science-hero, masked-vigilante]
 abilities:
-  - text: After inhaling vapor from his experimental formic ether, Bob breaks a chair and lifts a safe.
+  - text: After inhaling vapor from his experimental formic ether, Bob breaks a tabletop just by leaning on it and lifts a safe.
     sourceIds: [ia-58-20230311]
     pageLocator: "06.jpg, panels 3–6"
   - text: Stops a runaway train by bracing against its front.
