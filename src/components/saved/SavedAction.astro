@@ -1,0 +1,30 @@
+---
+import Button from "../ui/Button.astro";
+interface Props {
+  slug: string;
+  name: string;
+}
+const { slug, name } = Astro.props;
+---
+
+<div class="saved-action" data-saved-control hidden>
+  <Button
+    variant="secondary"
+    data-save-slug={slug}
+    data-save-name={name}
+    aria-pressed="false"
+    disabled
+  >
+    Save on this device
+  </Button>
+  <p>On this device only. No account or cross-device sync.</p>
+</div>
+<style>
+  .saved-action {
+    margin-block: 1rem;
+  }
+  p {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+  }
+</style>

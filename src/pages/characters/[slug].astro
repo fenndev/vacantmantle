@@ -11,6 +11,7 @@ import StatusBadge from "../../components/ui/StatusBadge.astro";
 import ProfileSection from "../../components/profile/ProfileSection.astro";
 import CitationLinks from "../../components/profile/CitationLinks.astro";
 import RelatedCharacters from "../../components/profile/RelatedCharacters.astro";
+import ProfileSave from "../../components/profile/ProfileSave.astro";
 import SourceList from "../../components/profile/SourceList.astro";
 import {
   buildRosterIndex,
@@ -65,6 +66,7 @@ const sections = [
           <NarrationCaption>Character dossier</NarrationCaption>
           <h1>{d.name}</h1>
           <p class="deck">{d.shortPitch}</p>
+          <ProfileSave slug={character.id} name={d.name} />
           <CitationLinks ids={d.sourceIds} sources={sources} />
           <dl class="intro-facts">
             <div>

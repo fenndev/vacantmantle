@@ -1,0 +1,10 @@
+---
+import SavedToggle from "../saved/SavedToggle.svelte";
+interface Props {
+  slug: string;
+  name: string;
+}
+const { slug, name } = Astro.props;
+---
+
+<SavedToggle slug={slug} name={name} client:load />

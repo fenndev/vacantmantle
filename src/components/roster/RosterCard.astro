@@ -1,4 +1,5 @@
 ---
+import SavedAction from "../saved/SavedAction.astro";
 import CoverCard from "../cover/CoverCard.astro";
 import type { RosterEntry } from "../../lib/roster";
 interface Props {
@@ -7,6 +8,21 @@ interface Props {
 const { entry } = Astro.props;
 ---
 
-<li data-roster-slug={entry.slug}>
+<li class="roster-item" data-roster-slug={entry.slug}>
   <CoverCard entry={entry} />
+  <SavedAction slug={entry.slug} name={entry.name} />
 </li>
+<style>
+  .roster-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .roster-item[hidden] {
+    display: none;
+  }
+  .roster-item :global(.cover-card) {
+    height: auto;
+    flex: 1 1 auto;
+  }
+</style>
