@@ -1,6 +1,6 @@
 # Roadmap — first release
 
-Each work package (WP) is one PR. Issues mirror this file (WP-NN is issue #NN, e.g. WP-03 → #3); keep both in sync when a WP merges.
+Each work package (WP) is one PR. Issues mirror this file; keep both in sync when a WP merges. WP-01 to WP-10 are issues #1 to #10; later WPs list their issue number in the table.
 
 ```
 WP-00 foundation ─┬─► WP-01 design system ─┬─► WP-03 roster ──┬─► WP-05 home ───┐
@@ -11,21 +11,28 @@ WP-00 foundation ─┬─► WP-01 design system ─┬─► WP-03 roster ─�
                                            └─► WP-08 about ─────────────────────┘
 ```
 
-WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run in parallel (disjoint files).
+WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run in parallel (disjoint files). WP-11 (print restyle) runs alongside them: it changes token values, fonts and component CSS but keeps token and component names, so page PRs that use only tokens and components are unaffected.
 
-| WP  | Title                                         | Owner  | Depends on | Status  |
-| --- | --------------------------------------------- | ------ | ---------- | ------- |
-| 00  | Foundation: tooling, schemas, seed data, docs | claude | —          | merged  |
-| 01  | Design system and site shell                  | codex  | 00         | ready   |
-| 02  | Data access layer and roster filter logic     | claude | 00         | merged  |
-| 03  | Roster page and search island                 | codex  | 01, 02     | blocked |
-| 04  | Character profile pages                       | codex  | 01, 02     | blocked |
-| 05  | Homepage                                      | codex  | 03, 04     | blocked |
-| 06  | Creator toolkits and worksheets               | codex  | 01, 02     | blocked |
-| 07  | Trademark and public domain guides            | codex  | 01         | blocked |
-| 08  | About and methodology                         | codex  | 01         | blocked |
-| 09  | Saved characters (optional)                   | codex  | 03, 04     | blocked |
-| 10  | QA, end-to-end tests, README, handoff         | claude | 03–08      | blocked |
+| WP  | Title                                                       | Owner  | Depends on             | Status  |
+| --- | ----------------------------------------------------------- | ------ | ---------------------- | ------- |
+| 00  | Foundation: tooling, schemas, seed data, docs               | claude | —                      | merged  |
+| 01  | Design system and site shell                                | codex  | 00                     | merged  |
+| 02  | Data access layer and roster filter logic                   | claude | 00                     | merged  |
+| 03  | Roster page and search island                               | codex  | 01, 02                 | ready   |
+| 04  | Character profile pages                                     | codex  | 01, 02                 | ready   |
+| 05  | Homepage                                                    | codex  | 03, 04                 | blocked |
+| 06  | Creator toolkits and worksheets                             | codex  | 01, 02                 | ready   |
+| 07  | Trademark and public domain guides                          | codex  | 01                     | ready   |
+| 08  | About and methodology                                       | codex  | 01                     | ready   |
+| 09  | Saved characters (optional)                                 | codex  | 03, 04                 | blocked |
+| 10  | QA, end-to-end tests, README, handoff                       | claude | 03–08, 11–15, 17       | blocked |
+| 11  | Print restyle: CMYK palette, halftone, lettering (#14)      | codex  | 01                     | ready   |
+| 12  | Comic page kit: panel grids, captions, bursts, folios (#16) | codex  | 11                     | blocked |
+| 13  | Character cards as original comic covers (#17)              | codex  | 03, 04, 11             | blocked |
+| 14  | Comic-book 404 splash page (#18)                            | codex  | 11, 12                 | blocked |
+| 15  | Comic composition pass across all pages (#19)               | codex  | 12, 03, 04, 06, 07, 08 | blocked |
+| 16  | Design and evidence lint guardrails in CI (#20)             | claude | —                      | ready   |
+| 17  | Browser smoke tests for every route in CI (#21)             | claude | —                      | ready   |
 
 ---
 
@@ -123,6 +130,28 @@ WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run
 ## WP-09 — Saved characters (optional, codex)
 
 localStorage-only save/unsave button on cards and profiles, a saved filter on the roster, clear "saved on this device only" wording, graceful failure when storage is unavailable.
+
+## WP-11 — Print restyle: CMYK palette, halftone, lettering (codex, #14)
+
+Owner direction, 2026-11-06 (see the amendment at the top of `docs/brief/BUILD_BRIEF.md`).
+
+**Files in scope:** `src/styles/global.css`, `src/components/ui/**`, `src/components/site/**`, `src/pages/styleguide.astro`, `package.json`/`package-lock.json` (fonts only), `tests/palette-tokens.test.ts`, `README.md` (font licenses section only).
+
+**Acceptance criteria**
+
+- Every `--color-*` hex token in `global.css` is a printable mix from `src/lib/palette.ts` (64 CMY four-step mixes + K100). Add `tests/palette-tokens.test.ts` that reads `global.css` and fails on any token where `isPrintable` is false. Keep existing token names (`paper`, `paper-deep`, `ink`, `vermilion`, `yellow`, `blue`) as the semantic API, changing only their values; you may add `cyan` and `magenta`. Recommended values: paper C0M0Y0 `#f4ecd8`, ink K100 `#191513`, vermilion C0M100Y100 `#d72a0d`, yellow C0M0Y100 `#f4d519`, blue C100M50Y0 `#245e90`, paper-deep C0M0Y25 `#f4e6a8`.
+- No raw colours anywhere else in CSS or components: no hex, `rgb()`, `hsl()`, named colours or `color-mix()` outside the `@theme` tokens. `transparent` and `currentColor` are fine.
+- Halftone screens: CSS-only (radial-gradient or original SVG) dot patterns in a single plate colour at the traditional screen angles (C 15°, M 75°, Y 0°, K 45°), at 25% and 50% coverage. Provide utilities (e.g. `.screen-m-25`, `.screen-c-50`) and use them for large decorative fills, panel backgrounds behind display type, and margins. Flat tints, never dots, behind body text and small text. Patterns stay fixed (no animation) and must not cause horizontal overflow.
+- Lettering: self-hosted open-licensed fonts via `@fontsource`. Bangers (OFL) for display titles; Comic Neue (OFL) for speech balloons, captions and short labels. Body copy stays the readable system sans; no all-caps body text. Add both licences to the README.
+- Contrast: recompute with `contrastRatio` from `src/lib/palette.ts` and update the comment in `global.css`. Small text only on pairs ≥ 4.5:1; vermilion stays decorative or large-text only.
+- Styleguide shows the palette (each token with its CMYK mix label), every halftone utility and both lettering styles.
+- 375px/1280px checks, keyboard focus still visible on every tone, reduced motion respected. `npm run verify` passes.
+
+**Out of scope:** page content; `src/lib/palette.ts` (lead-owned, so request changes in the PR instead).
+
+## WP-12 to WP-17
+
+Full specs live in their issues (#16 to #21). Summary: WP-12 builds the comic page kit (`src/components/comic/**`); WP-13 turns character cards into original cover designs; WP-14 is the 404 splash; WP-15 applies the kit across every page once they exist. WP-16 (lint) and WP-17 (browser smoke tests) are CI guardrails owned by Claude, so every Codex PR is checked automatically.
 
 ## WP-10 — QA, end-to-end tests, README, handoff (claude)
 
