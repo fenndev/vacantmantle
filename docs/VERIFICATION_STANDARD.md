@@ -32,10 +32,14 @@ All of:
 All of:
 
 1. The FA is a US publication from 1931–1963.
-2. Renewal coverage for the FA's renewal window is **complete**: the indexed renewal sources cover both renewal years for periodicals and for contributions to periodicals.
+2. Renewal coverage for the FA's renewal window is **complete**, or, for an FA published 1931–1949, Penn's periodical renewal inventory (see below) clears it: the indexed renewal sources cover both renewal years for periodicals and for contributions to periodicals.
 3. No renewal matches the FA issue, its series in the FA year, or the FA story. Matching uses the series title, publisher, issue number and date, with fuzzy matching for title variants; any candidate above the review threshold counts as a match.
 4. Every source puts the publication date inside one decade's renewal logic, so no date conflict moves the renewal window.
 5. No It's Complicated trigger applies.
+
+#### Penn's periodical renewal inventory
+
+The University of Pennsylvania's _First copyright renewals for periodicals_ (CC0) aims to list every periodical with an issue or contribution renewed in 1958–1977, which covers the renewal windows of issues published 1931–1949 completely. (1950 issues are excluded because their window reaches into 1978.) For an FA in that range, the inventory clears the FA when it **lists the series' renewed issues and the FA issue is not among them**, **reports no issue renewals for the series**, or **does not list the series at all**, and in each case records no contribution renewals. This yields Probably Public with the rule `probably.serial-inventory`. The series is matched by the GCD link Penn gives, never by title alone.
 
 ### Maybe Public
 
@@ -44,7 +48,9 @@ The FA is a US publication from 1931–1963, no exact renewal match was found, a
 - renewal coverage for the window is incomplete (for example, renewals filed 1978 or later that are not machine-readable);
 - a fuzzy renewal candidate sits below the match threshold but above the noise floor;
 - sources disagree on the publication year;
-- the FA comes from a reprint, annual or giveaway whose registration practice is unclear.
+- the FA comes from a reprint, annual or giveaway whose registration practice is unclear;
+- the periodical inventory shows renewed contributions (individual stories) in the series, and the FA story was not checked;
+- the series has renewed issues in the inventory, but the FA issue could not be matched against its list.
 
 ### It's Complicated
 
@@ -55,11 +61,12 @@ Any of:
 - **Defining traits came later:** sources show that well-known traits (name, costume, powers) first appeared after the FA, in a renewed or later work.
 - **Non-comic origin:** the character originated in a newspaper strip, pulp, radio or film property with separate rights.
 - **Conflicting records:** sources disagree on the FA issue or the publisher.
+- **Renewed debut, free later appearances:** the FA issue was renewed (so it stays protected for 95 years from publication), but issue-level records show later appearances that were not renewed. Elements first published in those later issues may be free; the debut is not. Example: the Black Terror, whose debut in Exciting Comics #9 (May 1941) was renewed in 1968 (R449263).
 - **Foreign origin:** the FA is not a US publication. Outside the first wave, but flagged if encountered.
 
 ### Not public (not listed)
 
-- A renewal matching the FA issue, series-year or story was found.
+- A renewal matching the FA issue, series-year or story was found, or the periodical inventory lists the FA issue as renewed, and no later appearance is known to be unrenewed.
 - The FA is after 1963, which is outside the automated rules.
 
 ## What every badge shows

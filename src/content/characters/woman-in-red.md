@@ -27,7 +27,7 @@ sourceIds:
     dc-database-peggy-allen-earth-abc,
   ]
 editorialState: published
-featured: true
+featured: false
 reviewedAt: "2026-11-06"
 ---
 

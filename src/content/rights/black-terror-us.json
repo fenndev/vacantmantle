@@ -3,20 +3,21 @@
   "subjectType": "character",
   "subjectId": "black-terror",
   "territory": "US",
-  "status": "archive-supported",
+  "status": "disputed",
   "scope": "The Black Terror as published beginning in Exciting Comics #9. Excludes Dynamite's Black Terror: Dark Years and any other modern material, including covers.",
-  "rationale": "An archive index lists the debut feature. A Wikimedia Commons record asserts that no renewal was found for the cover; that is a third-party assertion about the cover only, and the underlying records have not been independently checked.",
+  "rationale": "The debut issue's copyright was renewed: the 1968 Catalog of Copyright Entries records Popular Library's renewal of Exciting Comics v.3 no.3 (May 1941) on 25 Nov 1968 (R449263), which keeps it protected until the end of 2036. A Wikimedia Commons record asserting that no renewal was found is contradicted by that entry. Later appearances may not all have been renewed; that has not been checked issue by issue.",
   "evidenceIds": [
-    "cbp-exciting-comics-9",
+    "cce-1968-periodicals-renewals-exciting-comics",
+    "penn-serials-exciting-comics",
     "gcd-black-terror-exciting",
     "commons-exciting-comics-9-cover",
     "usco-circular-22",
     "usco-circular-14"
   ],
   "unresolvedQuestions": [
-    "Cover month disputed (January vs. May 1941).",
-    "Independent renewal search not performed.",
-    "Story-specific details of the origin and powers not checked against the original issue."
+    "Which later Exciting Comics and Black Terror issues were not renewed, and which character elements first appear in them.",
+    "Current holder of the renewed copyright not traced.",
+    "Cover month disputed (January vs. May 1941)."
   ],
   "assessedAt": "2026-11-06",
   "reviewedAt": "2026-11-06",

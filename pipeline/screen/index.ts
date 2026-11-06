@@ -6,12 +6,18 @@
  * changing this file, its tests and the standard together (AGENTS.md rule 2).
  */
 
-export const STANDARD_VERSION = "2026-11-06";
+export const STANDARD_VERSION = "2026-11-06.2";
 
 /** Last year whose US works have passed the maximum 95-year term. */
 export const TERM_YEARS = 96;
 /** Earliest and latest publication years governed by the renewal rule. */
 export const RENEWAL_ERA = { from: 1931, to: 1963 } as const;
+/**
+ * Last publication year whose issue and contribution renewals Penn's periodical
+ * inventory states it covers completely (renewals filed 1958-1977 for 1931-1950
+ * issues). 1950 is excluded because its renewal window reaches into 1978.
+ */
+export const SERIAL_INVENTORY_TO = 1949;
 
 export type Tier =
   "verified" | "probably" | "maybe" | "complicated" | "not-public";
@@ -64,8 +70,36 @@ export interface ScreenInput {
     coverage: "complete" | "partial" | "missing";
     /** Highest-scoring renewal candidate for the work (0..1), or null if none. */
     bestScore: number | null;
+    /** Issue-level periodical renewal evidence (Penn inventory), when loaded. */
+    serial?: SerialEvidence;
+    /**
+     * Later appearances (after the first) whose issues are public: term expired,
+     * or not renewed per issue-level evidence. When the debut was renewed, these
+     * make the character "It's Complicated" instead of not public.
+     */
+    unrenewedLaterAppearances?: number;
   };
   signals: readonly { kind: SignalKind; detail: string }[];
+}
+
+export interface SerialEvidence {
+  /**
+   * issue-renewed: the inventory lists this exact issue as renewed.
+   * issue-not-renewed: the series' complete renewed-issue list omits this issue.
+   * no-issue-renewals: the inventory reports no issue renewals for the series.
+   * series-not-listed: the inventory is loaded and has no entry for the series.
+   * unmatched: the series has renewals but this issue could not be matched to the list.
+   */
+  issues:
+    | "issue-renewed"
+    | "issue-not-renewed"
+    | "no-issue-renewals"
+    | "series-not-listed"
+    | "unmatched";
+  /** Contribution (story-level) renewals in the series. */
+  contributions: "renewed" | "none-found" | "unknown";
+  /** Human-readable source name, shown in reasons. */
+  source: string;
 }
 
 export interface Thresholds {
@@ -118,13 +152,28 @@ export function screen(
 
   // --- Not public ---------------------------------------------------------
   const renewed = renewal.bestScore !== null && renewal.bestScore >= t.match;
+  const serial = renewal.serial;
+  const debutRenewed = renewed || serial?.issues === "issue-renewed";
+  const laterFree = renewal.unrenewedLaterAppearances ?? 0;
   // A renewal only matters while the term could still be running.
-  if (renewed && latest !== undefined && latest > cutoff)
-    hit(
-      "not-public",
-      "not-public.renewal-found",
-      "A renewal registration matching the first appearance was found.",
-    );
+  if (debutRenewed && latest !== undefined && latest > cutoff) {
+    const via = renewed
+      ? "A renewal registration matching the first-appearance issue was found"
+      : `${serial?.source ?? "The periodical inventory"} lists the first-appearance issue's copyright as renewed`;
+    const until = `protected until the end of ${latest + 95}`;
+    if (laterFree > 0)
+      hit(
+        "complicated",
+        "complicated.debut-renewed",
+        `${via} (${until}), but ${laterFree} later appearance${laterFree === 1 ? " was" : "s were"} not renewed. Elements first published in those later issues may be free; the debut is not.`,
+      );
+    else
+      hit(
+        "not-public",
+        renewed ? "not-public.renewal-found" : "not-public.issue-renewed",
+        `${via} (${until}).`,
+      );
+  }
   if (earliest !== undefined && earliest > RENEWAL_ERA.to)
     hit(
       "not-public",
@@ -190,9 +239,32 @@ export function screen(
     // Renewal era: at least one source year is after the cutoff and the work
     // starts on or before 1963.
     const inEra = latest > cutoff && earliest <= RENEWAL_ERA.to;
-    if (inEra && !renewed) {
+    // Penn's inventory stands in for complete coverage of 1931-1949 issues when
+    // it shows no issue renewal and no contribution renewal for the series.
+    const serialClears =
+      serial !== undefined &&
+      latest <= SERIAL_INVENTORY_TO &&
+      (serial.issues === "issue-not-renewed" ||
+        serial.issues === "no-issue-renewals" ||
+        serial.issues === "series-not-listed") &&
+      (serial.contributions === "none-found" ||
+        (serial.issues === "series-not-listed" &&
+          serial.contributions === "unknown"));
+    if (inEra && !debutRenewed) {
       const gaps: Hit[] = [];
-      if (renewal.coverage !== "complete")
+      if (serial?.contributions === "renewed")
+        gaps.push({
+          tier: "maybe",
+          ruleId: "maybe.contribution-renewals",
+          reason: `${serial.source} shows renewed contributions (individual stories) in this series; the first-appearance story was not checked.`,
+        });
+      if (serial?.issues === "unmatched")
+        gaps.push({
+          tier: "maybe",
+          ruleId: "maybe.serial-unmatched",
+          reason: `${serial.source} lists renewals in this series, but this issue could not be matched against them.`,
+        });
+      if (renewal.coverage !== "complete" && !serialClears)
         gaps.push({
           tier: "maybe",
           ruleId: "maybe.coverage-gap",
@@ -236,12 +308,28 @@ export function screen(
 
       if (gaps.length > 0)
         for (const g of gaps) hit(g.tier, g.ruleId, g.reason);
-      else {
+      else if (renewal.coverage === "complete") {
         const [a, b] = renewalWindow(earliest);
         hit(
           "probably",
           "probably.no-renewal",
           `First published in ${earliest}; renewal records for ${a}–${b} are complete and show no renewal.`,
+        );
+      } else if (serial) {
+        const detail = {
+          "issue-not-renewed":
+            "lists the series' renewed issues, and this issue is not among them",
+          "no-issue-renewals": "reports no issue renewals for this series",
+          "series-not-listed":
+            "does not list this series, and it aims to list every periodical with renewed 1931–1950 issues or contributions",
+        }[
+          serial.issues as
+            "issue-not-renewed" | "no-issue-renewals" | "series-not-listed"
+        ];
+        hit(
+          "probably",
+          "probably.serial-inventory",
+          `First published in ${earliest}; ${serial.source} ${detail}, and no contribution renewals are recorded.`,
         );
       }
     }
