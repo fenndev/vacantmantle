@@ -1,0 +1,83 @@
+---
+import Panel from "../ui/Panel.astro";
+import Caption from "../ui/Caption.astro";
+import ArtworkPending from "../ui/ArtworkPending.astro";
+import StatusBadge from "../ui/StatusBadge.astro";
+import type { RosterEntry } from "../../lib/roster";
+import { countryName, NOT_ESTABLISHED } from "../../lib/format";
+interface Props {
+  entry: RosterEntry;
+}
+const { entry } = Astro.props;
+---
+
+<a class="featured-hero" href={`/characters/${entry.slug}`}>
+  <Panel>
+    <div class="hero-art">
+      <ArtworkPending />
+    </div>
+    <div class="hero-copy">
+      <Caption>
+        {entry.archetypes.map((a) => a.replaceAll("-", " ")).join(" · ")}
+      </Caption>
+      <h3>{entry.name}</h3>
+      <p>{entry.summary}</p>
+      <p class="cover-details">
+        Origin: {countryName(entry.originCountry)} · Debut:{" "}
+        {entry.debutLabel ?? NOT_ESTABLISHED}
+      </p>
+      <div class="statuses">
+        {entry.assessments.map((a) => (
+          <p>
+            {countryName(a.territory)} assessment:{" "}
+            <StatusBadge status={a.status} />
+          </p>
+        ))}
+      </div>
+      <p class="read-dossier">
+        Open the dossier <span aria-hidden="true">→</span>
+      </p>
+    </div>
+  </Panel>
+</a>
+<style>
+  .featured-hero {
+    display: block;
+    text-decoration: none;
+    color: var(--color-ink);
+    height: 100%;
+  }
+  .featured-hero :global(.comic-panel) {
+    height: calc(100% - 6px);
+    padding: 0;
+  }
+  .hero-copy {
+    padding: 1.5rem;
+  }
+  .hero-art :global(.artwork-pending) {
+    min-height: 12rem;
+  }
+  .hero-art :global(.artwork-pending p:last-child) {
+    font-size: 0.9rem;
+  }
+  h3 {
+    font: clamp(2rem, 4vw, 3rem)/1.1 var(--font-display);
+    margin-block: 1rem;
+  }
+  .featured-hero:hover h3 {
+    text-decoration: underline;
+  }
+  .cover-details {
+    font: 700 1rem/1.5 var(--font-lettering);
+    margin-block: 1rem;
+  }
+  .statuses {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .read-dossier {
+    font: 700 1.1rem/1.5 var(--font-lettering);
+    margin-top: 1rem;
+    text-decoration: underline;
+  }
+</style>

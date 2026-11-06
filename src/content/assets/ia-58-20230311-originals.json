@@ -1,0 +1,19 @@
+{
+  "id": "ia-58-20230311-originals",
+  "characterId": "black-terror",
+  "assetType": "archival-scan",
+  "title": "Exciting Comics #9 — Internet Archive originals",
+  "externalUrl": "https://archive.org/details/58_20230311",
+  "fileType": "image/jpeg",
+  "creator": "Better Publications (Nedor/Standard family)",
+  "originalEditorial": false,
+  "sourcePublicationId": "exciting-comics-9",
+  "pageLocator": "Cover file: 01.jpg",
+  "pixelDimensions": {
+    "width": 800,
+    "height": 1141
+  },
+  "transformations": [],
+  "rightsBasis": "The uploader applies a Public Domain Mark at https://creativecommons.org/publicdomain/mark/1.0/; this is a third-party assertion only. Provenance and the verified cover-file hashes are recorded in source ia-58-20230311 (S17). The existing U.S. character-level assessment black-terror-us is archive-supported; it is not an asset-level clearance. No scan download is enabled.",
+  "downloadEnabled": false
+}
