@@ -14,3 +14,6 @@ playwright-report/
 # Generated fixture and pipeline databases
 *.sqlite
 *.sqlite-journal
+
+# GCD raw dumps and download metadata (never commit upstream bulk data)
+.cache/gcd/
