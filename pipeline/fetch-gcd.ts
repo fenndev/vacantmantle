@@ -8,8 +8,9 @@ import { DatabaseSync } from "node:sqlite";
 import { pipeline } from "node:stream/promises";
 import { spawn } from "node:child_process";
 import { openDb } from "./db.ts";
-import { fetchGcd, fileHash } from "./sources/gcd/fetch.ts";
+import { fetchGcd } from "./sources/gcd/fetch.ts";
 import { importGcd } from "./sources/gcd/import.ts";
+import { selectDump } from "./sources/gcd/releases.ts";
 
 export async function extractSqlite(
   zipPath: string,
@@ -80,7 +81,13 @@ async function main(args: string[]): Promise<void> {
     if (
       !flag ||
       !value ||
-      !["--dump", "--retrieved-at", "--db", "--cache-dir"].includes(flag) ||
+      ![
+        "--dump",
+        "--retrieved-at",
+        "--dump-date",
+        "--db",
+        "--cache-dir",
+      ].includes(flag) ||
       flags.has(flag)
     )
       throw new Error(
@@ -92,25 +99,46 @@ async function main(args: string[]): Promise<void> {
     flags.get("--cache-dir") ??
       `.cache/gcd/${new Date().toISOString().slice(0, 10)}`,
   );
-  let sourcePath = flags.get("--dump");
-  let retrievedAt = flags.get("--retrieved-at");
-  let snapshotHash: string;
-  if (sourcePath) {
-    if (!retrievedAt)
-      throw new Error(
-        "Local dumps require their original --retrieved-at timestamp",
-      );
-    sourcePath = resolve(sourcePath);
-    snapshotHash = await fileHash(sourcePath);
-  } else {
-    const snapshot = await fetchGcd({
-      cacheDir,
-      username: process.env.GCD_USERNAME,
-      password: process.env.GCD_PASSWORD,
-    });
-    retrievedAt = snapshot.retrievedAt;
-    snapshotHash = snapshot.sha256;
-    sourcePath = await extractSqlite(snapshot.path, cacheDir);
+  const snapshot = await selectDump({
+    cacheDir,
+    ...(flags.has("--dump")
+      ? { localPath: resolve(flags.get("--dump")!) }
+      : {}),
+    ...(flags.has("--retrieved-at")
+      ? { retrievedAt: flags.get("--retrieved-at")! }
+      : {}),
+    ...(flags.has("--dump-date")
+      ? { dumpDate: flags.get("--dump-date")! }
+      : {}),
+    ...(process.env.GITHUB_TOKEN ? { token: process.env.GITHUB_TOKEN } : {}),
+    direct: () =>
+      fetchGcd({
+        cacheDir,
+        username: process.env.GCD_USERNAME,
+        password: process.env.GCD_PASSWORD,
+      }),
+  });
+  console.log(
+    JSON.stringify({
+      source: snapshot.method,
+      releaseTag: snapshot.releaseTag,
+      dumpDate: snapshot.dumpDate,
+      bytes: snapshot.bytes,
+      sha256: snapshot.sha256,
+    }),
+  );
+  let sourcePath = snapshot.path;
+  const handle = await open(sourcePath, "r"),
+    header = Buffer.alloc(16);
+  try {
+    await handle.read(header, 0, 16, 0);
+  } finally {
+    await handle.close();
+  }
+  if (header.toString() !== "SQLite format 3\0") {
+    if (header.subarray(0, 2).toString() !== "PK")
+      throw new Error("GCD snapshot must be SQLite or a ZIP container");
+    sourcePath = await extractSqlite(sourcePath, cacheDir);
   }
   const output = resolve(flags.get("--db") ?? "vacantmantle.sqlite");
   if (output === sourcePath)
@@ -119,10 +147,25 @@ async function main(args: string[]): Promise<void> {
   const source = new DatabaseSync(sourcePath, { readOnly: true });
   const db = openDb(output);
   try {
-    const counts = importGcd(source, db, { retrievedAt: retrievedAt! });
+    const counts = importGcd(source, db, {
+      retrievedAt: snapshot.retrievedAt,
+      snapshot: {
+        method: snapshot.method,
+        sha256: snapshot.sha256,
+        bytes: snapshot.bytes,
+        releaseTag: snapshot.releaseTag,
+        dumpDate: snapshot.dumpDate,
+        url: snapshot.url,
+      },
+    });
     console.log(
       JSON.stringify(
-        { source: "gcd", snapshotSha256: snapshotHash, retrievedAt, counts },
+        {
+          source: "gcd",
+          snapshotSha256: snapshot.sha256,
+          retrievedAt: snapshot.retrievedAt,
+          counts,
+        },
         null,
         2,
       ),

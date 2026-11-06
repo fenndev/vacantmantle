@@ -46,7 +46,17 @@ const nonempty = (value: SQLInputValue | undefined) =>
 export function importGcd(
   source: DatabaseSync,
   db: DatabaseSync,
-  opts: { retrievedAt: string },
+  opts: {
+    retrievedAt: string;
+    snapshot?: {
+      method: string;
+      sha256: string;
+      bytes: number;
+      releaseTag: string | null;
+      dumpDate: string | null;
+      url: string | null;
+    };
+  },
 ): ImportCounts {
   if (!Number.isFinite(Date.parse(opts.retrievedAt)))
     throw new Error("A retrieval timestamp is required");
@@ -218,6 +228,21 @@ export function importGcd(
       ["name", "url", "licence", "retrieved_at"],
       "GCD bulk data distribution terms",
     );
+    if (opts.snapshot) {
+      if (
+        !/^[0-9a-f]{64}$/.test(opts.snapshot.sha256) ||
+        !Number.isSafeInteger(opts.snapshot.bytes) ||
+        opts.snapshot.bytes < 1
+      )
+        throw new Error("Invalid GCD snapshot audit");
+      for (const field of Object.keys(opts.snapshot))
+        cite(
+          "sources",
+          "gcd",
+          ["snapshot_" + field],
+          JSON.stringify(opts.snapshot),
+        );
+    }
     // TEMP tables are connection-local; the downloaded database stays read-only.
     source.exec(
       "CREATE TEMP TABLE IF NOT EXISTS vm_gcd_issues(id INTEGER PRIMARY KEY); DELETE FROM vm_gcd_issues; CREATE TEMP TABLE IF NOT EXISTS vm_gcd_stories(id INTEGER PRIMARY KEY); DELETE FROM vm_gcd_stories; CREATE TEMP TABLE IF NOT EXISTS vm_gcd_characters(id INTEGER PRIMARY KEY); DELETE FROM vm_gcd_characters;",
