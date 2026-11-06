@@ -11,6 +11,7 @@ nvm use            # Node 22.23.4+ (see .nvmrc)
 npm ci
 npm run dev        # http://localhost:4321
 npm run verify     # format, type checks, tests, production build
+npm run test:e2e   # browser smoke tests against the build (run after verify)
 ```
 
 ## Static hosting
