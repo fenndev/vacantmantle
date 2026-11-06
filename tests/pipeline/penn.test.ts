@@ -113,6 +113,17 @@ describe("conservative issue matching", () => {
       ).status,
     ).toBe("unmatched");
   });
+  it("does not extend negative coverage to a serial's later printed issues", () => {
+    const extended = { ...serial, completeness: "active/end", last: "1955-12" };
+    expect(
+      matchIssue({ gcdSeriesId: 167, date: "1948-05" }, extended).status,
+    ).toBe("not-renewed");
+    for (const date of ["1950-01", "1952-05", "1955-12"])
+      expect(matchIssue({ gcdSeriesId: 167, date }, extended)).toEqual({
+        status: "unmatched",
+        method: "outside-inventory-coverage",
+      });
+  });
   it("never title-matches unlinked series or matches unreadable designation fields", () => {
     expect(
       matchIssue({ gcdSeriesId: null, date: "1941-05" }, serial).status,

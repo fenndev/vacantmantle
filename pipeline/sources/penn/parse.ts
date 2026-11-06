@@ -1,3 +1,4 @@
+import { SERIAL_INVENTORY_TO } from "../../screen/index.ts";
 import { plainText } from "../renewals/parsers.ts";
 export interface IssueDesignation {
   date: string;
@@ -183,6 +184,8 @@ export function matchIssue(
   if (candidates.length > 1)
     return unmatched("ambiguous-date-missing-volume-number");
   if (sameDate.length) return unmatched("designation-conflict");
+  if (issue.date > `${SERIAL_INVENTORY_TO}-12`)
+    return unmatched("outside-inventory-coverage");
   // active/end means all active issue renewals (checked against Penn HTML).
   // Restrict negative findings to the renewal-era months within printed bounds.
   if (
@@ -194,7 +197,7 @@ export function matchIssue(
     issue.date >= serial.first &&
     issue.date <= serial.last &&
     issue.date >= "1931-01" &&
-    issue.date <= "1963-12"
+    issue.date <= `${SERIAL_INVENTORY_TO}-12`
   )
     return {
       status: "not-renewed",
