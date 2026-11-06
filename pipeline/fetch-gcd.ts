@@ -88,7 +88,10 @@ async function main(args: string[]): Promise<void> {
       );
     flags.set(flag, value);
   }
-  const cacheDir = resolve(flags.get("--cache-dir") ?? ".cache/gcd");
+  const cacheDir = resolve(
+    flags.get("--cache-dir") ??
+      `.cache/gcd/${new Date().toISOString().slice(0, 10)}`,
+  );
   let sourcePath = flags.get("--dump");
   let retrievedAt = flags.get("--retrieved-at");
   let snapshotHash: string;
