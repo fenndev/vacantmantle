@@ -3,55 +3,11 @@
  * Schema shape is validated by Astro at build time and again here, so a bad
  * record fails fast in `npm test` with a readable message.
  */
-import { readdirSync, readFileSync } from "node:fs";
-import { basename, extname, join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { parse as parseYaml } from "yaml";
-import {
-  AssetSchema,
-  CharacterSchema,
-  PublicationSchema,
-  RevivalSchema,
-  RightsAssessmentSchema,
-  SourceSchema,
-} from "../src/schemas";
+import { loadContent } from "./helpers/load-content";
 
-const ROOT = join(import.meta.dirname, "..", "src", "content");
-
-function load<T>(dir: string, schema: { parse: (v: unknown) => T }) {
-  const out = new Map<string, T>();
-  for (const file of readdirSync(join(ROOT, dir))) {
-    const ext = extname(file);
-    if (ext !== ".json" && ext !== ".md") continue;
-    const raw = readFileSync(join(ROOT, dir, file), "utf8");
-    let data: unknown;
-    if (ext === ".md") {
-      const m = raw.match(/^---\n([\s\S]*?)\n---/);
-      if (!m) throw new Error(`${dir}/${file}: missing frontmatter`);
-      data = parseYaml(m[1] ?? "");
-    } else {
-      data = JSON.parse(raw);
-    }
-    const id = basename(file, ext);
-    try {
-      out.set(id, schema.parse(data));
-    } catch (e) {
-      throw new Error(`${dir}/${file}: ${String(e)}`);
-    }
-    const declared = (data as { id?: unknown }).id;
-    if (declared !== undefined && declared !== id) {
-      throw new Error(`${dir}/${file}: id "${String(declared)}" != file name`);
-    }
-  }
-  return out;
-}
-
-const characters = load("characters", CharacterSchema);
-const publications = load("publications", PublicationSchema);
-const sources = load("sources", SourceSchema);
-const rights = load("rights", RightsAssessmentSchema);
-const revivals = load("revivals", RevivalSchema);
-const assets = load("assets", AssetSchema);
+const { characters, publications, sources, rights, revivals, assets } =
+  loadContent();
 
 const has = (m: Map<string, unknown>, id: string) => m.has(id);
 
