@@ -5,15 +5,17 @@
   "territory": "US",
   "status": "disputed",
   "scope": "The Golden Age Woman in Red as published beginning in Thrilling Comics #2. Excludes later versions, including the Earth-ABC version and its ruby-granted powers.",
-  "rationale": "Penn's periodical renewal inventory lists Thrilling Comics as renewed from its first issue onward, including the March 1940 debut issue. If confirmed, the debut is protected until the end of 2035. The underlying 1967 renewal entry has not yet been inspected.",
+  "rationale": "The debut issue's copyright was renewed: the 1967 Catalog of Copyright Entries records Popular Library's renewal of Thrilling Comics v.1 no.2 (March 1940) on 19 Sep 1967 (R417711), which keeps it protected until the end of 2035. Penn's inventory lists the series as renewed from its first issue.",
   "evidenceIds": [
+    "cce-1967-periodicals-renewals-thrilling-comics",
     "penn-serials-thrilling-comics",
     "cbp-thrilling-comics-2",
     "usco-circular-22"
   ],
   "unresolvedQuestions": [
-    "Inspect the 1967 Catalog of Copyright Entries renewal entry for Thrilling Comics v.1 no.2.",
-    "Which later appearances were not renewed.",
+    "Which later Thrilling Comics issues were not renewed, and which character elements first appear in them.",
+    "No matched scan of Thrilling Comics #2 has been found, so the story claims are not page-cited.",
+    "Current holder of the renewed copyright not traced.",
     "Comparison with modern versions pending source review."
   ],
   "assessedAt": "2026-11-06",
