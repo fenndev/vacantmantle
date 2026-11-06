@@ -1,0 +1,69 @@
+---
+import Panel from "../ui/Panel.astro";
+import Caption from "../ui/Caption.astro";
+interface Props {
+  id: string;
+  title: string;
+  editorial?: boolean;
+}
+const { id, title, editorial = false } = Astro.props;
+---
+
+<section id={id} aria-labelledby={`${id}-heading`} class="profile-section">
+  <Panel tone={editorial ? "yellow" : "paper"}>
+    {editorial && (
+      <Caption>New Vacant Mantle material · Not historical canon</Caption>
+    )}
+    <h2 id={`${id}-heading`}>{title}</h2>
+    <div class="profile-prose">
+      <slot />
+    </div>
+  </Panel>
+</section>
+<style>
+  .profile-section {
+    scroll-margin-top: 1.25rem;
+    margin-block: 2rem;
+  }
+  h2 {
+    font: 2.5rem/1.1 var(--font-display);
+    letter-spacing: 0.02em;
+    margin-block: 0.75rem 1.5rem;
+  }
+  .profile-prose {
+    max-width: 75ch;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+  }
+  .profile-prose :global(p + p) {
+    margin-top: 1rem;
+  }
+  .profile-prose :global(h3) {
+    margin-block: 1.5rem 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .profile-prose :global(ul),
+  .profile-prose :global(ol) {
+    padding-left: 1.5rem;
+    list-style: disc;
+    margin-block: 1rem;
+  }
+  .profile-prose :global(li + li) {
+    margin-top: 0.75rem;
+  }
+  .profile-prose :global(dl) {
+    display: grid;
+    gap: 1rem;
+    margin-block: 1rem;
+  }
+  .profile-prose :global(dt) {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  .profile-prose :global(dd) {
+    margin-top: 0.25rem;
+  }
+  .profile-prose :global(a) {
+    text-decoration: underline;
+  }
+</style>

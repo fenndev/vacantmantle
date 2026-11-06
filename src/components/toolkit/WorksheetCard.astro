@@ -1,0 +1,73 @@
+---
+import Panel from "../ui/Panel.astro";
+import Caption from "../ui/Caption.astro";
+import type { Asset } from "../../schemas";
+interface Props {
+  asset: Asset;
+}
+const { asset } = Astro.props;
+---
+
+<a class="worksheet-link" href={asset.localPath} download>
+  <Panel>
+    <Caption>New Vacant Mantle editorial material</Caption>
+    <h2>{asset.title}</h2>
+    <p class="download-label">
+      Download Markdown worksheet <span aria-hidden="true">↓</span>
+    </p>
+    <dl>
+      <div>
+        <dt>Contents</dt>
+        <dd>
+          Research ledger, traits to verify, new adaptation premise, story
+          prompts, evidence checklist and reference leads.
+        </dd>
+      </div>
+      <div>
+        <dt>Provenance</dt>
+        <dd>
+          Original worksheet by {asset.creator}; historical sources are cited
+          inside the file.
+        </dd>
+      </div>
+      <div>
+        <dt>File type</dt>
+        <dd>{asset.fileType} (.md)</dd>
+      </div>
+      <div>
+        <dt>Reuse terms</dt>
+        <dd>{asset.license} · Credit the creator and indicate changes.</dd>
+      </div>
+    </dl>
+    <p>{asset.rightsBasis}</p>
+  </Panel>
+</a>
+<style>
+  .worksheet-link {
+    display: block;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .worksheet-link:hover h2 {
+    text-decoration: underline;
+  }
+  h2 {
+    font: 2.5rem/1.1 var(--font-display);
+    margin-block: 1rem;
+  }
+  .download-label {
+    font: 700 1.1rem/1.5 var(--font-lettering);
+    text-decoration: underline;
+  }
+  dl {
+    display: grid;
+    gap: 1rem;
+    margin-block: 1.5rem;
+  }
+  dt {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  dd {
+    margin-top: 0.25rem;
+  }
+</style>

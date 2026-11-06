@@ -1,20 +1,26 @@
 @import "tailwindcss";
 @import "@fontsource/bangers/400.css";
+@import "@fontsource/comic-neue/400.css";
+@import "@fontsource/comic-neue/700.css";
 
-/* WCAG AA contrast, calculated using sRGB relative luminance:
- * ink/paper 15.13:1; ink/paper-deep 13.20:1; ink/yellow 11.64:1;
- * paper/blue 5.94:1; paper/ink 15.13:1. These pairs support normal text.
- * ink/vermilion 3.80:1 and paper/vermilion 3.98:1 are NOT body-text pairs.
- * Vermilion is decorative only. Focus uses a paper inner ring + ink outline
- * so it remains distinguishable on both light and dark surfaces.
+/* WCAG AA, recomputed with src/lib/palette.ts contrastRatio():
+ * ink/paper 15.40:1; ink/paper-deep 14.45:1; ink/yellow 12.42:1;
+ * paper/blue 5.79:1; paper/ink 15.40:1; ink/cyan 5.75:1.
+ * All support small text. paper/vermilion 4.22:1 and ink/magenta 3.89:1
+ * do not: these inks are decorative or large-text only, never small text.
+ * Dot screens are decorative; body and small text use flat surfaces.
+ * Focus uses a paper inner ring + ink outline, visible on every panel tone.
  */
 @theme {
-  --color-paper: #f5ebd5;
-  --color-paper-deep: #eadcbc;
-  --color-ink: #171717;
-  --color-vermilion: #d8342f;
-  --color-yellow: #f4cd38;
-  --color-blue: #2455ae;
+  --color-paper: #f4ecd8;
+  --color-paper-deep: #f4e6a8;
+  --color-ink: #191513;
+  --color-vermilion: #d72a0d;
+  --color-yellow: #f4d519;
+  --color-blue: #245e90;
+  --color-cyan: #269dbf;
+  --color-magenta: #d72e6e;
+  --font-lettering: "Comic Neue", "Comic Sans MS", cursive;
   --font-display: "Bangers", "Impact", system-ui, sans-serif;
   --font-body:
     ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -226,12 +232,7 @@
     box-shadow: var(--shadow-panel);
   }
   .comic-panel.is-angled::before {
-    clip-path: polygon(
-      1.5% 0,
-      100% 0,
-      98.5% 100%,
-      0 100%
-    ); /* Shape only; child text stays upright. */
+    transform: skewX(-1deg); /* Frame only; text stays upright. */
   }
   .comic-panel.is-angled {
     padding-inline: clamp(1.5rem, 4vw, 3rem);
@@ -255,17 +256,19 @@
     overflow-wrap: anywhere;
   }
   .comic-caption {
+    font-family: var(--font-lettering);
     display: inline-block;
     border: 2px solid var(--color-ink);
     padding: 0.3rem 0.65rem;
     background: var(--color-yellow);
     color: var(--color-ink);
     font-size: 0.8rem;
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: 0.035em;
     line-height: 1.5;
   }
   .speech-balloon {
+    font-family: var(--font-lettering);
     position: relative;
     border: 3px solid var(--color-ink);
     border-radius: 50% / 35%;
@@ -307,6 +310,9 @@
     text-decoration: none;
     transition: transform 120ms ease;
   }
+  .comic-button:focus-visible {
+    box-shadow: 0 0 0 5px var(--color-paper);
+  }
   .button-secondary {
     background: var(--color-paper);
   }
@@ -323,11 +329,12 @@
     box-shadow: none;
   }
   .status-badge {
+    font-family: var(--font-lettering);
     display: inline-block;
     border: 2px solid var(--color-ink);
     padding: 0.3rem 0.65rem;
     font-size: 0.8rem;
-    font-weight: 750;
+    font-weight: 700;
     background: var(--color-paper);
     color: var(--color-ink);
   }
@@ -348,17 +355,75 @@
   .status-research-pending {
     border-style: dashed;
   }
-  .halftone {
+  /* Each square 8px cell has circular area pi*r*r. Radii below give
+   * 25% (2.257px) and 50% (3.192px) ink coverage before antialiasing.
+   * Rotate the plate, not the content. Overflow clips only decorative dots.
+   * Apply screens to decorative fills/margins, not a paragraph container.
+   * .halftone preserves the original utility name as a K25 screen.
+   */
+  .halftone,
+  [class*="screen-c-"],
+  [class*="screen-m-"],
+  [class*="screen-y-"],
+  [class*="screen-k-"] {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--color-paper);
+    --screen-ink: var(--color-ink);
+    --screen-angle: 45deg;
+    --screen-radius: 2.257px;
+  }
+  .halftone::before,
+  [class*="screen-c-"]::before,
+  [class*="screen-m-"]::before,
+  [class*="screen-y-"]::before,
+  [class*="screen-k-"]::before {
+    content: "";
+    position: absolute;
+    width: max(200%, 40rem);
+    aspect-ratio: 1;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+    pointer-events: none;
     background-image: radial-gradient(
-      var(--color-ink) 0.7px,
-      transparent 0.8px
+      circle,
+      var(--screen-ink) 0 var(--screen-radius),
+      transparent calc(var(--screen-radius) + 0.1px)
     );
-    background-size: 7px 7px;
+    background-size: 8px 8px;
+    transform: translate(-50%, -50%) rotate(var(--screen-angle));
+  }
+  .screen-c-25,
+  .screen-c-50 {
+    --screen-ink: var(--color-cyan);
+    --screen-angle: 15deg;
+  }
+  .screen-m-25,
+  .screen-m-50 {
+    --screen-ink: var(--color-magenta);
+    --screen-angle: 75deg;
+  }
+  .screen-y-25,
+  .screen-y-50 {
+    --screen-ink: var(--color-yellow);
+    --screen-angle: 0deg;
+  }
+  .screen-k-25,
+  .screen-k-50 {
+    --screen-ink: var(--color-ink);
+    --screen-angle: 45deg;
+  }
+  .screen-c-50,
+  .screen-m-50,
+  .screen-y-50,
+  .screen-k-50 {
+    --screen-radius: 3.192px;
   }
   .halftone-decoration {
-    min-height: 5rem;
+    min-height: 6rem;
     border: 2px solid var(--color-ink);
-    background-color: var(--color-yellow);
   }
   .artwork-pending {
     min-height: 19rem;
@@ -389,6 +454,23 @@
   .artwork-label {
     font: 2rem/1.2 var(--font-display);
     letter-spacing: 0.03em;
+  }
+  .desktop-nav,
+  .mobile-nav summary,
+  .comic-button {
+    font-family: var(--font-lettering);
+    font-weight: 700;
+  }
+  .masthead {
+    position: relative;
+    border-inline: 3px solid var(--color-ink);
+    padding-inline: 1.25rem;
+  }
+  .site-header {
+    background: var(--color-paper);
+  }
+  .site-footer {
+    border-bottom: 8px double var(--color-ink);
   }
   .reading-main {
     padding-top: 3rem;

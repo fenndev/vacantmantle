@@ -1,0 +1,166 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Panel from "../../components/ui/Panel.astro";
+import Caption from "../../components/ui/Caption.astro";
+import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
+import WorksheetCard from "../../components/toolkit/WorksheetCard.astro";
+import { getContentGraph, getSourceMap } from "../../lib/content";
+const graph = await getContentGraph();
+const sources = await getSourceMap();
+const worksheets = graph.assets.filter(
+  (a) =>
+    a.assetType === "worksheet" &&
+    a.originalEditorial &&
+    a.downloadEnabled &&
+    a.localPath &&
+    graph.characters.get(a.characterId)?.data.editorialState === "published",
+);
+const publicationIds = [
+  ...new Set(
+    worksheets.flatMap((a) =>
+      a.sourcePublicationId ? [a.sourcePublicationId] : [],
+    ),
+  ),
+];
+const sourceComics = publicationIds.flatMap((id) => {
+  const p = graph.publications.get(id)!;
+  return p.sourceIds
+    .map((sourceId) => sources.get(sourceId)!)
+    .filter((s) => s.sourceType === "archive-listing")
+    .map((source) => ({ publication: p, source }));
+});
+---
+
+<BaseLayout
+  title="Creator toolkits"
+  description="Download original Vacant Mantle adaptation worksheets, with research leads, story prompts and clear reuse terms."
+>
+  <main class="site-container toolkit-page">
+    <Panel>
+      <Caption>The creator's desk</Caption>
+      <h1>Start a new story.</h1>
+      <p class="deck">
+        Practical worksheets for exploring an adaptation. Bring your own ideas,
+        keep a research ledger and make the next version yours.
+      </p>
+    </Panel>
+    <aside class="toolkit-note">
+      <SpeechBalloon>New prompts. Historical questions.</SpeechBalloon>
+      <p>
+        These kits contain original editorial text, not historical scans or
+        cutouts. No artwork is included. Copyright and trademark research remain
+        separate tasks; this is not legal advice.
+      </p>
+    </aside>
+    <div class="worksheet-grid">
+      {worksheets.map((asset) => (
+        <WorksheetCard asset={asset} />
+      ))}
+    </div>
+    <section aria-labelledby="terms">
+      <Panel>
+        <h2 id="terms">The worksheet licence</h2>
+        <p>
+          Original Vacant Mantle worksheets are licensed under{" "}
+          <a href="https://creativecommons.org/licenses/by/4.0/">
+            Creative Commons Attribution 4.0 International
+          </a>
+          . Credit the named creator, link the licence and indicate changes when
+          sharing an adaptation of the worksheet. Attribution wording appears in
+          every file.
+        </p>
+        <p>
+          The licence applies only to the new worksheet text. It does not
+          license the characters, historical sources, images or modern
+          additions.
+        </p>
+      </Panel>
+    </section>
+    {sourceComics.length > 0 && (
+      <section aria-labelledby="source-comics">
+        <Panel>
+          <h2 id="source-comics">Source-comic research leads</h2>
+          <p>
+            These archive listings are separate from the downloadable
+            worksheets. A listing does not mean the original story panels have
+            been inspected or cleared for reuse.
+          </p>
+          <ul class="source-links">
+            {sourceComics.map(({ publication, source }) => (
+              <li>
+                <a href={source.url}>
+                  View source comic · {publication.title}
+                  {publication.issue ? ` #${publication.issue}` : ""} [
+                  {source.label}]
+                </a>
+                <p>{source.limitations}</p>
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      </section>
+    )}
+    <aside>
+      <Panel>
+        <Caption>International research desk</Caption>
+        <p>
+          Ōgon Bat has no worksheet or download. A reusable source work has not
+          been established; its Japan and United States assessments remain
+          research pending.
+        </p>
+      </Panel>
+    </aside>
+  </main>
+</BaseLayout>
+<style>
+  .toolkit-page {
+    padding-top: 2.5rem;
+  }
+  h1 {
+    font: clamp(3rem, 7vw, 5.5rem)/1.05 var(--font-display);
+    margin-block: 1rem;
+  }
+  h2 {
+    font: 2.5rem/1.1 var(--font-display);
+    margin-block: 0.75rem 1rem;
+  }
+  .deck {
+    max-width: 55ch;
+    font-size: 1.2rem;
+  }
+  .toolkit-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    margin-block: 2.5rem;
+  }
+  .toolkit-note > p {
+    max-width: 60ch;
+  }
+  .worksheet-grid {
+    display: grid;
+    gap: 2rem;
+  }
+  section,
+  aside {
+    margin-block: 2rem;
+  }
+  section p + p {
+    margin-top: 1rem;
+  }
+  .source-links {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  a {
+    text-decoration: underline;
+  }
+  .source-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+  }
+</style>
