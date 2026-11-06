@@ -1,0 +1,456 @@
+---
+import { render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Panel from "../../components/ui/Panel.astro";
+import Caption from "../../components/ui/Caption.astro";
+import ArtworkPending from "../../components/ui/ArtworkPending.astro";
+import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
+import StatusBadge from "../../components/ui/StatusBadge.astro";
+import ProfileSection from "../../components/profile/ProfileSection.astro";
+import CitationLinks from "../../components/profile/CitationLinks.astro";
+import SourceList from "../../components/profile/SourceList.astro";
+import { getCharacterBundle, getVisibleCharacters } from "../../lib/content";
+import {
+  countryName,
+  formatPartialDate,
+  NOT_ESTABLISHED,
+} from "../../lib/format";
+export async function getStaticPaths() {
+  return (await getVisibleCharacters()).map((c) => ({
+    params: { slug: c.id },
+  }));
+}
+const bundle = await getCharacterBundle(Astro.params.slug!);
+const { character, debut, rights, revivals, related, sources, sourceList } =
+  bundle;
+const d = character.data;
+const { Content } = await render(character);
+const sections = [
+  ["overview", "Historical overview", true],
+  [
+    "traits",
+    "Original abilities & appearance",
+    d.abilities.length + d.visualTraits.length > 0,
+  ],
+  ["publication", "Publication reference", !!debut],
+  ["ideas", "Adaptation opportunities", d.adaptationIdeas.length > 0],
+  ["revivals", "Later revivals", revivals.length > 0],
+  ["rights", "Rights by territory", rights.length > 0],
+  [
+    "questions",
+    "Content notes & open questions",
+    d.contentNotes.length + d.openQuestions.length > 0,
+  ],
+  ["sources", "Sources", sourceList.length > 0],
+  ["related", "Related characters", related.length > 0],
+] as const;
+---
+
+<BaseLayout title={d.name} description={d.shortPitch}>
+  <main class="site-container profile-page">
+    <header class="profile-intro">
+      <Panel>
+        <Caption>Character dossier</Caption>
+        <h1>{d.name}</h1>
+        <p class="deck">{d.shortPitch}</p>
+        <CitationLinks ids={d.sourceIds} sources={sources} />
+        <dl class="intro-facts">
+          <div>
+            <dt>Country of origin</dt>
+            <dd>{countryName(d.originCountry)}</dd>
+          </div>
+          <div>
+            <dt>Debut</dt>
+            <dd>
+              {d.debutDisplay ??
+                (debut
+                  ? formatPartialDate(
+                      debut.coverDate ?? String(debut.displayYear),
+                    )
+                  : NOT_ESTABLISHED)}
+            </dd>
+          </div>
+          <div>
+            <dt>Assessment territories & status</dt>
+            <dd>
+              {rights.length
+                ? rights.map((r) => (
+                    <div>
+                      {countryName(r.territory)}{" "}
+                      <StatusBadge status={r.status} />
+                    </div>
+                  ))
+                : NOT_ESTABLISHED}
+            </dd>
+          </div>
+          <div>
+            <dt>Character record reviewed</dt>
+            <dd>
+              <time datetime={d.reviewedAt}>
+                {formatPartialDate(d.reviewedAt)}
+              </time>
+            </dd>
+          </div>
+          <div>
+            <dt>Civilian identity</dt>
+            <dd>{d.civilianName ?? NOT_ESTABLISHED}</dd>
+          </div>
+          {d.aliases.length > 0 && (
+            <div>
+              <dt>Aliases</dt>
+              <dd>{d.aliases.map((a) => a.name).join(" · ")}</dd>
+            </div>
+          )}
+        </dl>
+        {d.creators.length > 0 && (
+          <p>
+            Creator references:{" "}
+            {d.creators.map((c) => (
+              <span>
+                {c.text} <CitationLinks ids={c.sourceIds} sources={sources} />
+              </span>
+            ))}
+          </p>
+        )}
+      </Panel>
+      <ArtworkPending />
+    </header>
+    {d.editorialState === "research-case" && (
+      <aside class="research-desk">
+        <Panel tone="yellow">
+          <h2>International research desk</h2>
+          <p>
+            No reusable source work has been established. Japan and United
+            States assessments remain research pending; this page offers no art
+            or downloads.
+          </p>
+          <CitationLinks ids={d.sourceIds} sources={sources} />
+        </Panel>
+      </aside>
+    )}
+    <aside class="scope-note">
+      <SpeechBalloon>Follow the work, version and territory.</SpeechBalloon>
+      <p>
+        Origin is not clearance. Assessments do not clear later versions or
+        individual assets. This research is not legal advice.
+      </p>
+    </aside>
+    <nav aria-label="On this dossier">
+      <ul>
+        {sections
+          .filter((s) => s[2])
+          .map(([id, label]) => (
+            <li>
+              <a href={`#${id}`}>{label}</a>
+            </li>
+          ))}
+      </ul>
+    </nav>
+    <ProfileSection id="overview" title="Historical overview">
+      <p class="research-context">
+        This overview follows the listed references. Archive listings and
+        discovery leads do not establish that the original panels were
+        inspected.
+      </p>
+      <Content />
+      <p>
+        Overview references:{" "}
+        <CitationLinks ids={d.sourceIds} sources={sources} />
+      </p>
+    </ProfileSection>
+    {(d.abilities.length > 0 || d.visualTraits.length > 0) && (
+      <ProfileSection id="traits" title="Original abilities & appearance">
+        {[
+          { title: "Abilities", claims: d.abilities },
+          { title: "Visual traits", claims: d.visualTraits },
+        ].map((group) => (
+          <div>
+            <h3>{group.title}</h3>
+            {group.claims.length ? (
+              <ul>
+                {group.claims.map((c) => (
+                  <li>
+                    {c.sourceIds.every(
+                      (id) =>
+                        sources.get(id)?.evidenceRole === "discovery-lead",
+                    ) && <strong>References describe: </strong>}
+                    {c.text}
+                    {c.pageLocator && <span> ({c.pageLocator})</span>}{" "}
+                    <CitationLinks ids={c.sourceIds} sources={sources} />
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p>{NOT_ESTABLISHED}</p>
+            )}
+          </div>
+        ))}
+      </ProfileSection>
+    )}
+    {debut && (
+      <ProfileSection id="publication" title="Publication reference">
+        <h3>
+          {debut.title}
+          {debut.issue ? ` #${debut.issue}` : ""}
+        </h3>
+        <dl>
+          <div>
+            <dt>Publisher</dt>
+            <dd>{debut.publisher}</dd>
+          </div>
+          <div>
+            <dt>Cover date</dt>
+            <dd>{formatPartialDate(debut.coverDate)}</dd>
+          </div>
+          <div>
+            <dt>On-sale date</dt>
+            <dd>{formatPartialDate(debut.onSaleDate)}</dd>
+          </div>
+          <div>
+            <dt>Date precision</dt>
+            <dd>{debut.datePrecision}</dd>
+          </div>
+          <div>
+            <dt>Medium / original language</dt>
+            <dd>
+              {debut.medium} / {debut.originalLanguage}
+            </dd>
+          </div>
+        </dl>
+        {debut.bibliographicNotes && <p>{debut.bibliographicNotes}</p>}
+        <CitationLinks ids={debut.sourceIds} sources={sources} />
+      </ProfileSection>
+    )}
+    {d.adaptationIdeas.length > 0 && (
+      <ProfileSection id="ideas" title="Adaptation opportunities" editorial>
+        <p>
+          These are new creative proposals by Vacant Mantle, not summaries of
+          the historical stories or a grant of rights.
+        </p>
+        {d.adaptationIdeas.map((idea) => (
+          <div>
+            <h3>{idea.title}</h3>
+            <p>{idea.pitch}</p>
+          </div>
+        ))}
+      </ProfileSection>
+    )}
+    {revivals.length > 0 && (
+      <ProfileSection id="revivals" title="Later revivals">
+        <p>
+          Later publications add expression of their own. Publishing activity is
+          not evidence of trademark ownership.
+        </p>
+        {revivals.map((r) => (
+          <div>
+            <h3>{r.work}</h3>
+            <p>
+              {r.publisher} · Year: {r.year ?? NOT_ESTABLISHED}
+            </p>
+            {r.documentedDifferences && <p>{r.documentedDifferences}</p>}
+            <CitationLinks ids={r.sourceIds} sources={sources} />
+          </div>
+        ))}
+      </ProfileSection>
+    )}
+    {rights.length > 0 && (
+      <ProfileSection id="rights" title="Rights by territory">
+        <p>
+          Each assessment applies only to its named subject, territory and
+          scope. No status is a guarantee.
+        </p>
+        {rights.map((r) => (
+          <article class="assessment" aria-labelledby={`rights-${r.territory}`}>
+            <h3 id={`rights-${r.territory}`}>{countryName(r.territory)}</h3>
+            <StatusBadge status={r.status} />
+            <dl>
+              <div>
+                <dt>Subject</dt>
+                <dd>{d.name} (character)</dd>
+              </div>
+              <div>
+                <dt>Scope</dt>
+                <dd>{r.scope}</dd>
+              </div>
+              <div>
+                <dt>Rationale</dt>
+                <dd>
+                  {r.rationale}{" "}
+                  <CitationLinks ids={r.evidenceIds} sources={sources} />
+                </dd>
+              </div>
+              <div>
+                <dt>Assessed</dt>
+                <dd>
+                  <time datetime={r.assessedAt}>
+                    {formatPartialDate(r.assessedAt)}
+                  </time>
+                </dd>
+              </div>
+              <div>
+                <dt>Reviewed</dt>
+                <dd>
+                  <time datetime={r.reviewedAt}>
+                    {formatPartialDate(r.reviewedAt)}
+                  </time>
+                </dd>
+              </div>
+              <div>
+                <dt>Trademark research</dt>
+                <dd>
+                  {r.trademarkSearchStatus === "not-researched"
+                    ? "Not researched"
+                    : "Documented"}
+                </dd>
+              </div>
+            </dl>
+            {r.unresolvedQuestions.length > 0 && (
+              <>
+                <h3>Unresolved questions</h3>
+                <ul>
+                  {r.unresolvedQuestions.map((q) => (
+                    <li>{q}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </article>
+        ))}
+      </ProfileSection>
+    )}
+    {(d.contentNotes.length > 0 || d.openQuestions.length > 0) && (
+      <ProfileSection id="questions" title="Content notes & open questions">
+        {d.contentNotes.length > 0 && (
+          <>
+            <h3>Content notes</h3>
+            <ul>
+              {d.contentNotes.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </>
+        )}
+        {d.openQuestions.length > 0 && (
+          <>
+            <h3>Open questions</h3>
+            <ul>
+              {d.openQuestions.map((q) => (
+                <li>{q}</li>
+              ))}
+            </ul>
+            <CitationLinks ids={d.sourceIds} sources={sources} />
+          </>
+        )}
+      </ProfileSection>
+    )}
+    {sourceList.length > 0 && (
+      <ProfileSection id="sources" title="Sources">
+        <SourceList sources={sourceList} />
+      </ProfileSection>
+    )}
+    {related.length > 0 && (
+      <ProfileSection id="related" title="Related characters">
+        <ul class="related-list">
+          {related.map((c) => (
+            <li>
+              <a href={`/characters/${c.id}`}>
+                <strong>{c.data.name}</strong>
+                <span>{c.data.shortPitch}</span>
+                <span aria-hidden="true">Read the dossier →</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </ProfileSection>
+    )}
+  </main>
+</BaseLayout>
+<style>
+  .profile-page {
+    padding-top: 2.5rem;
+  }
+  .profile-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 2rem;
+  }
+  h1 {
+    font: clamp(3rem, 7vw, 5rem)/1.05 var(--font-display);
+    margin-block: 1rem;
+  }
+  h2 {
+    font: 2.5rem/1.1 var(--font-display);
+    margin-bottom: 1rem;
+  }
+  .deck {
+    font-size: 1.2rem;
+  }
+  .intro-facts {
+    display: grid;
+    gap: 1rem;
+    margin-block: 1.5rem;
+  }
+  dt {
+    font: 700 1rem/1.5 var(--font-lettering);
+  }
+  dd > div + div {
+    margin-top: 0.5rem;
+  }
+  .research-desk {
+    margin-block: 2rem;
+  }
+  .scope-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    margin-block: 2rem;
+  }
+  .scope-note p {
+    max-width: 60ch;
+  }
+  nav {
+    padding: 1rem;
+    border: 3px solid var(--color-ink);
+    background: var(--color-paper-deep);
+  }
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.25rem 0.5rem;
+    font: 700 1rem/1.5 var(--font-lettering);
+    text-decoration: underline;
+  }
+  .research-context {
+    padding: 1rem;
+    border-left: 4px solid var(--color-ink);
+    margin-bottom: 1rem;
+  }
+  .assessment {
+    border-top: 3px solid var(--color-ink);
+    margin-top: 2rem;
+    padding-top: 0.5rem;
+  }
+  .related-list {
+    list-style: none;
+    padding-left: 0;
+  }
+  .related-list a {
+    display: grid;
+    gap: 0.5rem;
+    border: 2px solid var(--color-ink);
+    padding: 1rem;
+    background: var(--color-paper);
+  }
+  @media (max-width: 47rem) {
+    .profile-intro {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
