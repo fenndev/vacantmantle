@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/excitingcomics?format=json",
+    "sha256": "41d1cdfde5456e96109be916bbc008c4ff584cf2f22a48ac2756adf9b62bdef9",
+    "retrievedAt": "2026-11-06T19:29:38.370Z"
+  },
+  {
+    "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/thrillingcomics?format=json",
+    "sha256": "00424cfc8e3be201f0aa85b6871346d6aee04ec5d42c3e2a95a320c136fa7f03",
+    "retrievedAt": "2026-11-06T19:29:48.689Z"
+  },
+  {
+    "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/fantasticc1939?format=json",
+    "sha256": "3ab1bf6a845dcc19d99c53a4a8269ab8a907f7c3acf1a1bb6dcb0d46b1b774ea",
+    "retrievedAt": "2026-11-06T19:35:30.564Z"
+  }
+]
