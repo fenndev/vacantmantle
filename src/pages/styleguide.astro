@@ -1,4 +1,8 @@
 ---
+import PanelGrid from "../components/comic/PanelGrid.astro";
+import NarrationCaption from "../components/comic/NarrationCaption.astro";
+import Burst from "../components/comic/Burst.astro";
+import Folio from "../components/comic/Folio.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Panel from "../components/ui/Panel.astro";
 import Caption from "../components/ui/Caption.astro";
@@ -174,6 +178,53 @@ const statuses = [
           surface.
         </p>
       </div>
+    </section>
+    <section aria-labelledby="comic-kit">
+      <NarrationCaption as="h2" id="comic-kit">
+        Comic page kit
+      </NarrationCaption>
+      <NarrationCaption>
+        Follow the panels in order. The frame changes; the reading order stays.
+      </NarrationCaption>
+      {(["two-up", "three-up", "wide-plus-two", "splash"] as const).map(
+        (layout) => (
+          <section aria-label={`${layout} layout`}>
+            <NarrationCaption as="h3">{layout}</NarrationCaption>
+            <PanelGrid layout={layout}>
+              <Panel>
+                <Caption>First panel</Caption>
+                <h3>The opening scene</h3>
+                <p>Clean paper for the story, with gutters between panels.</p>
+              </Panel>
+              <Panel tone="yellow">
+                <Caption>Second panel</Caption>
+                <p>A new angle, in the same reading order.</p>
+              </Panel>
+              <Panel>
+                <Caption>Third panel</Caption>
+                <p>On a phone, each panel follows the previous one.</p>
+              </Panel>
+            </PanelGrid>
+          </section>
+        ),
+      )}
+      <PanelGrid>
+        <Panel>
+          <NarrationCaption as="h3">Meaningful burst</NarrationCaption>
+          <Burst text="Found it!" />
+          <p>This original shape exposes “Found it!” as its accessible name.</p>
+        </Panel>
+        <Panel>
+          <NarrationCaption as="h3">Decorative burst</NarrationCaption>
+          <Burst text="Pow!" decorative />
+          <p>The decorative burst is hidden from assistive technology.</p>
+        </Panel>
+      </PanelGrid>
+      <Folio
+        title="The comic page kit"
+        section="Design reference"
+        next={{ href: "#reading", label: "The reading room" }}
+      />
     </section>
     <section aria-labelledby="reading" class="reading-sheet">
       <header class="reading-header">

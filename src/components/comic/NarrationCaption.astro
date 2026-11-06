@@ -1,0 +1,25 @@
+---
+interface Props {
+  as?: "h2" | "h3" | "p";
+  id?: string;
+}
+const { as: Tag = "p", id } = Astro.props;
+---
+
+<Tag id={id} class="narration-caption">
+  <slot />
+</Tag>
+<style>
+  .narration-caption {
+    width: fit-content;
+    max-width: 100%;
+    border: 3px solid var(--color-ink);
+    padding: 0.75rem 1rem;
+    background: var(--color-yellow);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-panel-sm);
+    font: 700 1.125rem/1.5 var(--font-lettering);
+    overflow-wrap: anywhere;
+    margin-block: 0 1.5rem;
+  }
+</style>
