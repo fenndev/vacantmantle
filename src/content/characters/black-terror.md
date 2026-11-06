@@ -9,20 +9,26 @@ debutDisplay: "1941"
 shortPitch: A neighborhood pharmacist turned skull-emblazoned strongman by his own chemical discovery.
 archetypes: [science-hero, masked-vigilante]
 abilities:
-  - text: Associated with superpowers of chemical origin. Story-specific details have not been checked against the original issue.
-    sourceIds: [cbp-exciting-comics-9]
+  - text: After inhaling vapor from his experimental formic ether, Bob breaks a chair and lifts a safe.
+    sourceIds: [ia-58-20230311]
+    pageLocator: "06.jpg, panels 3–6"
+  - text: Stops a runaway train by bracing against its front.
+    sourceIds: [ia-58-20230311]
+    pageLocator: "15.jpg, panels 3–4"
 visualTraits:
-  - text: A skull-themed visual identity.
-    sourceIds: [commons-exciting-comics-9-cover]
+  - text: A black mask and costume with a white skull-and-crossbones chest emblem, yellow belt, and cape with a red lining.
+    sourceIds: [ia-58-20230311]
+    pageLocator: "08.jpg, panel 1"
 adaptationIdeas:
   - title: Side Effects
     pitch: A pharmacist confronts the consequences of a strength-enhancing discovery, as helping his neighborhood and weaponizing medicine become harder to tell apart.
 openQuestions:
-  - Cover month is disputed (January or May 1941).
+  - References disagree on January or May 1941; the inspected indicia say May 1941 (02.jpg, bottom strip, S17). Cover versus on-sale dating remains unreconciled.
   - The cover-level nonrenewal assertion comes from a third party and covers only the cover.
 relatedIds: [woman-in-red]
 sourceIds:
   [
+    ia-58-20230311,
     cbp-exciting-comics-9,
     gcd-black-terror-exciting,
     commons-exciting-comics-9-cover,
@@ -33,8 +39,8 @@ featured: true
 reviewedAt: "2026-11-06"
 ---
 
-The Black Terror arrived in a fifteen-page feature in _Exciting Comics_ #9 in 1941. References disagree on the cover month, so this profile shows only the year until the issue's indicia can be checked.
+Bob Benton runs the drugstore across from city hall. When protection racketeers threaten it, he cannot initially defend himself. He takes on Tim Roland as an assistant, then returns to his spare-time experiments with a tonic. (03.jpg, panels 2–5; 04.jpg, panels 5–6; 05.jpg, panels 1–2.) [S17](#source-ia-58-20230311)
 
-His civilian identity, Bob Benton, is associated with a pharmacy, and his powers with a chemical origin. Combined with a striking skull emblem, that makes him one of the more recognizable heroes of the Nedor/Standard publisher family.
+Tim adds the wrong ingredient, which Bob identifies as formic acid. Bob develops what the story calls formic ether; its vapor gives him enough strength to break furniture and lift a safe. He obtains a theatrical costume and becomes the Black Terror, throwing the racketeers out of his shop. (05.jpg, panels 3–6; 06.jpg, panels 1–6; 07.jpg, panels 1–2; 08.jpg, panels 1–5.) [S17](#source-ia-58-20230311)
 
-He has been revived by later publishers, including a current series from Dynamite. Those revivals are new works; their existence says nothing on its own about trademarks, and their covers are not public domain material.
+The conflict widens into a plot to wreck a subway train. Tim uses Bob's discovery and joins him in a matching costume; Bob stops the runaway train while Tim warns the approaching express. These are feats in this debut story, not a claim that every later version has the same powers. (12.jpg, panels 5–8; 13.jpg, panels 2–5; 15.jpg, panels 2–4; 16.jpg, panels 1–2.) [S17](#source-ia-58-20230311)
