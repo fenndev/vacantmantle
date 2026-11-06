@@ -1,0 +1,25 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Caption from "../components/ui/Caption.astro";
+interface Props {
+  title: string;
+  description: string;
+  eyebrow?: string;
+}
+const { title, description, eyebrow = "The reading room" } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <main class="site-container reading-main">
+    <article class="reading-sheet">
+      <header class="reading-header">
+        <Caption>{eyebrow}</Caption>
+        <h1>{title}</h1>
+        <p class="reading-deck">{description}</p>
+      </header>
+      <div class="reading-copy">
+        <slot />
+      </div>
+    </article>
+  </main>
+</BaseLayout>

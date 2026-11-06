@@ -9,7 +9,13 @@ export default defineConfig({
   site: "https://vacantmantle.com",
   output: "static",
   trailingSlash: "ignore",
-  integrations: [svelte(), sitemap()],
+  integrations: [
+    svelte(),
+    sitemap({
+      filter: (page) =>
+        new URL(page).pathname.replace(/\/$/, "") !== "/styleguide",
+    }),
+  ],
   vite: {
     plugins: [tailwindcss()],
   },

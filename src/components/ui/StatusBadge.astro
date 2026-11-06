@@ -1,0 +1,13 @@
+---
+import type { RightsStatus } from "../../schemas";
+import { STATUS_LABELS } from "../../lib/format";
+
+interface Props {
+  status: RightsStatus;
+}
+const { status } = Astro.props;
+---
+
+<span class:list={["status-badge", `status-${status}`]}>
+  {STATUS_LABELS[status]}
+</span>

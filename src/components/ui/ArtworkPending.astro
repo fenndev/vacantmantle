@@ -1,0 +1,14 @@
+---
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<div class:list={["artwork-pending halftone", className]}>
+  <span class="artwork-frame" aria-hidden="true">
+    VM
+  </span>
+  <p class="artwork-label">Artwork pending</p>
+  <p>Historical art awaits source and rights research.</p>
+</div>
