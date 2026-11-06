@@ -1,6 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const PORT = 4322;
+const PORT = Number(process.env["PLAYWRIGHT_PORT"] ?? 4322);
+if (!Number.isInteger(PORT) || PORT < 1024 || PORT > 65535)
+  throw new Error("Invalid PLAYWRIGHT_PORT");
 
 // Runs against the production build served by `astro preview`.
 // Build first: `npm run build && npm run test:e2e`.
@@ -33,7 +35,7 @@ export default defineConfig({
   webServer: {
     command: `npx astro preview --port ${PORT} --ignore-lock`,
     url: `http://localhost:${PORT}`,
-    reuseExistingServer: !process.env["CI"],
+    reuseExistingServer: false,
     timeout: 60_000,
   },
 });

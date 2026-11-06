@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { isFixturePreview } from "../lib/content";
 import SiteHeader from "../components/site/SiteHeader.astro";
 import SiteFooter from "../components/site/SiteFooter.astro";
 
@@ -10,6 +11,7 @@ interface Props {
 }
 
 const { title, description, noindex = false } = Astro.props;
+const fixturePreview = await isFixturePreview();
 const fullTitle =
   title === "Vacant Mantle" ? title : `${title} · Vacant Mantle`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -22,7 +24,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {(noindex || fixturePreview) && (
+      <meta name="robots" content="noindex, nofollow" />
+    )}
     <link rel="canonical" href={canonical} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -32,9 +36,27 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body class="min-h-screen">
     <SiteHeader />
+    {fixturePreview && (
+      <aside class="site-container fixture-preview">
+        <p>
+          <strong>Fixture preview:</strong> synthetic test records are enabled.
+          This preview is not the published database.
+        </p>
+      </aside>
+    )}
     <div id="main-content" tabindex="-1" class="site-content">
       <slot />
     </div>
     <SiteFooter />
   </body>
 </html>
+
+<style>
+  .fixture-preview {
+    border: 2px solid var(--color-ink);
+    padding: 1rem;
+    background: var(--color-yellow);
+    font-family: var(--font-lettering);
+    margin-block: 1rem;
+  }
+</style>

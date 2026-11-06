@@ -227,7 +227,7 @@
         >
       </div>
       <div>
-        <label for="roster-status">Research status</label><select
+        <label for="roster-status">Pilot research status</label><select
           id="roster-status"
           name="status"
           value={filtersState.status ?? ""}
