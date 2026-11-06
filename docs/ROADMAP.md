@@ -17,7 +17,7 @@ The pilot built and proved the design, evidence vocabulary and agent workflow on
 | 18             | Internet Archive scan ingest                                | #31               |
 | 10             | QA and handoff (**open**; retargeted to the end of Phase 2) | #10               |
 
-Superseded by Phase 2 and closed: #32 (per-character archival art → WP-27), #33 (manual page citations), #34 (renewal-search fields → WP-23/25), #43 (manual scan acquisition; may return for gap-filling).
+In review as Phase 1 completions, feeding the Phase 2 editorial override layer: #33 → PR #42 (page-cited evidence for Stardust and Black Terror) and #32 → PR #44 (archival art for the same two). Superseded by Phase 2 and closed: #34 (renewal-search fields → WP-23/25) and #43 (manual scan acquisition; may return for gap-filling).
 
 ## Phase 2: automated database (current)
 
