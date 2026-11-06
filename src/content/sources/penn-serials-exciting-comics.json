@@ -1,0 +1,15 @@
+{
+  "id": "penn-serials-exciting-comics",
+  "label": "S20",
+  "title": "Exciting Comics — First copyright renewals for periodicals",
+  "organization": "University of Pennsylvania, The Online Books Page",
+  "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/excitingcomics",
+  "sourceType": "secondary-reference",
+  "evidenceRole": "metadata-only",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "Issues of Exciting Comics were renewed from the first issue (April 1940) onward",
+    "No contribution renewals recorded for the series"
+  ],
+  "limitations": "Compiled inventory (CC0) of renewal records, not the records themselves. Coverage is complete only for renewals filed 1958–1977."
+}

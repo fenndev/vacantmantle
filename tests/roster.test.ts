@@ -92,9 +92,7 @@ describe("filterRoster", () => {
       "black-terror",
       "woman-in-red",
     ]);
-    expect(run({ status: "archive-supported", q: "red" })).toEqual([
-      "woman-in-red",
-    ]);
+    expect(run({ status: "disputed", q: "red" })).toEqual(["woman-in-red"]);
     expect(run({ country: "JP", status: "archive-supported" })).toEqual([]);
   });
 
@@ -185,7 +183,8 @@ describe("facetOptions", () => {
     // Ōgon Bat has two research-pending assessments but counts once.
     expect(f.statuses).toEqual([
       { value: "research-pending", count: 1 },
-      { value: "archive-supported", count: 3 },
+      { value: "archive-supported", count: 1 },
+      { value: "disputed", count: 2 },
     ]);
     expect(f.researchCases).toBe(1);
   });

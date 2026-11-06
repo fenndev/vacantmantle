@@ -24,7 +24,7 @@ adaptationIdeas:
     pitch: A pharmacist confronts the consequences of a strength-enhancing discovery, as helping his neighborhood and weaponizing medicine become harder to tell apart.
 openQuestions:
   - References disagree on January or May 1941; the inspected indicia say May 1941 (02.jpg, bottom strip, S17). Cover versus on-sale dating remains unreconciled.
-  - The cover-level nonrenewal assertion comes from a third party and covers only the cover.
+  - A third-party claim that the cover was not renewed is contradicted by the 1968 renewal of the issue (R449263, S19).
 relatedIds: [woman-in-red]
 sourceIds:
   [
@@ -32,6 +32,7 @@ sourceIds:
     cbp-exciting-comics-9,
     gcd-black-terror-exciting,
     commons-exciting-comics-9-cover,
+    cce-1968-periodicals-renewals-exciting-comics,
     dynamite-black-terror-dark-years,
   ]
 editorialState: published

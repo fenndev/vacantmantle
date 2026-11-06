@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { AssetSchema } from "../src/schemas";
+import { AssetSchema, RightsAssessmentSchema } from "../src/schemas";
 
 const base = {
   id: "x",
@@ -41,5 +41,32 @@ describe("AssetSchema gating", () => {
       downloadEnabled: true,
     });
     expect(r.success).toBe(true);
+  });
+});
+
+describe("RightsAssessmentSchema enforcement context", () => {
+  const rights = {
+    id: "r",
+    subjectType: "character",
+    subjectId: "black-terror",
+    territory: "US",
+    status: "disputed",
+    assessedAt: "2026-11-06",
+    reviewedAt: "2026-11-06",
+    scope: "Scope",
+    rationale: "Rationale",
+    trademarkSearchStatus: "not-researched",
+  };
+
+  it("is optional", () => {
+    expect(RightsAssessmentSchema.safeParse(rights).success).toBe(true);
+  });
+
+  it("requires at least one cited source", () => {
+    const r = RightsAssessmentSchema.safeParse({
+      ...rights,
+      enforcementContext: { summary: "No known enforcement.", evidenceIds: [] },
+    });
+    expect(r.success).toBe(false);
   });
 });

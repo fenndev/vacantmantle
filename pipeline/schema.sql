@@ -146,6 +146,36 @@ CREATE TABLE IF NOT EXISTS renewal_matches (
   PRIMARY KEY (issue_id, renewal_id)
 );
 
+-- Penn "First copyright renewals for periodicals" per-serial data (CC0).
+-- One row per serial; gcd_series_id comes from Penn's own GCD link when present.
+CREATE TABLE IF NOT EXISTS serial_inventory (
+  slug                        TEXT PRIMARY KEY,   -- Penn cinfo id, e.g. 'excitingcomics'
+  title                       TEXT NOT NULL,
+  gcd_series_id               INTEGER,            -- GCD series id (not our internal id)
+  first_renewed_issue         TEXT,               -- 'none', an issue date, or NULL if unknown
+  first_renewed_contribution  TEXT,               -- 'none', an issue date, or NULL if unknown
+  issue_completeness          TEXT,               -- Penn's renewed-issue-completeness value
+  source_id                   TEXT NOT NULL REFERENCES sources(id),
+  retrieved_at                TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS serial_renewed_issues (
+  slug        TEXT NOT NULL REFERENCES serial_inventory(slug),
+  issue_date  TEXT NOT NULL,                      -- YYYY or YYYY-MM as printed by Penn
+  volume      TEXT NOT NULL DEFAULT '',
+  number      TEXT NOT NULL DEFAULT '',
+  PRIMARY KEY (slug, issue_date, volume, number)
+);
+
+-- Result of matching one of our issues against a serial's renewed-issue list.
+CREATE TABLE IF NOT EXISTS serial_issue_matches (
+  issue_id  INTEGER NOT NULL REFERENCES issues(id),
+  slug      TEXT NOT NULL REFERENCES serial_inventory(slug),
+  status    TEXT NOT NULL CHECK (status IN ('renewed','not-renewed','unmatched')),
+  method    TEXT NOT NULL,
+  PRIMARY KEY (issue_id, slug)
+);
+
 CREATE TABLE IF NOT EXISTS ia_items (
   identifier     TEXT PRIMARY KEY,
   title          TEXT,

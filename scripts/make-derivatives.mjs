@@ -13,31 +13,8 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const recipes = [
-  {
-    id: "black-terror-cover",
-    characterId: "black-terror",
-    item: "58_20230311",
-    sourceId: "ia-58-20230311",
-    publication: "exciting-comics-9",
-    publicationTitle: "Exciting Comics #9",
-    file: "01.jpg",
-    locator: "01.jpg, front cover",
-    alt: "Exciting Comics #9 cover: the Black Terror and his costumed partner confront a gunman beside a bound woman.",
-    creator: "Not established",
-  },
-  {
-    id: "black-terror-panel",
-    characterId: "black-terror",
-    item: "58_20230311",
-    sourceId: "ia-58-20230311",
-    publication: "exciting-comics-9",
-    publicationTitle: "Exciting Comics #9",
-    file: "08.jpg",
-    locator: "08.jpg, panel 1 (upper left)",
-    crop: { x: 28, y: 30, width: 370, height: 532 },
-    alt: "The Black Terror stands in a doorway in his black skull-and-crossbones costume and red-lined cape.",
-    creator: "Not established",
-  },
+  // Black Terror recipes removed 2026-11-06: Exciting Comics #9 was renewed
+  // (R449263, 1968), so its cover and panels are not displayed.
   {
     id: "stardust-cover",
     characterId: "stardust",
