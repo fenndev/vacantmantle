@@ -49,7 +49,9 @@ const titleId = `cover-${entry.slug}`;
         </Caption>
       </div>
       <div class="cover-art">
-        <ArtworkPending />
+        <slot name="art">
+          <ArtworkPending />
+        </slot>
       </div>
       <div class="cover-copy">
         {entry.aliases.length > 0 && (

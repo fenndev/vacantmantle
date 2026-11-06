@@ -1,0 +1,230 @@
+{
+  "generator": "scripts/make-derivatives.mjs",
+  "imageMagickVersion": "Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org",
+  "derivatives": [
+    {
+      "assetId": "black-terror-cover-webp",
+      "sourceId": "ia-58-20230311",
+      "sourceUrl": "https://archive.org/details/58_20230311",
+      "sourceFile": "01.jpg",
+      "sourceBytes": 397507,
+      "sourceMd5": "3a83b7d53ef82a100640d6e93e181796",
+      "sourceSha256": "b222b82dcd71e31be40f2e152f80e8f66cc08306725cb854f4f7403a03185bba",
+      "sourceDimensions": {
+        "width": 800,
+        "height": 1141
+      },
+      "publicationTitle": "Exciting Comics #9",
+      "pageLocator": "01.jpg, front cover",
+      "alt": "Exciting Comics #9 cover: the Black Terror and his costumed partner confront a gunman beside a bound woman.",
+      "outputPath": "/art/black-terror-cover-webp.webp",
+      "pixelDimensions": {
+        "width": 800,
+        "height": 1141
+      },
+      "outputBytes": 245622,
+      "outputSha256": "28a444b09ebd8f1641949539ccacb15757fda4091cb9f17055c6c549d45f40f3",
+      "transformations": [
+        "Crop: x=0, y=0, width=800, height=1141 pixels from 800 x 1141 original (full image; no crop).",
+        "Resize: 800 x 1141 to 800 x 1141 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: WebP, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "black-terror-cover-jpg",
+      "sourceId": "ia-58-20230311",
+      "sourceUrl": "https://archive.org/details/58_20230311",
+      "sourceFile": "01.jpg",
+      "sourceBytes": 397507,
+      "sourceMd5": "3a83b7d53ef82a100640d6e93e181796",
+      "sourceSha256": "b222b82dcd71e31be40f2e152f80e8f66cc08306725cb854f4f7403a03185bba",
+      "sourceDimensions": {
+        "width": 800,
+        "height": 1141
+      },
+      "publicationTitle": "Exciting Comics #9",
+      "pageLocator": "01.jpg, front cover",
+      "alt": "Exciting Comics #9 cover: the Black Terror and his costumed partner confront a gunman beside a bound woman.",
+      "outputPath": "/art/black-terror-cover-jpg.jpg",
+      "pixelDimensions": {
+        "width": 800,
+        "height": 1141
+      },
+      "outputBytes": 301468,
+      "outputSha256": "16152b6dce7569e0a26720c4dfcba89795e0accf91c8f69a6cd7d7c91e62afa8",
+      "transformations": [
+        "Crop: x=0, y=0, width=800, height=1141 pixels from 800 x 1141 original (full image; no crop).",
+        "Resize: 800 x 1141 to 800 x 1141 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "black-terror-panel-webp",
+      "sourceId": "ia-58-20230311",
+      "sourceUrl": "https://archive.org/details/58_20230311",
+      "sourceFile": "08.jpg",
+      "sourceBytes": 446287,
+      "sourceMd5": "e0b688a3aaeca292c7af376f6525d6b0",
+      "sourceSha256": "a381a982fbba47270aebd1ff68ae91fb9b43b1918697163697f6b727a9137953",
+      "sourceDimensions": {
+        "width": 800,
+        "height": 1135
+      },
+      "publicationTitle": "Exciting Comics #9",
+      "pageLocator": "08.jpg, panel 1 (upper left)",
+      "alt": "The Black Terror stands in a doorway in his black skull-and-crossbones costume and red-lined cape.",
+      "outputPath": "/art/black-terror-panel-webp.webp",
+      "pixelDimensions": {
+        "width": 370,
+        "height": 532
+      },
+      "outputBytes": 63380,
+      "outputSha256": "7ffe2a299c91a95f5a57c75865f90effcdb8fcb5712505a5db60264185b2bdf6",
+      "transformations": [
+        "Crop: x=28, y=30, width=370, height=532 pixels from 800 x 1135 original.",
+        "Resize: 370 x 532 to 370 x 532 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: WebP, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "black-terror-panel-jpg",
+      "sourceId": "ia-58-20230311",
+      "sourceUrl": "https://archive.org/details/58_20230311",
+      "sourceFile": "08.jpg",
+      "sourceBytes": 446287,
+      "sourceMd5": "e0b688a3aaeca292c7af376f6525d6b0",
+      "sourceSha256": "a381a982fbba47270aebd1ff68ae91fb9b43b1918697163697f6b727a9137953",
+      "sourceDimensions": {
+        "width": 800,
+        "height": 1135
+      },
+      "publicationTitle": "Exciting Comics #9",
+      "pageLocator": "08.jpg, panel 1 (upper left)",
+      "alt": "The Black Terror stands in a doorway in his black skull-and-crossbones costume and red-lined cape.",
+      "outputPath": "/art/black-terror-panel-jpg.jpg",
+      "pixelDimensions": {
+        "width": 370,
+        "height": 532
+      },
+      "outputBytes": 66597,
+      "outputSha256": "ff74f620cc3f8d4cb8e0cc11338faba08261fa29ead06057e28420d0d656d870",
+      "transformations": [
+        "Crop: x=28, y=30, width=370, height=532 pixels from 800 x 1135 original.",
+        "Resize: 370 x 532 to 370 x 532 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "stardust-cover-webp",
+      "sourceId": "ia-fantastic-01-63",
+      "sourceUrl": "https://archive.org/details/fantastic-01-63",
+      "sourceFile": "Fantastic_01_00-fc   -paper.jpg",
+      "sourceBytes": 466230,
+      "sourceMd5": "6c0eb32516ac3d9243a41b9fdfba8a72",
+      "sourceSha256": "d4f757a0a0d436f88398b4133a0350f390304fe13151ab7220b951b6cf7e7048",
+      "sourceDimensions": {
+        "width": 881,
+        "height": 1197
+      },
+      "publicationTitle": "Fantastic Comics #1",
+      "pageLocator": "Fantastic_01_00-fc   -paper.jpg, front cover",
+      "alt": "Fantastic Comics #1 cover: Samson, named on the cover, bursts through a wall toward armed soldiers. This is not a portrait of Stardust.",
+      "outputPath": "/art/stardust-cover-webp.webp",
+      "pixelDimensions": {
+        "width": 881,
+        "height": 1197
+      },
+      "outputBytes": 377200,
+      "outputSha256": "9b6b6c2ff8f63c0adf82ef8f6d37f22e2218eefc83da2304f7699f874b157f39",
+      "transformations": [
+        "Crop: x=0, y=0, width=881, height=1197 pixels from 881 x 1197 original (full image; no crop).",
+        "Resize: 881 x 1197 to 881 x 1197 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: WebP, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "stardust-cover-jpg",
+      "sourceId": "ia-fantastic-01-63",
+      "sourceUrl": "https://archive.org/details/fantastic-01-63",
+      "sourceFile": "Fantastic_01_00-fc   -paper.jpg",
+      "sourceBytes": 466230,
+      "sourceMd5": "6c0eb32516ac3d9243a41b9fdfba8a72",
+      "sourceSha256": "d4f757a0a0d436f88398b4133a0350f390304fe13151ab7220b951b6cf7e7048",
+      "sourceDimensions": {
+        "width": 881,
+        "height": 1197
+      },
+      "publicationTitle": "Fantastic Comics #1",
+      "pageLocator": "Fantastic_01_00-fc   -paper.jpg, front cover",
+      "alt": "Fantastic Comics #1 cover: Samson, named on the cover, bursts through a wall toward armed soldiers. This is not a portrait of Stardust.",
+      "outputPath": "/art/stardust-cover-jpg.jpg",
+      "pixelDimensions": {
+        "width": 881,
+        "height": 1197
+      },
+      "outputBytes": 417425,
+      "outputSha256": "dfc765dbf62c9fe08c40414050cc3907af54c36b6d8ab8f4ea2f189de9d7b6b6",
+      "transformations": [
+        "Crop: x=0, y=0, width=881, height=1197 pixels from 881 x 1197 original (full image; no crop).",
+        "Resize: 881 x 1197 to 881 x 1197 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "stardust-panel-webp",
+      "sourceId": "ia-fantastic-01-63",
+      "sourceUrl": "https://archive.org/details/fantastic-01-63",
+      "sourceFile": "Fantastic_01_18.jpg",
+      "sourceBytes": 229992,
+      "sourceMd5": "085a1fabdac67715142f9a71fa492334",
+      "sourceSha256": "f1b24283b8f727e7c955c70d4590d1975fb5858e2db4df22d6eecb1cccd8af65",
+      "sourceDimensions": {
+        "width": 865,
+        "height": 1194
+      },
+      "publicationTitle": "Fantastic Comics #1",
+      "pageLocator": "Fantastic_01_18.jpg, printed page 18, panel 4 (middle left)",
+      "alt": "Stardust in a blue-gray suit and broad yellow belt stands over two frightened men after the light disappears.",
+      "outputPath": "/art/stardust-panel-webp.webp",
+      "pixelDimensions": {
+        "width": 513,
+        "height": 360
+      },
+      "outputBytes": 48586,
+      "outputSha256": "30505bb274bc82ae99c99f25456638d718de9ede3abb7d567fc95fc84dc4d1dd",
+      "transformations": [
+        "Crop: x=30, y=427, width=513, height=360 pixels from 865 x 1194 original.",
+        "Resize: 513 x 360 to 513 x 360 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: WebP, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    },
+    {
+      "assetId": "stardust-panel-jpg",
+      "sourceId": "ia-fantastic-01-63",
+      "sourceUrl": "https://archive.org/details/fantastic-01-63",
+      "sourceFile": "Fantastic_01_18.jpg",
+      "sourceBytes": 229992,
+      "sourceMd5": "085a1fabdac67715142f9a71fa492334",
+      "sourceSha256": "f1b24283b8f727e7c955c70d4590d1975fb5858e2db4df22d6eecb1cccd8af65",
+      "sourceDimensions": {
+        "width": 865,
+        "height": 1194
+      },
+      "publicationTitle": "Fantastic Comics #1",
+      "pageLocator": "Fantastic_01_18.jpg, printed page 18, panel 4 (middle left)",
+      "alt": "Stardust in a blue-gray suit and broad yellow belt stands over two frightened men after the light disappears.",
+      "outputPath": "/art/stardust-panel-jpg.jpg",
+      "pixelDimensions": {
+        "width": 513,
+        "height": 360
+      },
+      "outputBytes": 71237,
+      "outputSha256": "a3fa6e87258fda3cddbacf135b9615be9d2af6ad6844c8728d2534c664bed3b4",
+      "transformations": [
+        "Crop: x=30, y=427, width=513, height=360 pixels from 865 x 1194 original.",
+        "Resize: 513 x 360 to 513 x 360 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+        "Format: JPEG, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+      ]
+    }
+  ]
+}
