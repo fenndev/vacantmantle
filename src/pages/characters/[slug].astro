@@ -5,7 +5,7 @@ import NarrationCaption from "../../components/comic/NarrationCaption.astro";
 import Folio from "../../components/comic/Folio.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Panel from "../../components/ui/Panel.astro";
-import ArtworkPending from "../../components/ui/ArtworkPending.astro";
+import ProfileArt from "../../components/profile/ProfileArt.astro";
 import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
 import StatusBadge from "../../components/ui/StatusBadge.astro";
 import ProfileSection from "../../components/profile/ProfileSection.astro";
@@ -29,8 +29,16 @@ export async function getStaticPaths() {
   }));
 }
 const bundle = await getCharacterBundle(Astro.params.slug!);
-const { character, debut, rights, revivals, related, sources, sourceList } =
-  bundle;
+const {
+  character,
+  debut,
+  rights,
+  revivals,
+  related,
+  sources,
+  sourceList,
+  assets,
+} = bundle;
 const d = character.data;
 const relatedSlugs = new Set(related.map((c) => c.id));
 const relatedEntries = (await buildRosterIndex()).filter((e) =>
@@ -127,7 +135,7 @@ const sections = [
             </p>
           )}
         </Panel>
-        <ArtworkPending />
+        <ProfileArt assets={assets} characterId={character.id} />
         <aside class="scope-note">
           <Panel>
             <SpeechBalloon>
@@ -220,6 +228,7 @@ const sections = [
       )}
       {debut && (
         <ProfileSection id="publication" title="Publication reference">
+          <ProfileArt assets={assets} characterId={character.id} kind="cover" />
           <h3>
             {debut.title}
             {debut.issue ? ` #${debut.issue}` : ""}

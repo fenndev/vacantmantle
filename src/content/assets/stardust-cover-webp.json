@@ -1,0 +1,23 @@
+{
+  "id": "stardust-cover-webp",
+  "characterId": "stardust",
+  "assetType": "cutout",
+  "title": "Fantastic Comics #1 cover: Samson, named on the cover, bursts through a wall toward armed soldiers. This is not a portrait of Stardust.",
+  "localPath": "/art/stardust-cover-webp.webp",
+  "fileType": "image/webp",
+  "creator": "Not established",
+  "originalEditorial": false,
+  "sourcePublicationId": "fantastic-comics-1",
+  "pageLocator": "Fantastic_01_00-fc   -paper.jpg, front cover",
+  "pixelDimensions": {
+    "width": 881,
+    "height": 1197
+  },
+  "transformations": [
+    "Crop: x=0, y=0, width=881, height=1197 pixels from 881 x 1197 original (full image; no crop).",
+    "Resize: 881 x 1197 to 881 x 1197 pixels; preserve aspect ratio; downscale only, long edge at most 1200 (unchanged when already smaller).",
+    "Format: WebP, quality 80; strip embedded metadata; no cleanup, recoloring or upscaling."
+  ],
+  "rightsBasis": "Display derivative of WP-18 original from ia-fantastic-01-63. Internet Archive's Public Domain Mark is an uploader assertion, not an independent rights finding. No asset-level rights assessment or renewal/trademark search; character status does not clear this asset. Downloads disabled.",
+  "downloadEnabled": false
+}
