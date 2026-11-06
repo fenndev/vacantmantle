@@ -12,6 +12,8 @@
  * Focus uses a paper inner ring + ink outline, visible on every panel tone.
  */
 @theme {
+  --color-verification-green: #268e16; /* C100 M0 Y100 */
+  --color-verification-orange: #e67f13; /* C0 M50 Y100 */
   --color-paper: #f4ecd8;
   --color-paper-deep: #f4e6a8;
   --color-ink: #191513;

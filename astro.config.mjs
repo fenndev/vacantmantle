@@ -13,7 +13,8 @@ export default defineConfig({
     svelte(),
     sitemap({
       filter: (page) =>
-        new URL(page).pathname.replace(/\/$/, "") !== "/styleguide",
+        new URL(page).pathname.replace(/\/$/, "") !== "/styleguide" &&
+        !new URL(page).pathname.startsWith("/characters/fixture-"),
     }),
   ],
   vite: {
