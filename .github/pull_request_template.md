@@ -15,6 +15,8 @@ Closes #
 
 ## Verification
 
+- [ ] Targets `main` and is up to date with it
+
 - [ ] `npm run verify` passes locally (format, check, test, build)
 - [ ] New logic has focused tests (filters, gating, query state, missing records…)
 - [ ] Checked at 375px and 1280px wide; no horizontal scroll

@@ -13,19 +13,19 @@ WP-00 foundation ─┬─► WP-01 design system ─┬─► WP-03 roster ─�
 
 WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run in parallel (disjoint files).
 
-| WP  | Title                                         | Owner  | Depends on | Status    |
-| --- | --------------------------------------------- | ------ | ---------- | --------- |
-| 00  | Foundation: tooling, schemas, seed data, docs | claude | —          | in review |
-| 01  | Design system and site shell                  | codex  | 00         | ready     |
-| 02  | Data access layer and roster filter logic     | claude | 00         | ready     |
-| 03  | Roster page and search island                 | codex  | 01, 02     | blocked   |
-| 04  | Character profile pages                       | codex  | 01, 02     | blocked   |
-| 05  | Homepage                                      | codex  | 03, 04     | blocked   |
-| 06  | Creator toolkits and worksheets               | codex  | 01, 02     | blocked   |
-| 07  | Trademark and public domain guides            | codex  | 01         | blocked   |
-| 08  | About and methodology                         | codex  | 01         | blocked   |
-| 09  | Saved characters (optional)                   | codex  | 03, 04     | blocked   |
-| 10  | QA, end-to-end tests, README, handoff         | claude | 03–08      | blocked   |
+| WP  | Title                                         | Owner  | Depends on | Status  |
+| --- | --------------------------------------------- | ------ | ---------- | ------- |
+| 00  | Foundation: tooling, schemas, seed data, docs | claude | —          | merged  |
+| 01  | Design system and site shell                  | codex  | 00         | ready   |
+| 02  | Data access layer and roster filter logic     | claude | 00         | ready   |
+| 03  | Roster page and search island                 | codex  | 01, 02     | blocked |
+| 04  | Character profile pages                       | codex  | 01, 02     | blocked |
+| 05  | Homepage                                      | codex  | 03, 04     | blocked |
+| 06  | Creator toolkits and worksheets               | codex  | 01, 02     | blocked |
+| 07  | Trademark and public domain guides            | codex  | 01         | blocked |
+| 08  | About and methodology                         | codex  | 01         | blocked |
+| 09  | Saved characters (optional)                   | codex  | 03, 04     | blocked |
+| 10  | QA, end-to-end tests, README, handoff         | claude | 03–08      | blocked |
 
 ---
 

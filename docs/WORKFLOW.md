@@ -1,7 +1,7 @@
 # PR-centric agent workflow
 
 ```
-ROADMAP.md ──► GitHub issue (WP-NN, agent:*) ──► branch ──► PR ──► CI ──► review ──► human merges
+ROADMAP.md ──► GitHub issue (WP-NN, agent:*) ──► branch ──► PR ──► CI ──► review ──► squash-merge to main
                     ▲                                                     │
                     └────────────── follow-up issues ◄────────────────────┘
 ```
@@ -15,7 +15,7 @@ ROADMAP.md ──► GitHub issue (WP-NN, agent:*) ──► branch ──► PR
 4. **PR.** Fill every section of the template. Draft PRs are fine for early feedback.
 5. **CI.** Must be green before review. Fix CI in the same PR.
 6. **Review (Claude).** Reviews against `CLAUDE.md`'s checklist, leaves comments, and labels the PR `review:approved` or `review:changes-requested`. Codex addresses comments with new commits on the same branch (no force-push after review starts).
-7. **Merge (human).** Squash-merge. Then Claude updates `docs/ROADMAP.md` and flips any newly unblocked issues to `status:ready`.
+7. **Merge.** When the merge conditions in `AGENTS.md` → "Merging into `main`" are met, the PR's author (or Claude, after approving a Codex PR) squash-merges it into `main` and deletes the branch. PRs touching rights statuses, the stack or agent rules wait for the human owner. Then Claude updates `docs/ROADMAP.md` and flips newly unblocked issues to `status:ready`.
 
 ## Avoiding conflicts between parallel PRs
 
