@@ -83,7 +83,11 @@ describe("design lint rules", () => {
 describe("repository passes the design lint", () => {
   it("has no violations in src/", () => {
     const violations = walk(join(ROOT, "src"))
-      .filter((f) => /\.(astro|svelte|css|ts|md|mdx)$/.test(f))
+      // README files document the rules and are not shipped.
+      .filter(
+        (f) =>
+          /\.(astro|svelte|css|ts|md|mdx)$/.test(f) && !f.endsWith("README.md"),
+      )
       .flatMap((f) =>
         lintFile(
           relative(ROOT, f).split("\\").join("/"),
