@@ -1,0 +1,41 @@
+name: Manual CCE periodical renewal OCR
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: Renewal year (1958–1977; requires checked manifest ranges)
+        required: true
+        default: "1968"
+permissions:
+  contents: read
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Install OCR system tools
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr imagemagick
+      - uses: actions/cache@v4
+        with:
+          path: .scans/cce
+          key: cce-ocr-v1-${{ inputs.year }}-${{ github.run_id }}
+          restore-keys: cce-ocr-v1-${{ inputs.year }}-
+      - name: OCR checked renewal section
+        env:
+          RENEWAL_YEAR: ${{ inputs.year }}
+        run: node pipeline/sources/cce/run.ts --year "$RENEWAL_YEAR" --db cce.sqlite
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cce-review-${{ inputs.year }}
+          path: |
+            .scans/cce/*-entries.json
+            .scans/cce/*-review.json
+            .scans/cce/*-report.json
+            cce.sqlite
