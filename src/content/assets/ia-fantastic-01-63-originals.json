@@ -1,0 +1,19 @@
+{
+  "id": "ia-fantastic-01-63-originals",
+  "characterId": "stardust",
+  "assetType": "archival-scan",
+  "title": "Fantastic Comics #1 — Internet Archive originals",
+  "externalUrl": "https://archive.org/details/fantastic-01-63",
+  "fileType": "image/jpeg",
+  "creator": "Fox Publications",
+  "originalEditorial": false,
+  "sourcePublicationId": "fantastic-comics-1",
+  "pageLocator": "Cover file: Fantastic_01_00-fc   -paper.jpg",
+  "pixelDimensions": {
+    "width": 881,
+    "height": 1197
+  },
+  "transformations": [],
+  "rightsBasis": "The uploader applies a Public Domain Mark at https://creativecommons.org/publicdomain/mark/1.0/; this is a third-party assertion only. Provenance and the verified cover-file hashes are recorded in source ia-fantastic-01-63 (S18). The existing U.S. character-level assessment stardust-us is archive-supported; it is not an asset-level clearance. No scan download is enabled.",
+  "downloadEnabled": false
+}
