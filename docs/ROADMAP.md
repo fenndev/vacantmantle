@@ -25,7 +25,7 @@ WP-01 and WP-02 run in parallel. After both merge, WP-03/04/06/07/08 can all run
 | 07  | Trademark and public domain guides                          | codex  | 01                     | ready   |
 | 08  | About and methodology                                       | codex  | 01                     | ready   |
 | 09  | Saved characters (optional)                                 | codex  | 03, 04                 | blocked |
-| 10  | QA, end-to-end tests, README, handoff                       | claude | 03–08, 11              | blocked |
+| 10  | QA, end-to-end tests, README, handoff                       | claude | 03–08, 11–15, 17       | blocked |
 | 11  | Print restyle: CMYK palette, halftone, lettering (#14)      | codex  | 01                     | ready   |
 | 12  | Comic page kit: panel grids, captions, bursts, folios (#16) | codex  | 11                     | blocked |
 | 13  | Character cards as original comic covers (#17)              | codex  | 03, 04, 11             | blocked |
