@@ -11,7 +11,7 @@ for (const route of routes) {
   test.describe(`page ${route}`, () => {
     test("has one main and one h1, no overflow, no console errors", async ({
       page,
-    }) => {
+    }, testInfo) => {
       const errors: string[] = [];
       page.on("console", (m) => {
         if (m.type() === "error") errors.push(m.text());
@@ -29,6 +29,13 @@ for (const route of routes) {
           document.documentElement.clientWidth,
       );
       expect(overflow, "horizontal overflow in px").toBeLessThanOrEqual(0);
+      await page.evaluate(async () => {
+        await document.fonts.ready;
+      });
+      await page.screenshot({
+        path: testInfo.outputPath("route.png"),
+        fullPage: true,
+      });
       expect(errors).toEqual([]);
     });
 
@@ -61,9 +68,16 @@ test.describe("without JavaScript", () => {
   }
 });
 
-test("unknown URLs get the 404 page", async ({ page }) => {
+test("unknown URLs get the 404 page", async ({ page }, testInfo) => {
   const res = await page.goto("/this-mantle-does-not-exist");
   expect(res?.status()).toBe(404);
   await expect(page.locator("h1")).toBeVisible();
   await expect(page).toHaveTitle(/not found/i);
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+  });
+  await page.screenshot({
+    path: testInfo.outputPath("route.png"),
+    fullPage: true,
+  });
 });
