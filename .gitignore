@@ -9,3 +9,5 @@ dist/
 coverage/
 test-results/
 playwright-report/
+# Internet Archive originals and local verification manifests; never commit scans.
+.scans/
