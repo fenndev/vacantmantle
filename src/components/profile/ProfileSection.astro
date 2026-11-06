@@ -5,8 +5,9 @@ interface Props {
   id: string;
   title: string;
   editorial?: boolean;
+  prose?: boolean;
 }
-const { id, title, editorial = false } = Astro.props;
+const { id, title, editorial = false, prose = true } = Astro.props;
 ---
 
 <section id={id} aria-labelledby={`${id}-heading`} class="profile-section">
@@ -15,7 +16,7 @@ const { id, title, editorial = false } = Astro.props;
       <Caption>New Vacant Mantle material · Not historical canon</Caption>
     )}
     <h2 id={`${id}-heading`}>{title}</h2>
-    <div class="profile-prose">
+    <div class:list={{ "profile-prose": prose }}>
       <slot />
     </div>
   </Panel>
