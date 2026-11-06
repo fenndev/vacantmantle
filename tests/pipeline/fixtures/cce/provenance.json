@@ -1,0 +1,14 @@
+{
+  "source": "https://archive.org/details/catalogofcopy19683222libr",
+  "sourceFile": "catalogofcopy19683222libr_jp2/catalogofcopy19683222libr_0409.jp2",
+  "printedPage": 391,
+  "sourceJpegSha256": "4f6bb21a0ea2a7becabab5983cc31ef671f49345bb9f4c422f0a89b547d28217",
+  "crop": {
+    "x": 800,
+    "y": 2400,
+    "width": 775,
+    "height": 700
+  },
+  "fixtureSha256": "6c8a1ccba049c353397badb1567d76d0d07e29736943f25df5dbaeb4de4abbf6",
+  "transcript": "Visual transcription of the Exciting Comics v.3 entry block; fixture confidences in unit tests are synthetic, not measurements."
+}
