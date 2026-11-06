@@ -324,6 +324,22 @@ const sections = [
                   <CitationLinks ids={r.evidenceIds} sources={sources} />
                 </dd>
               </div>
+              {r.enforcementContext && (
+                <div>
+                  <dt>Enforcement context</dt>
+                  <dd>
+                    {r.enforcementContext.summary}{" "}
+                    <CitationLinks
+                      ids={r.enforcementContext.evidenceIds}
+                      sources={sources}
+                    />
+                    <span class="context-note">
+                      Practical context, not a rights finding. It does not
+                      change the status above.
+                    </span>
+                  </dd>
+                </div>
+              )}
               <div>
                 <dt>Assessed</dt>
                 <dd>
@@ -472,6 +488,12 @@ const sections = [
     border-left: 4px solid var(--color-ink);
     margin-bottom: 1rem;
   }
+  .context-note {
+    display: block;
+    margin-top: 0.25rem;
+    font-style: italic;
+  }
+
   .assessment {
     border-top: 3px solid var(--color-ink);
     margin-top: 2rem;

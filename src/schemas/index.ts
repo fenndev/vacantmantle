@@ -194,6 +194,18 @@ export const RightsAssessmentSchema = z.object({
   evidenceIds: z.array(Id).default([]),
   unresolvedQuestions: z.array(z.string()).default([]),
   /**
+   * Practical context about enforcement (e.g. renewed rights whose holder is
+   * untraced and that have circulated freely without known enforcement).
+   * Shown beside the rationale as context only: it never changes `status` and
+   * is not a rights finding. Every statement needs a cited source.
+   */
+  enforcementContext: z
+    .object({
+      summary: z.string().min(1),
+      evidenceIds: z.array(Id).min(1),
+    })
+    .optional(),
+  /**
    * Must stay `not-researched` unless a documented search exists in
    * `trademarkSearches`. Publishing activity is not trademark evidence.
    */

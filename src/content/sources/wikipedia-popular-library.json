@@ -1,0 +1,14 @@
+{
+  "id": "wikipedia-popular-library",
+  "label": "S22",
+  "title": "Popular Library",
+  "organization": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Popular_Library",
+  "sourceType": "secondary-reference",
+  "evidenceRole": "discovery-lead",
+  "accessDate": "2026-11-06",
+  "supportsClaims": [
+    "Popular Library was bought by Perfect Film and Chemical Corporation in 1968, later by Fawcett, by CBS Publications in 1977 and by Warner Communications in 1982"
+  ],
+  "limitations": "Secondary overview of the paperback publisher; dates vary between sources (Fawcett 1970 or 1971). Says nothing about whether the comics copyrights moved with the imprint."
+}

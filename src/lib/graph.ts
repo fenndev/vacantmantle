@@ -106,7 +106,10 @@ export function resolveCharacter<C extends CharacterNode>(
       (c) => c.sourceIds,
     ),
     ...(debut?.sourceIds ?? []),
-    ...rights.flatMap((r) => r.evidenceIds),
+    ...rights.flatMap((r) => [
+      ...r.evidenceIds,
+      ...(r.enforcementContext?.evidenceIds ?? []),
+    ]),
     ...revivals.flatMap((r) => r.sourceIds),
   ];
   const sources = new Map<string, Source>();

@@ -5,11 +5,12 @@
   "organization": "Comic Book Plus",
   "url": "https://comicbookplus.com/?dlid=15058",
   "sourceType": "archive-listing",
-  "evidenceRole": "discovery-lead",
+  "evidenceRole": "metadata-only",
   "accessDate": "2026-11-06",
   "supportsClaims": [
     "Debut publication of the Black Terror",
-    "Fifteen-page Black Terror feature"
+    "Fifteen-page Black Terror feature",
+    "Index card records the issue (v.3 no.3, May 1941) as uploaded on 22 November 2010"
   ],
-  "limitations": "Indexed archive metadata only; direct retrieval was blocked during the November 2026 research pass."
+  "limitations": "Indexed archive metadata only. The upload date comes from a screenshot of the Comic Book Plus index card supplied by the site owner on 2026-11-06; direct retrieval was blocked during the November 2026 research pass. An upload date says nothing about rights."
 }

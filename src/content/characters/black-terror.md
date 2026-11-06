@@ -36,7 +36,7 @@ sourceIds:
     dynamite-black-terror-dark-years,
   ]
 editorialState: published
-featured: false
+featured: true
 reviewedAt: "2026-11-06"
 ---
 

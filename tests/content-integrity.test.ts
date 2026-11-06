@@ -42,7 +42,10 @@ describe("content references resolve", () => {
         asset: assets,
       }[r.subjectType];
       expect(has(target, r.subjectId), `${id} subject`).toBe(true);
-      for (const s of r.evidenceIds)
+      for (const s of [
+        ...r.evidenceIds,
+        ...(r.enforcementContext?.evidenceIds ?? []),
+      ])
         expect(has(sources, s), `${id} -> ${s}`).toBe(true);
     }
     for (const [id, v] of revivals) {
