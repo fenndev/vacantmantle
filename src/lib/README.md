@@ -7,6 +7,7 @@ Lead-owned (see `AGENTS.md`). Pages and components import from here; never call 
 | `content.ts` | `.astro` files (build time) | `getVisibleCharacters()`, `getCharacterBundle(slug)`, `getSourceMap()`, `buildRosterIndex()`, `getContentGraph()`                                                                                       |
 | `roster.ts`  | Svelte island + `.astro`    | `RosterEntry`, `RosterState`, `EMPTY_STATE`, `filterRoster`, `parseRosterQuery`, `serializeRosterQuery`, `isEmptyState`, `facetOptions`, `normalizeText`, `ARCHETYPES`, `RIGHTS_STATUSES`, `CASE_MODES` |
 | `graph.ts`   | pure, tested                | `resolveCharacter`, `rosterIndex`, `MissingReferenceError`, `CharacterBundle`                                                                                                                           |
+| `palette.ts` | tests, styleguide           | `PRINTABLE`, `isPrintable`, `mixToHex`, `mixLabel`, `contrastRatio`, `cssColorTokens`, `STEPS`, `INKS`, `PAPER` (four-step CMYK print palette)                                                          |
 | `format.ts`  | anywhere                    | `countryName`, `formatPartialDate`, `STATUS_LABELS`, `EVIDENCE_ROLE_LABELS`, `citations`, `sourceAnchor`, `NOT_ESTABLISHED`                                                                             |
 
 ## Typical usage

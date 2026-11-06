@@ -2,6 +2,12 @@
 
 Prepared November 6, 2026. Give this entire document to Claude or Codex. Part 1 is the implementation prompt; Part 2 supplies seed content and research boundaries. This is a build brief, not an assertion that every candidate has been cleared for commercial reuse.
 
+> **Amendment 1, owner direction, 2026-11-06. This supersedes the colour and font guidance under "Visual direction".**
+>
+> - **Colour:** restricted to what a Golden Age four-step CMYK press could print: cyan, magenta and yellow plates at 0, 25, 50 or 100%, plus solid black, on newsprint (64 + 1 colours). The listed hex values are replaced by their nearest printable mixes. `src/lib/palette.ts` defines the allowed set and is the source of truth.
+> - **Halftone:** real halftone dot screens (single-plate dots at traditional screen angles) are part of the look for decorative fills and margins. Long and small text stays on flat colour.
+> - **Fonts:** accurate comic lettering using open-licensed, self-hosted fonts: Bangers for display, Comic Neue for balloons, captions and labels. Body copy stays a highly readable sans.
+
 ## Part 1 — Implementation prompt
 
 Build **Vacant Mantle**, a polished, functioning website for discovering and adapting public domain superhero characters. Intended domain: vacantmantle.com. Domain ownership and trademark availability have not been checked.
