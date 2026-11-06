@@ -1,0 +1,185 @@
+---
+import ReadingLayout from "../../layouts/ReadingLayout.astro";
+import Panel from "../../components/ui/Panel.astro";
+import Caption from "../../components/ui/Caption.astro";
+import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
+import { getSourceMap } from "../../lib/content";
+import {
+  EVIDENCE_ROLE_LABELS,
+  formatPartialDate,
+  sourceAnchor,
+} from "../../lib/format";
+const sources = await getSourceMap();
+const refs = [
+  "uspto-comprehensive-clearance",
+  "usco-circular-14",
+  "usco-circular-22",
+].map((id) => sources.get(id)!);
+const trademark = sources.get("uspto-comprehensive-clearance")!;
+const derivative = sources.get("usco-circular-14")!;
+---
+
+<ReadingLayout
+  title="Trademark Minefield"
+  description="Separate the story you want to adapt from the branding you want to put on the cover."
+  eyebrow="Practical guide · Branding & expression"
+>
+  <SpeechBalloon>A story lead is not a brand clearance.</SpeechBalloon>
+  <p>
+    This guide is not legal advice. It offers a research workflow, not a verdict
+    about a name, logo or character. Vacant Mantle has not performed trademark
+    research for the pilot records.
+  </p>
+  <nav aria-label="In this guide">
+    <ul>
+      <li>
+        <a href="#two-questions">Two separate questions</a>
+      </li>
+      <li>
+        <a href="#context">Story and branding context</a>
+      </li>
+      <li>
+        <a href="#search">Build a search record</a>
+      </li>
+      <li>
+        <a href="#sources">Official reference leads</a>
+      </li>
+    </ul>
+  </nav>
+  <section id="two-questions">
+    <Panel>
+      <Caption>First panel · Separate the questions</Caption>
+      <h2>Can I adapt the story? Can I brand my book this way?</h2>
+      <p>
+        Treat copyright and trademark as separate research tracks. For the
+        first, identify the exact creative material you intend to reuse. For the
+        second, examine how your title, name or emblem will identify your
+        project to an audience. A promising answer on one track is not an answer
+        on the other.
+      </p>
+      <p>
+        The Copyright Office's derivative-work guidance describes the boundary
+        between new authorship and underlying material; the USPTO's clearance
+        guidance points to a separate search for similar marks. These are
+        general reference leads, not character-specific determinations.{" "}
+        <a href={`#${sourceAnchor(derivative.id)}`}>[{derivative.label}]</a>{" "}
+        <a href={`#${sourceAnchor(trademark.id)}`}>[{trademark.label}]</a>
+      </p>
+    </Panel>
+  </section>
+  <section id="context">
+    <Panel>
+      <Caption>Second panel · Look at the use</Caption>
+      <h2>A scene is a different question from a masthead.</h2>
+      <p>
+        Imagine writing a character's name inside a story. Now imagine making
+        that name your series title, logo, merchandise label and store identity.
+        Record those uses separately: they present different branding contexts
+        to investigate. This example does not declare either use permissible.
+      </p>
+      <p>
+        Do not use “I changed the colour” as a stopping rule. Compare the
+        proposed name, lettering, emblem, products and audience as a whole, and
+        document what still needs review. A fresh palette can be a creative
+        choice; it is not a clearance method. Use the USPTO's similar-mark
+        search guidance as a starting reference.{" "}
+        <a href={`#${sourceAnchor(trademark.id)}`}>[{trademark.label}]</a>
+      </p>
+      <p>
+        Later publishers' activity is a research lead, not a finding of
+        trademark ownership. Keep your proposed branding distinct in your notes
+        from the historical character record.
+      </p>
+    </Panel>
+  </section>
+  <section id="search">
+    <Panel>
+      <Caption>Third panel · Keep a search ledger</Caption>
+      <h2>Search beyond the exact spelling.</h2>
+      <ol>
+        <li>
+          <strong>Define the plan.</strong> Write down territories, the goods or
+          services you will offer, and every intended name, logo and emblem.
+        </li>
+        <li>
+          <strong>Inspect actual records.</strong> Begin with the USPTO guidance
+          and its current search resources. Try wording variations and similar
+          names; examine the record's owner, status, goods/services and history
+          rather than relying on a result headline.
+        </li>
+        <li>
+          <strong>Look outside the federal register.</strong> The USPTO's
+          guidance describes a comprehensive search that includes state records
+          and common-law use. Record relevant marketplace, publisher and web
+          leads as well. A federal no-match result is an unfinished search, not
+          a green badge.{" "}
+          <a href={`#${sourceAnchor(trademark.id)}`}>[{trademark.label}]</a>
+        </li>
+        <li>
+          <strong>Preserve the trail.</strong> Save queries, search dates,
+          territories, record identifiers, results and unresolved similarities.
+          Keep copyright evidence in its own ledger.
+        </li>
+        <li>
+          <strong>Review the actual launch plan.</strong> Seek qualified advice
+          for consequential decisions. Do not turn this worksheet into an
+          automated clearance verdict.
+        </li>
+      </ol>
+      <p>
+        For the copyright track, the Copyright Office's investigation circular
+        points researchers toward works, notices, catalogs and records rather
+        than age alone. <a href="#source-usco-circular-22">[S14]</a>
+      </p>
+    </Panel>
+  </section>
+  <section id="sources">
+    <h2>Official reference leads</h2>
+    <p>
+      The source records below remain discovery leads in our research packet.
+      They support further reading; they do not document a completed search.
+    </p>
+    <ol>
+      {refs.map((s) => (
+        <li id={sourceAnchor(s.id)}>
+          <a href={s.url}>
+            {s.label} · {s.title}
+          </a>
+          <p>
+            {s.organization} · {EVIDENCE_ROLE_LABELS[s.evidenceRole]} · Access
+            date:{" "}
+            <time datetime={s.accessDate}>
+              {formatPartialDate(s.accessDate)}
+            </time>
+          </p>
+          <p>{s.limitations}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <p>
+    <a href="/guides/public-domain">
+      Continue with work, version and territory in the public domain guide →
+    </a>
+  </p>
+</ReadingLayout>
+<style>
+  h2 {
+    font: 2.25rem/1.15 var(--font-display);
+  }
+  section {
+    scroll-margin-top: 1rem;
+    margin-block: 2rem;
+  }
+  nav a,
+  #sources a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  #sources li {
+    border-top: 2px solid var(--color-ink);
+    padding-top: 1rem;
+    scroll-margin-top: 1rem;
+  }
+</style>
