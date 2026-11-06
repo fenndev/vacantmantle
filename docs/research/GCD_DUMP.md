@@ -59,7 +59,7 @@ otherwise, the owner will obtain monthly snapshots through the normal browser
 download flow. We will respect access controls and will not automate challenges
 or reuse browser protection cookies. Thank you for maintaining GCD.
 
-## API client and schema boundary
+## API client and schema boundary (deferred to #74)
 
 `pipeline/sources/gcd/api.ts` uses Basic credentials when both environment
 variables are present (Actions). In the managed cloud session, the proxy supplies
@@ -83,12 +83,12 @@ character/credit strings, remains in that cache; it creates no identities.
 node pipeline/sources/gcd/cross-check.ts vacantmantle.sqlite .cache/gcd/api
 ```
 
-The cross-check compares each dump character's first-issue dates. Asserted
-values that differ become `conflicting-records` inputs, with provenance. A
+The cross-check compares each dump character's first-issue dates. Only established publication-year changes become `conflicting-records` inputs,
+with both years and provenance. Other date edits enter review as refresh candidates. A
 missing value is unknown, not a contradiction. It never overwrites dump dates
 or writes badges. This command deliberately stops after cross-checking.
 
-**Stopped at the schema boundary (no schema changes made):**
+**Stopped at the schema boundary (deferred to #74) (no schema changes made):**
 
 - There is no database table for a resumable task cursor. Discovery cannot
   safely claim to resume weekly `1930–1963` walks across runs without one.

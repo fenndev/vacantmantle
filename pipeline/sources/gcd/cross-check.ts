@@ -14,7 +14,10 @@ export function crossCheck(
   db: DatabaseSync,
   gcdId: number,
   snapshot: ApiSnapshot<ApiIssue>,
-): number {
+): {
+  conflicts: number;
+  refreshCandidates: { field: string; dump: string; api: string }[];
+} {
   if (
     !Number.isSafeInteger(gcdId) ||
     gcdId <= 0 ||
@@ -57,6 +60,27 @@ export function crossCheck(
     )
       differences.push({ field: local, dump: issue[local], api: value });
   }
+  const year = (text: string | null | undefined) => {
+    const years = [...new Set(text?.match(/\b(?:18|19|20)\d{2}\b/g) ?? [])];
+    return years.length === 1 ? Number(years[0]) : null;
+  };
+  // Use printed publication year when established, otherwise the sortable key.
+  // On-sale dates do not select the publication year or its renewal window.
+  const dumpYear = issue.cover_date?.match(/\b(?:18|19|20)\d{2}\b/)
+    ? year(issue.cover_date)
+    : year(issue.key_date);
+  const apiYear = snapshot.data.publication_date?.match(/\b(?:18|19|20)\d{2}\b/)
+    ? year(snapshot.data.publication_date)
+    : year(snapshot.data.key_date);
+  const yearChanged =
+    dumpYear !== null && apiYear !== null && dumpYear !== apiYear;
+  const refreshCandidates = differences.filter(
+    (d) =>
+      !yearChanged ||
+      d.field === "on_sale_date" ||
+      year(d.dump) !== dumpYear ||
+      year(d.api) !== apiYear,
+  );
   let inserted = 0;
   db.exec("BEGIN");
   try {
@@ -72,9 +96,14 @@ export function crossCheck(
     });
     for (const field of ["name", "url", "licence", "retrieved_at"])
       cite.run("sources", "gcd-api", field, reference, snapshot.retrievedAt);
-    if (differences.length)
+    if (yearChanged)
       for (const c of characters) {
-        const detail = JSON.stringify({ gcdIssueId: gcdId, differences });
+        const detail = JSON.stringify({
+          gcdIssueId: gcdId,
+          dumpPublicationYear: dumpYear,
+          apiPublicationYear: apiYear,
+          differences,
+        });
         inserted += Number(
           db
             .prepare(
@@ -92,7 +121,7 @@ export function crossCheck(
           );
       }
     db.exec("COMMIT");
-    return inserted;
+    return { conflicts: inserted, refreshCandidates };
   } catch (e) {
     db.exec("ROLLBACK");
     throw e;
@@ -112,7 +141,13 @@ export async function crossCheckFirstIssues(
   for (const issue of issues) {
     const record = await client.get<ApiIssue>(`/api/issue/${issue.gcd_id}/`);
     try {
-      conflicts += crossCheck(db, issue.gcd_id, record);
+      const result = crossCheck(db, issue.gcd_id, record);
+      conflicts += result.conflicts;
+      if (result.refreshCandidates.length)
+        await client.queueReview(
+          record,
+          "refresh candidate: " + JSON.stringify(result.refreshCandidates),
+        );
     } catch (error) {
       await client.queueReview(
         record,

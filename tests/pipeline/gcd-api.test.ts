@@ -4,7 +4,10 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import { GcdApi } from "../../pipeline/sources/gcd/api.ts";
-import { crossCheck } from "../../pipeline/sources/gcd/cross-check.ts";
+import {
+  crossCheck,
+  crossCheckFirstIssues,
+} from "../../pipeline/sources/gcd/cross-check.ts";
 import { openDb } from "../../pipeline/db.ts";
 const day = "2026-11-06",
   now = () => Date.parse(day + "T00:00:00Z");
@@ -158,14 +161,14 @@ it("records date conflicts and provenance without overwriting dates or creating 
       retrievedAt: day + "T00:00:00Z",
       sha256: "a".repeat(64),
       data: {
-        publication_date: "June 1941",
-        key_date: "1941-05-00",
+        publication_date: "June 1942",
+        key_date: "1942-06-00",
         on_sale_date: "1941-03-01",
         story_set: [{ characters: "Imaginary Text Only" }],
       },
     };
-    expect(crossCheck(db, 55, snapshot)).toBe(1);
-    expect(crossCheck(db, 55, snapshot)).toBe(0);
+    expect(crossCheck(db, 55, snapshot).conflicts).toBe(1);
+    expect(crossCheck(db, 55, snapshot).conflicts).toBe(0);
     expect(
       db.prepare("SELECT cover_date,on_sale_date FROM issues").get(),
     ).toEqual({ cover_date: "May 1941", on_sale_date: null });
@@ -176,8 +179,13 @@ it("records date conflicts and provenance without overwriting dates or creating 
       .prepare("SELECT detail,source_id FROM character_signals")
       .get() as { detail: string; source_id: string };
     expect(signal.source_id).toBe("gcd-api");
+    expect(JSON.parse(signal.detail)).toMatchObject({
+      dumpPublicationYear: 1941,
+      apiPublicationYear: 1942,
+    });
     expect(JSON.parse(signal.detail).differences).toEqual([
-      { field: "cover_date", dump: "May 1941", api: "June 1941" },
+      { field: "key_date", dump: "1941-05-00", api: "1942-06-00" },
+      { field: "cover_date", dump: "May 1941", api: "June 1942" },
     ]);
     expect(
       db
@@ -214,4 +222,45 @@ it("retains unsupported page records in the review queue", async () =>
       await readFile(join(dir, "review", files[0]!), "utf8"),
     );
     expect(review.snapshot.data.unexpected).toBe("synthetic raw record");
+  }));
+
+it("routes same-year month and on-sale year edits to refresh review without a signal", async () =>
+  temporary(async (dir) => {
+    const db = openDb(":memory:");
+    try {
+      db.exec(
+        "INSERT INTO issues(id,gcd_id,cover_date,key_date,on_sale_date) VALUES(1,55,'May 1941','1941-05-00','1940-12');INSERT INTO characters(id,slug,name,first_issue_id) VALUES(1,'fixture','Synthetic Fixture',1)",
+      );
+      const client = new GcdApi({
+        cacheDir: dir,
+        now,
+        fetcher: vi.fn(
+          async () =>
+            new Response(
+              JSON.stringify({
+                publication_date: "June 1941",
+                key_date: "1941-06-00",
+                on_sale_date: "1941-01",
+              }),
+            ),
+        ),
+      });
+      expect(await crossCheckFirstIssues(db, client)).toEqual({
+        checked: 1,
+        conflicts: 0,
+      });
+      expect(
+        db.prepare("SELECT COUNT(*) n FROM character_signals").get(),
+      ).toEqual({ n: 0 });
+      const { readdir, readFile } = await import("node:fs/promises");
+      const files = await readdir(join(dir, "review"));
+      expect(files).toHaveLength(1);
+      const r = JSON.parse(
+        await readFile(join(dir, "review", files[0]!), "utf8"),
+      );
+      expect(r.reason).toContain("refresh candidate");
+      expect(r.reason).toContain("on_sale_date");
+    } finally {
+      db.close();
+    }
   }));
