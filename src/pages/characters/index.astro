@@ -1,0 +1,107 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Panel from "../../components/ui/Panel.astro";
+import Caption from "../../components/ui/Caption.astro";
+import Button from "../../components/ui/Button.astro";
+import SpeechBalloon from "../../components/ui/SpeechBalloon.astro";
+import RosterCard from "../../components/roster/RosterCard.astro";
+import RosterIsland from "../../components/roster/RosterIsland.svelte";
+import { buildRosterIndex } from "../../lib/content";
+const entries = await buildRosterIndex();
+---
+
+<BaseLayout
+  title="The roster"
+  description="Explore the character archive by name, country, debut decade, archetype and research status. Find a starting point for your next story."
+>
+  <main class="site-container roster-page">
+    <Panel>
+      <Caption>The character archive</Caption>
+      <h1>Pick up a mantle.</h1>
+      <p class="intro">
+        Old characters. New possibilities. Explore the roster, follow the
+        sources and find the questions behind each story.
+      </p>
+    </Panel>
+    <aside class="research-note" aria-label="About the research">
+      <SpeechBalloon>A starting point, not a clearance.</SpeechBalloon>
+      <p>
+        Rights vary by work, version, asset and territory. International
+        research cases remain open questions.{" "}
+        <a href="/about">Read the methodology</a>.
+      </p>
+    </aside>
+    <noscript>
+      <p class="no-script">
+        Search and filters need JavaScript. All {entries.length} character
+        records are listed below, with normal dossier links.
+      </p>
+    </noscript>
+    <RosterIsland entries={entries} client:load>
+      <Button slot="clear" type="reset" variant="secondary">
+        Clear filters
+      </Button>
+      <ul class="roster-cards">
+        {entries.map((entry) => (
+          <RosterCard entry={entry} />
+        ))}
+      </ul>
+      <Panel slot="empty">
+        <Caption>No matches in this panel</Caption>
+        <h2>Another lead awaits.</h2>
+        <p>
+          Try a broader search, change a filter, or use “Clear filters” above to
+          return to the full roster.
+        </p>
+      </Panel>
+    </RosterIsland>
+  </main>
+</BaseLayout>
+<style>
+  .roster-page {
+    padding-top: 2.5rem;
+  }
+  h1 {
+    font: clamp(3rem, 7vw, 5.5rem)/1 var(--font-display);
+    letter-spacing: 0.02em;
+    margin-block: 1.25rem;
+  }
+  h2 {
+    font: 2rem/1.1 var(--font-display);
+    margin-block: 1rem;
+  }
+  .intro {
+    font-size: 1.15rem;
+    max-width: 54ch;
+  }
+  .research-note {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 2rem;
+    margin-block: 2.5rem;
+  }
+  .research-note p {
+    max-width: 65ch;
+  }
+  .research-note a {
+    text-decoration: underline;
+    font-weight: 700;
+  }
+  .roster-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+  .no-script {
+    border: 2px solid var(--color-ink);
+    padding: 1rem;
+    background: var(--color-yellow);
+  }
+  @media (max-width: 47rem) {
+    .roster-cards,
+    .research-note {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
