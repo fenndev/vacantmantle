@@ -28,7 +28,12 @@ describe("resolveCharacter", () => {
     expect(b.rights.map((r) => r.territory)).toEqual(["US"]);
     expect(b.revivals.map((r) => r.id)).toEqual(["black-terror-dark-years"]);
     expect(b.related.map((r) => r.id)).toEqual(["woman-in-red"]);
-    expect(b.assets).toEqual([]);
+    expect(b.assets.map((a) => a.id)).toEqual(
+      graph.assets
+        .filter((a) => a.characterId === "black-terror")
+        .map((a) => a.id),
+    );
+    expect(b.assets.every((a) => a.characterId === "black-terror")).toBe(true);
     // Sources from claims, debut, rights evidence and revivals are all resolved.
     for (const id of [
       "cbp-exciting-comics-9",
