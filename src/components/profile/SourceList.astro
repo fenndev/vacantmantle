@@ -1,0 +1,56 @@
+---
+import type { Source } from "../../schemas";
+import {
+  EVIDENCE_ROLE_LABELS,
+  sourceAnchor,
+  formatPartialDate,
+} from "../../lib/format";
+interface Props {
+  sources: Source[];
+}
+const { sources } = Astro.props;
+---
+
+<ol class="source-list">
+  {sources.map((source) => (
+    <li id={sourceAnchor(source.id)}>
+      <a href={source.url}>
+        {source.label} · {source.title}
+      </a>
+      <dl>
+        <div>
+          <dt>Organization</dt>
+          <dd>{source.organization}</dd>
+        </div>
+        <div>
+          <dt>Evidence role</dt>
+          <dd>{EVIDENCE_ROLE_LABELS[source.evidenceRole]}</dd>
+        </div>
+        <div>
+          <dt>Access date</dt>
+          <dd>
+            <time datetime={source.accessDate}>
+              {formatPartialDate(source.accessDate)}
+            </time>
+          </dd>
+        </div>
+      </dl>
+      <p>
+        <strong>Limitations:</strong> {source.limitations}
+      </p>
+    </li>
+  ))}
+</ol>
+<style>
+  .source-list > li {
+    border-top: 2px solid var(--color-ink);
+    padding-top: 1rem;
+    scroll-margin-top: 1.5rem;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+  }
+</style>

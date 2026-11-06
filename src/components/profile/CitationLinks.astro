@@ -1,0 +1,30 @@
+---
+import { citations } from "../../lib/format";
+import type { Source } from "../../schemas";
+interface Props {
+  ids: string[];
+  sources: ReadonlyMap<string, Source>;
+}
+const { ids, sources } = Astro.props;
+---
+
+<span class="citations">
+  {citations(ids, sources).map((c) => (
+    <a href={c.anchor} aria-label={`${c.label}: ${c.title}`}>
+      [{c.label}]
+    </a>
+  ))}
+</span>
+<style>
+  .citations {
+    display: inline;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.35rem;
+    text-decoration: underline;
+    font: 700 1rem/1.4 var(--font-lettering);
+  }
+</style>
