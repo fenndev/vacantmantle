@@ -1,0 +1,4778 @@
+{
+  "imageSha256": "270ad8954d443ae79031bfe8bc985d74807ff623b4702b588c578e5786f19bb4",
+  "lines": [
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line72",
+      "column": 2,
+      "box": {
+        "x": 258,
+        "y": 4064,
+        "width": 1246,
+        "height": 53
+      },
+      "offset": 258,
+      "indent": 0,
+      "kind": "title",
+      "text": "THRILLING COMICS. \u00a9 Popular Library,",
+      "words": [
+        {
+          "text": "THRILLING",
+          "confidence": 95.905464,
+          "left": 10,
+          "top": 18,
+          "width": 306,
+          "height": 40
+        },
+        {
+          "text": "COMICS.",
+          "confidence": 91.697884,
+          "left": 360,
+          "top": 18,
+          "width": 222,
+          "height": 42
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 96.177536,
+          "left": 662,
+          "top": 16,
+          "width": 36,
+          "height": 38
+        },
+        {
+          "text": "Popular",
+          "confidence": 94.680008,
+          "left": 736,
+          "top": 18,
+          "width": 234,
+          "height": 48
+        },
+        {
+          "text": "Library,",
+          "confidence": 96.395096,
+          "left": 1008,
+          "top": 16,
+          "width": 246,
+          "height": 60
+        }
+      ],
+      "fields": [
+        {
+          "field": "title",
+          "raw": "THRILLING COMICS.",
+          "value": "THRILLING COMICS.",
+          "confidence": 95.84418099999999,
+          "words": [
+            {
+              "text": "THRILLING",
+              "confidence": 95.816818,
+              "left": 15,
+              "top": 14,
+              "width": 304,
+              "height": 41
+            },
+            {
+              "text": "COMICS.",
+              "confidence": 95.871544,
+              "left": 362,
+              "top": 14,
+              "width": 223,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 9,
+            "y": 16,
+            "width": 574,
+            "height": 46
+          }
+        },
+        {
+          "field": "claimant",
+          "raw": "Popular Library,",
+          "value": "Popular Library,",
+          "confidence": 96.278725,
+          "words": [
+            {
+              "text": "Popular",
+              "confidence": 96.278725,
+              "left": 13,
+              "top": 15,
+              "width": 234,
+              "height": 48
+            },
+            {
+              "text": "Library,",
+              "confidence": 96.278725,
+              "left": 285,
+              "top": 15,
+              "width": 247,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 735,
+            "y": 14,
+            "width": 520,
+            "height": 64
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line73",
+      "column": 2,
+      "box": {
+        "x": 332,
+        "y": 4122,
+        "width": 1167,
+        "height": 35
+      },
+      "offset": 332,
+      "indent": 1,
+      "kind": "continuation",
+      "text": "Inc. (PCW)",
+      "words": [
+        {
+          "text": "Inc.",
+          "confidence": 96.532867,
+          "left": 8,
+          "top": 18,
+          "width": 120,
+          "height": 38
+        },
+        {
+          "text": "(PCW)",
+          "confidence": 95.669411,
+          "left": 188,
+          "top": 10,
+          "width": 152,
+          "height": 56
+        }
+      ],
+      "fields": [
+        {
+          "field": "continuation",
+          "raw": "Inc. (PCW)",
+          "value": "Inc. (PCW)",
+          "confidence": 96.532867,
+          "words": [
+            {
+              "text": "Inc.",
+              "confidence": 96.532867,
+              "left": 8,
+              "top": 18,
+              "width": 120,
+              "height": 38
+            },
+            {
+              "text": "(PCW)",
+              "confidence": 95.669411,
+              "left": 188,
+              "top": 10,
+              "width": 152,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 8,
+            "width": 330,
+            "height": 60
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line74",
+      "column": 2,
+      "box": {
+        "x": 330,
+        "y": 4147,
+        "width": 328,
+        "height": 26
+      },
+      "offset": 330,
+      "indent": 1,
+      "kind": "unknown",
+      "text": "",
+      "words": [],
+      "fields": [],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line75",
+      "column": 2,
+      "box": {
+        "x": 326,
+        "y": 4187,
+        "width": 258,
+        "height": 42
+      },
+      "offset": 326,
+      "indent": 1,
+      "kind": "volume",
+      "text": "Vi od5 nO.",
+      "words": [
+        {
+          "text": "Vi",
+          "confidence": 27.032433,
+          "left": 10,
+          "top": 1,
+          "width": 36,
+          "height": 64
+        },
+        {
+          "text": "od5",
+          "confidence": 0,
+          "left": 54,
+          "top": 9,
+          "width": 84,
+          "height": 46
+        },
+        {
+          "text": "nO.",
+          "confidence": 0,
+          "left": 182,
+          "top": 17,
+          "width": 90,
+          "height": 32
+        }
+      ],
+      "fields": [
+        {
+          "field": "volume",
+          "raw": "1",
+          "value": "1",
+          "confidence": 91.044617,
+          "words": [
+            {
+              "text": "1",
+              "confidence": 91.044617,
+              "left": 15,
+              "top": 24,
+              "width": 23,
+              "height": 35
+            }
+          ],
+          "box": {
+            "x": 81,
+            "y": 0,
+            "width": 28,
+            "height": 66
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line76",
+      "column": 2,
+      "box": {
+        "x": 399,
+        "y": 4234,
+        "width": 976,
+        "height": 59
+      },
+      "offset": 399,
+      "indent": 2,
+      "kind": "issue",
+      "text": "1, Feb40. \u00a9 1Dec39; B441198.",
+      "words": [
+        {
+          "text": "1,",
+          "confidence": 93.19635,
+          "left": 9,
+          "top": 18,
+          "width": 56,
+          "height": 48
+        },
+        {
+          "text": "Feb40.",
+          "confidence": 82.180946,
+          "left": 109,
+          "top": 12,
+          "width": 194,
+          "height": 48
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 93.303856,
+          "left": 383,
+          "top": 18,
+          "width": 38,
+          "height": 40
+        },
+        {
+          "text": "1Dec39;",
+          "confidence": 90.337494,
+          "left": 457,
+          "top": 18,
+          "width": 226,
+          "height": 48
+        },
+        {
+          "text": "B441198.",
+          "confidence": 87.031883,
+          "left": 729,
+          "top": 12,
+          "width": 260,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 87.031883,
+          "words": [
+            {
+              "text": "B441198.",
+              "confidence": 87.031883,
+              "left": 729,
+              "top": 12,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 729,
+            "y": 10,
+            "width": 35,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "441198",
+          "value": "441198",
+          "confidence": 87.031883,
+          "words": [
+            {
+              "text": "B441198.",
+              "confidence": 87.031883,
+              "left": 729,
+              "top": 12,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 765,
+            "y": 10,
+            "width": 200,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "441198",
+              "value": "441198",
+              "confidence": 87.031883
+            },
+            "constrained": {
+              "raw": "441198",
+              "value": "441198",
+              "confidence": 83.103027
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "1",
+          "value": "1",
+          "confidence": 95.173645,
+          "words": [
+            {
+              "text": "1",
+              "confidence": 95.173645,
+              "left": 14,
+              "top": 16,
+              "width": 24,
+              "height": 38
+            }
+          ],
+          "box": {
+            "x": 456,
+            "y": 16,
+            "width": 37,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 90.337494
+            },
+            "constrained": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 95.173645
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Dec",
+          "value": "Dec",
+          "confidence": 90.337494,
+          "words": [
+            {
+              "text": "1Dec39;",
+              "confidence": 90.337494,
+              "left": 457,
+              "top": 18,
+              "width": 226,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 490,
+            "y": 16,
+            "width": 107,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "Dec",
+              "value": "Dec",
+              "confidence": 90.337494
+            },
+            "constrained": {
+              "raw": "Dec",
+              "value": "Dec",
+              "confidence": 0
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "39",
+          "value": "39",
+          "confidence": 90.337494,
+          "words": [
+            {
+              "text": "1Dec39;",
+              "confidence": 90.337494,
+              "left": 457,
+              "top": 18,
+              "width": 226,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 595,
+            "y": 16,
+            "width": 72,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "39",
+              "value": "39",
+              "confidence": 90.337494
+            },
+            "constrained": {
+              "raw": "39",
+              "value": "39",
+              "confidence": 81.51741
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "1",
+          "value": "1",
+          "confidence": 93.19635,
+          "words": [
+            {
+              "text": "1,",
+              "confidence": 93.19635,
+              "left": 9,
+              "top": 18,
+              "width": 56,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 16,
+            "width": 26,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 93.19635
+            },
+            "constrained": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 92.686462
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Feb",
+          "value": "Feb",
+          "confidence": 96.879402,
+          "words": [
+            {
+              "text": "Feb",
+              "confidence": 96.879402,
+              "left": 14,
+              "top": 21,
+              "width": 99,
+              "height": 41
+            }
+          ],
+          "box": {
+            "x": 108,
+            "y": 10,
+            "width": 103,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Feb",
+              "value": "Feb",
+              "confidence": 82.180946
+            },
+            "constrained": {
+              "raw": "Feb",
+              "value": "Feb",
+              "confidence": 96.879402
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 94.194031,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 94.194031,
+              "left": 14,
+              "top": 16,
+              "width": 62,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 215,
+            "y": 10,
+            "width": 66,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 82.180946
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 94.194031
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line77",
+      "column": 2,
+      "box": {
+        "x": 467,
+        "y": 4292,
+        "width": 563,
+        "height": 59
+      },
+      "offset": 467,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417709.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 90.981941,
+          "left": 9,
+          "top": 12,
+          "width": 262,
+          "height": 54
+        },
+        {
+          "text": "R417709.",
+          "confidence": 90.971863,
+          "left": 319,
+          "top": 12,
+          "width": 258,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 90.971863,
+          "words": [
+            {
+              "text": "R417709.",
+              "confidence": 90.971863,
+              "left": 319,
+              "top": 12,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 318,
+            "y": 10,
+            "width": 34,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417709",
+          "value": "417709",
+          "confidence": 90.971863,
+          "words": [
+            {
+              "text": "R417709.",
+              "confidence": 90.971863,
+              "left": 319,
+              "top": 12,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 353,
+            "y": 10,
+            "width": 202,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417709",
+              "value": "417709",
+              "confidence": 90.971863
+            },
+            "constrained": {
+              "raw": "417709",
+              "value": "417709",
+              "confidence": 61.517334
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 90.981941,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.981941,
+              "left": 9,
+              "top": 12,
+              "width": 262,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 10,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 90.981941
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 90.201828
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 94.706207,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 94.706207,
+              "left": 13,
+              "top": 22,
+              "width": 97,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 77,
+            "y": 10,
+            "width": 99,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 90.981941
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 94.706207
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 90.981941,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.981941,
+              "left": 9,
+              "top": 12,
+              "width": 262,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 181,
+            "y": 10,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 90.981941
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 88.511658
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line78",
+      "column": 2,
+      "box": {
+        "x": 397,
+        "y": 4350,
+        "width": 1011,
+        "height": 59
+      },
+      "offset": 397,
+      "indent": 2,
+      "kind": "issue",
+      "text": "2, Mar40. \u00a9 ligan4o; B444113.",
+      "words": [
+        {
+          "text": "2,",
+          "confidence": 93.243904,
+          "left": 9,
+          "top": 20,
+          "width": 56,
+          "height": 46
+        },
+        {
+          "text": "Mar40.",
+          "confidence": 56.405926,
+          "left": 113,
+          "top": 12,
+          "width": 192,
+          "height": 48
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 89.992836,
+          "left": 385,
+          "top": 18,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "text": "ligan4o;",
+          "confidence": 31.715889,
+          "left": 457,
+          "top": 12,
+          "width": 262,
+          "height": 54
+        },
+        {
+          "text": "B444113.",
+          "confidence": 42.453911,
+          "left": 765,
+          "top": 12,
+          "width": 260,
+          "height": 52
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 42.453911,
+          "words": [
+            {
+              "text": "B444113.",
+              "confidence": 42.453911,
+              "left": 765,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 764,
+            "y": 10,
+            "width": 36,
+            "height": 56
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "444113",
+          "value": "444113",
+          "confidence": 82.028702,
+          "words": [
+            {
+              "text": "444113",
+              "confidence": 82.028702,
+              "left": 14,
+              "top": 16,
+              "width": 196,
+              "height": 50
+            }
+          ],
+          "box": {
+            "x": 800,
+            "y": 10,
+            "width": 200,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "444113",
+              "value": "444113",
+              "confidence": 42.453911
+            },
+            "constrained": {
+              "raw": "444113",
+              "value": "444113",
+              "confidence": 82.028702
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "11",
+          "value": "11",
+          "confidence": 93.640137,
+          "words": [
+            {
+              "text": "11",
+              "confidence": 93.640137,
+              "left": 15,
+              "top": 21,
+              "width": 60,
+              "height": 39
+            }
+          ],
+          "box": {
+            "x": 456,
+            "y": 10,
+            "width": 65,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "li",
+              "value": null,
+              "confidence": 31.715889
+            },
+            "constrained": {
+              "raw": "11",
+              "value": "11",
+              "confidence": 93.640137
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Jan",
+          "value": "Jan",
+          "confidence": 96.509888,
+          "words": [
+            {
+              "text": "Jan",
+              "confidence": 96.509888,
+              "left": 14,
+              "top": 23,
+              "width": 100,
+              "height": 39
+            }
+          ],
+          "box": {
+            "x": 523,
+            "y": 10,
+            "width": 103,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "gan",
+              "value": "Jan",
+              "confidence": 31.715889
+            },
+            "constrained": {
+              "raw": "Jan",
+              "value": "Jan",
+              "confidence": 96.509888
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 88.063049,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 88.063049,
+              "left": 14,
+              "top": 16,
+              "width": 63,
+              "height": 43
+            }
+          ],
+          "box": {
+            "x": 629,
+            "y": 10,
+            "width": 67,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "4o",
+              "value": null,
+              "confidence": 31.715889
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 88.063049
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "2",
+          "value": "2",
+          "confidence": 93.504333,
+          "words": [
+            {
+              "text": "2",
+              "confidence": 93.504333,
+              "left": 13,
+              "top": 14,
+              "width": 25,
+              "height": 37
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 18,
+            "width": 28,
+            "height": 50
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 93.243904
+            },
+            "constrained": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 93.504333
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Mar",
+          "value": "Mar",
+          "confidence": 96.649712,
+          "words": [
+            {
+              "text": "Mar",
+              "confidence": 96.649712,
+              "left": 13,
+              "top": 22,
+              "width": 100,
+              "height": 38
+            }
+          ],
+          "box": {
+            "x": 112,
+            "y": 10,
+            "width": 107,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Mar",
+              "value": "Mar",
+              "confidence": 56.405926
+            },
+            "constrained": {
+              "raw": "Mar",
+              "value": "Mar",
+              "confidence": 96.649712
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 93.789673,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 93.789673,
+              "left": 16,
+              "top": 15,
+              "width": 61,
+              "height": 44
+            }
+          ],
+          "box": {
+            "x": 216,
+            "y": 10,
+            "width": 72,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 56.405926
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 93.789673
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line79",
+      "column": 2,
+      "box": {
+        "x": 468,
+        "y": 4408,
+        "width": 838,
+        "height": 58
+      },
+      "offset": 468,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417711.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 91.657791,
+          "left": 10,
+          "top": 12,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "R417711.",
+          "confidence": 91.726913,
+          "left": 318,
+          "top": 12,
+          "width": 258,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 91.726913,
+          "words": [
+            {
+              "text": "R417711.",
+              "confidence": 91.726913,
+              "left": 318,
+              "top": 12,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 317,
+            "y": 10,
+            "width": 34,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417711",
+          "value": "417711",
+          "confidence": 91.726913,
+          "words": [
+            {
+              "text": "R417711.",
+              "confidence": 91.726913,
+              "left": 318,
+              "top": 12,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 352,
+            "y": 10,
+            "width": 199,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417711",
+              "value": "417711",
+              "confidence": 91.726913
+            },
+            "constrained": {
+              "raw": "417711",
+              "value": "417711",
+              "confidence": 84.225464
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 91.657791,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.657791,
+              "left": 10,
+              "top": 12,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 10,
+            "width": 62,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 91.657791
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 85.191498
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 95.997307,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 95.997307,
+              "left": 13,
+              "top": 20,
+              "width": 98,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 75,
+            "y": 10,
+            "width": 100,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 91.657791
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 95.997307
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 91.657791,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.657791,
+              "left": 10,
+              "top": 12,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 179,
+            "y": 10,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 91.657791
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 80.870056
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line80",
+      "column": 2,
+      "box": {
+        "x": 396,
+        "y": 4464,
+        "width": 1013,
+        "height": 60
+      },
+      "offset": 396,
+      "indent": 2,
+      "kind": "issue",
+      "text": "3, Apr4O0. \u00a9 13Feb40; B4Y4484o,",
+      "words": [
+        {
+          "text": "3,",
+          "confidence": 93.136673,
+          "left": 10,
+          "top": 18,
+          "width": 56,
+          "height": 48
+        },
+        {
+          "text": "Apr4O0.",
+          "confidence": 58.506493,
+          "left": 114,
+          "top": 12,
+          "width": 192,
+          "height": 54
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 91.600845,
+          "left": 386,
+          "top": 18,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "text": "13Feb40;",
+          "confidence": 87.431023,
+          "left": 458,
+          "top": 12,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "B4Y4484o,",
+          "confidence": 45.358582,
+          "left": 766,
+          "top": 12,
+          "width": 260,
+          "height": 48
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 45.358582,
+          "words": [
+            {
+              "text": "B4Y4484o,",
+              "confidence": 45.358582,
+              "left": 766,
+              "top": 12,
+              "width": 260,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 765,
+            "y": 10,
+            "width": 33,
+            "height": 52
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "1444840",
+          "value": "1444840",
+          "confidence": 54.046631,
+          "words": [
+            {
+              "text": "1444840",
+              "confidence": 54.046631,
+              "left": 12,
+              "top": 14,
+              "width": 209,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 795,
+            "y": 10,
+            "width": 217,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "4Y4484o",
+              "value": null,
+              "confidence": 45.358582
+            },
+            "constrained": {
+              "raw": "1444840",
+              "value": "1444840",
+              "confidence": 54.046631
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "13",
+          "value": "13",
+          "confidence": 87.431023,
+          "words": [
+            {
+              "text": "13Feb40;",
+              "confidence": 87.431023,
+              "left": 458,
+              "top": 12,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 457,
+            "y": 10,
+            "width": 64,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "13",
+              "value": "13",
+              "confidence": 87.431023
+            },
+            "constrained": {
+              "raw": "13",
+              "value": "13",
+              "confidence": 81.987671
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Feb",
+          "value": "Feb",
+          "confidence": 96.73307,
+          "words": [
+            {
+              "text": "Feb",
+              "confidence": 96.73307,
+              "left": 13,
+              "top": 21,
+              "width": 97,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 526,
+            "y": 10,
+            "width": 99,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Feb",
+              "value": "Feb",
+              "confidence": 87.431023
+            },
+            "constrained": {
+              "raw": "Feb",
+              "value": "Feb",
+              "confidence": 96.73307
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 90.884399,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 90.884399,
+              "left": 14,
+              "top": 17,
+              "width": 62,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 631,
+            "y": 10,
+            "width": 66,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 87.431023
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 90.884399
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "3",
+          "value": "3",
+          "confidence": 93.136673,
+          "words": [
+            {
+              "text": "3,",
+              "confidence": 93.136673,
+              "left": 10,
+              "top": 18,
+              "width": 56,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 16,
+            "width": 27,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 93.136673
+            },
+            "constrained": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 86.076401
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line81",
+      "column": 2,
+      "box": {
+        "x": 466,
+        "y": 4522,
+        "width": 564,
+        "height": 60
+      },
+      "offset": 466,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417713.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 91.094353,
+          "left": 10,
+          "top": 12,
+          "width": 262,
+          "height": 56
+        },
+        {
+          "text": "R417713.",
+          "confidence": 91.094353,
+          "left": 318,
+          "top": 14,
+          "width": 260,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 91.094353,
+          "words": [
+            {
+              "text": "R417713.",
+              "confidence": 91.094353,
+              "left": 318,
+              "top": 14,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 317,
+            "y": 12,
+            "width": 36,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417713",
+          "value": "417713",
+          "confidence": 91.094353,
+          "words": [
+            {
+              "text": "R417713.",
+              "confidence": 91.094353,
+              "left": 318,
+              "top": 14,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 354,
+            "y": 12,
+            "width": 199,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417713",
+              "value": "417713",
+              "confidence": 91.094353
+            },
+            "constrained": {
+              "raw": "417713",
+              "value": "417713",
+              "confidence": 65.614319
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 91.094353,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.094353,
+              "left": 10,
+              "top": 12,
+              "width": 262,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 10,
+            "width": 64,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 91.094353
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 87.227531
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 95.535912,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 95.535912,
+              "left": 13,
+              "top": 22,
+              "width": 100,
+              "height": 47
+            }
+          ],
+          "box": {
+            "x": 75,
+            "y": 10,
+            "width": 102,
+            "height": 60
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 91.094353
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 95.535912
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 91.094353,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.094353,
+              "left": 10,
+              "top": 12,
+              "width": 262,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 181,
+            "y": 10,
+            "width": 63,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 91.094353
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 83.218079
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line82",
+      "column": 2,
+      "box": {
+        "x": 326,
+        "y": 4589,
+        "width": 257,
+        "height": 28
+      },
+      "offset": 326,
+      "indent": 1,
+      "kind": "volume",
+      "text": "Vee nO.",
+      "words": [
+        {
+          "text": "Vee",
+          "confidence": 0,
+          "left": 10,
+          "top": 9,
+          "width": 126,
+          "height": 48
+        },
+        {
+          "text": "nO.",
+          "confidence": 78.976059,
+          "left": 182,
+          "top": 17,
+          "width": 90,
+          "height": 32
+        }
+      ],
+      "fields": [
+        {
+          "field": "volume",
+          "raw": "191",
+          "value": "191",
+          "confidence": 41.145325,
+          "words": [
+            {
+              "text": "191",
+              "confidence": 41.145325,
+              "left": 15,
+              "top": 17,
+              "width": 81,
+              "height": 28
+            }
+          ],
+          "box": {
+            "x": 51,
+            "y": 7,
+            "width": 86,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "ee",
+              "value": null,
+              "confidence": 0
+            },
+            "constrained": {
+              "raw": "191",
+              "value": "191",
+              "confidence": 41.145325
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line83",
+      "column": 2,
+      "box": {
+        "x": 331,
+        "y": 4607,
+        "width": 253,
+        "height": 25
+      },
+      "offset": 331,
+      "indent": 1,
+      "kind": "unknown",
+      "text": "",
+      "words": [],
+      "fields": [],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line84",
+      "column": 2,
+      "box": {
+        "x": 399,
+        "y": 4638,
+        "width": 1009,
+        "height": 52
+      },
+      "offset": 399,
+      "indent": 2,
+      "kind": "issue",
+      "text": "1, May40. \u00a9 19Mar40; B448582.",
+      "words": [
+        {
+          "text": "1,",
+          "confidence": 92.672913,
+          "left": 11,
+          "top": 18,
+          "width": 52,
+          "height": 48
+        },
+        {
+          "text": "May40.",
+          "confidence": 79.970512,
+          "left": 109,
+          "top": 12,
+          "width": 192,
+          "height": 54
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 91.054558,
+          "left": 381,
+          "top": 16,
+          "width": 40,
+          "height": 40
+        },
+        {
+          "text": "19Mar40;",
+          "confidence": 88.06665,
+          "left": 457,
+          "top": 12,
+          "width": 260,
+          "height": 52
+        },
+        {
+          "text": "B448582.",
+          "confidence": 71.454918,
+          "left": 765,
+          "top": 10,
+          "width": 258,
+          "height": 56
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 71.454918,
+          "words": [
+            {
+              "text": "B448582.",
+              "confidence": 71.454918,
+              "left": 765,
+              "top": 10,
+              "width": 258,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 764,
+            "y": 8,
+            "width": 33,
+            "height": 60
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "448582",
+          "value": "448582",
+          "confidence": 71.454918,
+          "words": [
+            {
+              "text": "B448582.",
+              "confidence": 71.454918,
+              "left": 765,
+              "top": 10,
+              "width": 258,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 798,
+            "y": 8,
+            "width": 201,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "448582",
+              "value": "448582",
+              "confidence": 71.454918
+            },
+            "constrained": {
+              "raw": "448582",
+              "value": "448582",
+              "confidence": 69.717491
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 88.06665,
+          "words": [
+            {
+              "text": "19Mar40;",
+              "confidence": 88.06665,
+              "left": 457,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 456,
+            "y": 10,
+            "width": 72,
+            "height": 56
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 88.06665
+            },
+            "constrained": {
+              "raw": "191",
+              "value": "191",
+              "confidence": 88.685829
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Mar",
+          "value": "Mar",
+          "confidence": 88.06665,
+          "words": [
+            {
+              "text": "19Mar40;",
+              "confidence": 88.06665,
+              "left": 457,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 525,
+            "y": 10,
+            "width": 106,
+            "height": 56
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "Mar",
+              "value": "Mar",
+              "confidence": 88.06665
+            },
+            "constrained": {
+              "raw": "Mar",
+              "value": "Mar",
+              "confidence": 0
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 93.57605,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 93.57605,
+              "left": 12,
+              "top": 17,
+              "width": 61,
+              "height": 41
+            }
+          ],
+          "box": {
+            "x": 629,
+            "y": 10,
+            "width": 72,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 88.06665
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 93.57605
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "1",
+          "value": "1",
+          "confidence": 95.635986,
+          "words": [
+            {
+              "text": "1",
+              "confidence": 95.635986,
+              "left": 13,
+              "top": 14,
+              "width": 21,
+              "height": 37
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 16,
+            "width": 25,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 92.672913
+            },
+            "constrained": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 95.635986
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "May",
+          "value": "May",
+          "confidence": 96.918144,
+          "words": [
+            {
+              "text": "May",
+              "confidence": 96.918144,
+              "left": 14,
+              "top": 22,
+              "width": 96,
+              "height": 44
+            }
+          ],
+          "box": {
+            "x": 108,
+            "y": 10,
+            "width": 107,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "May",
+              "value": "May",
+              "confidence": 79.970512
+            },
+            "constrained": {
+              "raw": "May",
+              "value": "May",
+              "confidence": 96.918144
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 91.377258,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 91.377258,
+              "left": 17,
+              "top": 15,
+              "width": 62,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 212,
+            "y": 10,
+            "width": 72,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 79.970512
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 91.377258
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line85",
+      "column": 2,
+      "box": {
+        "x": 399,
+        "y": 4678,
+        "width": 1009,
+        "height": 75
+      },
+      "offset": 399,
+      "indent": 2,
+      "kind": "renewal",
+      "text": "19Sep67; R417714.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 91.541191,
+          "left": 77,
+          "top": 28,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "R417714.",
+          "confidence": 88.544601,
+          "left": 385,
+          "top": 28,
+          "width": 258,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 88.544601,
+          "words": [
+            {
+              "text": "R417714.",
+              "confidence": 88.544601,
+              "left": 385,
+              "top": 28,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 384,
+            "y": 26,
+            "width": 35,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417714",
+          "value": "417714",
+          "confidence": 88.544601,
+          "words": [
+            {
+              "text": "R417714.",
+              "confidence": 88.544601,
+              "left": 385,
+              "top": 28,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 421,
+            "y": 26,
+            "width": 198,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417714",
+              "value": "417714",
+              "confidence": 88.544601
+            },
+            "constrained": {
+              "raw": "417714",
+              "value": "417714",
+              "confidence": 86.450195
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 91.541191,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.541191,
+              "left": 77,
+              "top": 28,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 76,
+            "y": 26,
+            "width": 64,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 91.541191
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 89.749146
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 96.847549,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 96.847549,
+              "left": 13,
+              "top": 22,
+              "width": 99,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 143,
+            "y": 26,
+            "width": 101,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 91.541191
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 96.847549
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 91.541191,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 91.541191,
+              "left": 77,
+              "top": 28,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 248,
+            "y": 26,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 91.541191
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 84.41449
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line86",
+      "column": 2,
+      "box": {
+        "x": 389,
+        "y": 4756,
+        "width": 1013,
+        "height": 54
+      },
+      "offset": 389,
+      "indent": 2,
+      "kind": "issue",
+      "text": "2, Jun40O. \u00a9 18apr40; B451881.",
+      "words": [
+        {
+          "text": "2,",
+          "confidence": 93.283409,
+          "left": 11,
+          "top": 22,
+          "width": 56,
+          "height": 46
+        },
+        {
+          "text": "Jun40O.",
+          "confidence": 38.801453,
+          "left": 113,
+          "top": 14,
+          "width": 192,
+          "height": 46
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 92.592834,
+          "left": 385,
+          "top": 16,
+          "width": 40,
+          "height": 40
+        },
+        {
+          "text": "18apr40;",
+          "confidence": 62.440086,
+          "left": 459,
+          "top": 10,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "B451881.",
+          "confidence": 90.019447,
+          "left": 767,
+          "top": 6,
+          "width": 260,
+          "height": 56
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 90.019447,
+          "words": [
+            {
+              "text": "B451881.",
+              "confidence": 90.019447,
+              "left": 767,
+              "top": 6,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 766,
+            "y": 4,
+            "width": 36,
+            "height": 60
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "451881",
+          "value": "451881",
+          "confidence": 90.019447,
+          "words": [
+            {
+              "text": "B451881.",
+              "confidence": 90.019447,
+              "left": 767,
+              "top": 6,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 802,
+            "y": 4,
+            "width": 200,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "451881",
+              "value": "451881",
+              "confidence": 90.019447
+            },
+            "constrained": {
+              "raw": "451881",
+              "value": "451881",
+              "confidence": 80.347824
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "18",
+          "value": "18",
+          "confidence": 85.31189,
+          "words": [
+            {
+              "text": "18",
+              "confidence": 85.31189,
+              "left": 15,
+              "top": 16,
+              "width": 58,
+              "height": 43
+            }
+          ],
+          "box": {
+            "x": 458,
+            "y": 8,
+            "width": 64,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "18",
+              "value": "18",
+              "confidence": 62.440086
+            },
+            "constrained": {
+              "raw": "18",
+              "value": "18",
+              "confidence": 85.31189
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Apr",
+          "value": "Apr",
+          "confidence": 95.746681,
+          "words": [
+            {
+              "text": "Apr",
+              "confidence": 95.746681,
+              "left": 13,
+              "top": 23,
+              "width": 100,
+              "height": 45
+            }
+          ],
+          "box": {
+            "x": 526,
+            "y": 8,
+            "width": 102,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "apr",
+              "value": "Apr",
+              "confidence": 62.440086
+            },
+            "constrained": {
+              "raw": "Apr",
+              "value": "Apr",
+              "confidence": 95.746681
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 67.166138,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 67.166138,
+              "left": 14,
+              "top": 16,
+              "width": 60,
+              "height": 40
+            }
+          ],
+          "box": {
+            "x": 631,
+            "y": 8,
+            "width": 65,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 62.440086
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 67.166138
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "2",
+          "value": "2",
+          "confidence": 93.283409,
+          "words": [
+            {
+              "text": "2,",
+              "confidence": 93.283409,
+              "left": 11,
+              "top": 22,
+              "width": 56,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 20,
+            "width": 29,
+            "height": 50
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 93.283409
+            },
+            "constrained": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 90.632629
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line87",
+      "column": 2,
+      "box": {
+        "x": 463,
+        "y": 4813,
+        "width": 907,
+        "height": 53
+      },
+      "offset": 463,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417715.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 90.99118,
+          "left": 11,
+          "top": 13,
+          "width": 258,
+          "height": 54
+        },
+        {
+          "text": "R417715.",
+          "confidence": 83.762627,
+          "left": 315,
+          "top": 11,
+          "width": 258,
+          "height": 52
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 83.762627,
+          "words": [
+            {
+              "text": "R417715.",
+              "confidence": 83.762627,
+              "left": 315,
+              "top": 11,
+              "width": 258,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 314,
+            "y": 9,
+            "width": 34,
+            "height": 56
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417715",
+          "value": "417715",
+          "confidence": 83.762627,
+          "words": [
+            {
+              "text": "R417715.",
+              "confidence": 83.762627,
+              "left": 315,
+              "top": 11,
+              "width": 258,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 350,
+            "y": 9,
+            "width": 202,
+            "height": 56
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417715",
+              "value": "417715",
+              "confidence": 83.762627
+            },
+            "constrained": {
+              "raw": "",
+              "value": null,
+              "confidence": 0
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 90.99118,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.99118,
+              "left": 11,
+              "top": 13,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 10,
+            "y": 11,
+            "width": 71,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 90.99118
+            },
+            "constrained": {
+              "raw": "191",
+              "value": "191",
+              "confidence": 72.806038
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 90.99118,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.99118,
+              "left": 11,
+              "top": 13,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 78,
+            "y": 11,
+            "width": 106,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 90.99118
+            },
+            "constrained": {
+              "raw": "Sepl",
+              "value": "Sep",
+              "confidence": 84.362396
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 90.99118,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.99118,
+              "left": 11,
+              "top": 13,
+              "width": 258,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 182,
+            "y": 11,
+            "width": 71,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 90.99118
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 80.331505
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line88",
+      "column": 2,
+      "box": {
+        "x": 390,
+        "y": 4854,
+        "width": 1011,
+        "height": 74
+      },
+      "offset": 390,
+      "indent": 2,
+      "kind": "issue",
+      "text": "3, Jul4o. \u00a9 21May40; B455838.",
+      "words": [
+        {
+          "text": "3,",
+          "confidence": 91.647934,
+          "left": 10,
+          "top": 36,
+          "width": 56,
+          "height": 48
+        },
+        {
+          "text": "Jul4o.",
+          "confidence": 12.832809,
+          "left": 114,
+          "top": 28,
+          "width": 190,
+          "height": 48
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 92.832481,
+          "left": 386,
+          "top": 32,
+          "width": 38,
+          "height": 40
+        },
+        {
+          "text": "21May40;",
+          "confidence": 49.208569,
+          "left": 458,
+          "top": 26,
+          "width": 262,
+          "height": 54
+        },
+        {
+          "text": "B455838.",
+          "confidence": 88.508316,
+          "left": 766,
+          "top": 22,
+          "width": 260,
+          "height": 56
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 88.508316,
+          "words": [
+            {
+              "text": "B455838.",
+              "confidence": 88.508316,
+              "left": 766,
+              "top": 22,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 765,
+            "y": 20,
+            "width": 35,
+            "height": 60
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "455838",
+          "value": "455838",
+          "confidence": 88.508316,
+          "words": [
+            {
+              "text": "B455838.",
+              "confidence": 88.508316,
+              "left": 766,
+              "top": 22,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 802,
+            "y": 20,
+            "width": 200,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "455838",
+              "value": "455838",
+              "confidence": 88.508316
+            },
+            "constrained": {
+              "raw": "455838",
+              "value": "455838",
+              "confidence": 66.287231
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "21",
+          "value": "21",
+          "confidence": 49.208569,
+          "words": [
+            {
+              "text": "21May40;",
+              "confidence": 49.208569,
+              "left": 458,
+              "top": 26,
+              "width": 262,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 457,
+            "y": 24,
+            "width": 72,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "21",
+              "value": "21",
+              "confidence": 49.208569
+            },
+            "constrained": {
+              "raw": "214",
+              "value": "214",
+              "confidence": 3.163147
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "May",
+          "value": "May",
+          "confidence": 49.208569,
+          "words": [
+            {
+              "text": "21May40;",
+              "confidence": 49.208569,
+              "left": 458,
+              "top": 26,
+              "width": 262,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 526,
+            "y": 24,
+            "width": 107,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "May",
+              "value": "May",
+              "confidence": 49.208569
+            },
+            "constrained": {
+              "raw": "May",
+              "value": "May",
+              "confidence": 14.904724
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 76.538086,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 76.538086,
+              "left": 13,
+              "top": 20,
+              "width": 62,
+              "height": 37
+            }
+          ],
+          "box": {
+            "x": 631,
+            "y": 24,
+            "width": 72,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 49.208569
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 76.538086
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "3",
+          "value": "3",
+          "confidence": 91.647934,
+          "words": [
+            {
+              "text": "3,",
+              "confidence": 91.647934,
+              "left": 10,
+              "top": 36,
+              "width": 56,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 34,
+            "width": 27,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 91.647934
+            },
+            "constrained": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 83.170792
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Jul",
+          "value": "Jul",
+          "confidence": 78.489685,
+          "words": [
+            {
+              "text": "Jul",
+              "confidence": 78.489685,
+              "left": 12,
+              "top": 21,
+              "width": 98,
+              "height": 41
+            }
+          ],
+          "box": {
+            "x": 113,
+            "y": 26,
+            "width": 99,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Jul",
+              "value": "Jul",
+              "confidence": 12.832809
+            },
+            "constrained": {
+              "raw": "Jul",
+              "value": "Jul",
+              "confidence": 78.489685
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 89.730835,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 89.730835,
+              "left": 14,
+              "top": 16,
+              "width": 63,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 217,
+            "y": 26,
+            "width": 67,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "4o",
+              "value": null,
+              "confidence": 12.832809
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 89.730835
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line89",
+      "column": 2,
+      "box": {
+        "x": 461,
+        "y": 4926,
+        "width": 563,
+        "height": 59
+      },
+      "offset": 461,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417716.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 92.082047,
+          "left": 9,
+          "top": 12,
+          "width": 262,
+          "height": 54
+        },
+        {
+          "text": "R417716.",
+          "confidence": 92.511566,
+          "left": 317,
+          "top": 12,
+          "width": 260,
+          "height": 52
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 92.511566,
+          "words": [
+            {
+              "text": "R417716.",
+              "confidence": 92.511566,
+              "left": 317,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 316,
+            "y": 10,
+            "width": 37,
+            "height": 56
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417716",
+          "value": "417716",
+          "confidence": 92.511566,
+          "words": [
+            {
+              "text": "R417716.",
+              "confidence": 92.511566,
+              "left": 317,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 353,
+            "y": 10,
+            "width": 202,
+            "height": 56
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417716",
+              "value": "417716",
+              "confidence": 92.511566
+            },
+            "constrained": {
+              "raw": "417716",
+              "value": "417716",
+              "confidence": 84.222412
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 93.927002,
+          "words": [
+            {
+              "text": "19",
+              "confidence": 93.927002,
+              "left": 13,
+              "top": 22,
+              "width": 60,
+              "height": 45
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 10,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 92.082047
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 93.927002
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 96.723213,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 96.723213,
+              "left": 14,
+              "top": 24,
+              "width": 98,
+              "height": 44
+            }
+          ],
+          "box": {
+            "x": 76,
+            "y": 10,
+            "width": 101,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 92.082047
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 96.723213
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 93.144226,
+          "words": [
+            {
+              "text": "67",
+              "confidence": 93.144226,
+              "left": 14,
+              "top": 15,
+              "width": 59,
+              "height": 51
+            }
+          ],
+          "box": {
+            "x": 181,
+            "y": 10,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 92.082047
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 93.144226
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line90",
+      "column": 2,
+      "box": {
+        "x": 321,
+        "y": 4995,
+        "width": 258,
+        "height": 41
+      },
+      "offset": 321,
+      "indent": 1,
+      "kind": "volume",
+      "text": "V.35 no.",
+      "words": [
+        {
+          "text": "V.35",
+          "confidence": 62.719597,
+          "left": 9,
+          "top": 7,
+          "width": 128,
+          "height": 48
+        },
+        {
+          "text": "no.",
+          "confidence": 50.781319,
+          "left": 181,
+          "top": 17,
+          "width": 90,
+          "height": 30
+        }
+      ],
+      "fields": [
+        {
+          "field": "volume",
+          "raw": "35",
+          "value": "35",
+          "confidence": 62.719597,
+          "words": [
+            {
+              "text": "V.35",
+              "confidence": 62.719597,
+              "left": 9,
+              "top": 7,
+              "width": 128,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 78,
+            "y": 5,
+            "width": 60,
+            "height": 52
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "35",
+              "value": "35",
+              "confidence": 62.719597
+            },
+            "constrained": {
+              "raw": "31",
+              "value": "31",
+              "confidence": 38.015747
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line91",
+      "column": 2,
+      "box": {
+        "x": 396,
+        "y": 5037,
+        "width": 1007,
+        "height": 58
+      },
+      "offset": 396,
+      "indent": 2,
+      "kind": "issue",
+      "text": "1, AugtO. \u00a9 20Jun40; B460641.",
+      "words": [
+        {
+          "text": "1,",
+          "confidence": 93.276756,
+          "left": 10,
+          "top": 25,
+          "width": 52,
+          "height": 46
+        },
+        {
+          "text": "AugtO.",
+          "confidence": 30.168976,
+          "left": 110,
+          "top": 17,
+          "width": 190,
+          "height": 54
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 93.305229,
+          "left": 380,
+          "top": 21,
+          "width": 40,
+          "height": 38
+        },
+        {
+          "text": "20Jun40;",
+          "confidence": 83.844383,
+          "left": 454,
+          "top": 15,
+          "width": 260,
+          "height": 52
+        },
+        {
+          "text": "B460641.",
+          "confidence": 84.833443,
+          "left": 762,
+          "top": 11,
+          "width": 260,
+          "height": 48
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 84.833443,
+          "words": [
+            {
+              "text": "B460641.",
+              "confidence": 84.833443,
+              "left": 762,
+              "top": 11,
+              "width": 260,
+              "height": 48
+            }
+          ],
+          "box": {
+            "x": 761,
+            "y": 9,
+            "width": 35,
+            "height": 52
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "460641",
+          "value": "460641",
+          "confidence": 91.191162,
+          "words": [
+            {
+              "text": "460641",
+              "confidence": 91.191162,
+              "left": 13,
+              "top": 15,
+              "width": 196,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 797,
+            "y": 9,
+            "width": 199,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "460641",
+              "value": "460641",
+              "confidence": 84.833443
+            },
+            "constrained": {
+              "raw": "460641",
+              "value": "460641",
+              "confidence": 91.191162
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "20",
+          "value": "20",
+          "confidence": 88.278198,
+          "words": [
+            {
+              "text": "20",
+              "confidence": 88.278198,
+              "left": 13,
+              "top": 20,
+              "width": 63,
+              "height": 39
+            }
+          ],
+          "box": {
+            "x": 453,
+            "y": 13,
+            "width": 66,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "20",
+              "value": "20",
+              "confidence": 83.844383
+            },
+            "constrained": {
+              "raw": "20",
+              "value": "20",
+              "confidence": 88.278198
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Jun",
+          "value": "Jun",
+          "confidence": 91.467667,
+          "words": [
+            {
+              "text": "Jun",
+              "confidence": 91.467667,
+              "left": 13,
+              "top": 22,
+              "width": 101,
+              "height": 38
+            }
+          ],
+          "box": {
+            "x": 519,
+            "y": 13,
+            "width": 103,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Jun",
+              "value": "Jun",
+              "confidence": 83.844383
+            },
+            "constrained": {
+              "raw": "Jun",
+              "value": "Jun",
+              "confidence": 91.467667
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 94.224548,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 94.224548,
+              "left": 14,
+              "top": 16,
+              "width": 61,
+              "height": 40
+            }
+          ],
+          "box": {
+            "x": 625,
+            "y": 13,
+            "width": 65,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 83.844383
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 94.224548
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "1",
+          "value": "1",
+          "confidence": 93.276756,
+          "words": [
+            {
+              "text": "1,",
+              "confidence": 93.276756,
+              "left": 10,
+              "top": 25,
+              "width": 52,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 23,
+            "width": 24,
+            "height": 50
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 93.276756
+            },
+            "constrained": {
+              "raw": "1",
+              "value": "1",
+              "confidence": 92.141724
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Aug",
+          "value": "Aug",
+          "confidence": 70.317688,
+          "words": [
+            {
+              "text": "Aug",
+              "confidence": 70.317688,
+              "left": 13,
+              "top": 23,
+              "width": 105,
+              "height": 44
+            }
+          ],
+          "box": {
+            "x": 109,
+            "y": 15,
+            "width": 106,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Aug",
+              "value": "Aug",
+              "confidence": 30.168976
+            },
+            "constrained": {
+              "raw": "Aug",
+              "value": "Aug",
+              "confidence": 70.317688
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 87.391663,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 87.391663,
+              "left": 15,
+              "top": 15,
+              "width": 62,
+              "height": 43
+            }
+          ],
+          "box": {
+            "x": 212,
+            "y": 15,
+            "width": 72,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "tO",
+              "value": null,
+              "confidence": 30.168976
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 87.391663
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line92",
+      "column": 2,
+      "box": {
+        "x": 396,
+        "y": 5083,
+        "width": 965,
+        "height": 74
+      },
+      "offset": 396,
+      "indent": 2,
+      "kind": "unknown",
+      "text": "19Sep67; Rear",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 85.895721,
+          "left": 78,
+          "top": 27,
+          "width": 258,
+          "height": 54
+        },
+        {
+          "text": "Rear",
+          "confidence": 18.139412,
+          "left": 384,
+          "top": 27,
+          "width": 258,
+          "height": 100
+        }
+      ],
+      "fields": [],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line93",
+      "column": 2,
+      "box": {
+        "x": 393,
+        "y": 5150,
+        "width": 1011,
+        "height": 59
+      },
+      "offset": 393,
+      "indent": 2,
+      "kind": "issue",
+      "text": "2, Sep4O. \u00a9 187ul40; B461944.",
+      "words": [
+        {
+          "text": "2,",
+          "confidence": 92.816284,
+          "left": 9,
+          "top": 26,
+          "width": 56,
+          "height": 46
+        },
+        {
+          "text": "Sep4O.",
+          "confidence": 50.808762,
+          "left": 113,
+          "top": 18,
+          "width": 190,
+          "height": 54
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 92.767136,
+          "left": 383,
+          "top": 22,
+          "width": 40,
+          "height": 38
+        },
+        {
+          "text": "187ul40;",
+          "confidence": 35.537315,
+          "left": 457,
+          "top": 16,
+          "width": 260,
+          "height": 52
+        },
+        {
+          "text": "B461944.",
+          "confidence": 81.400055,
+          "left": 765,
+          "top": 12,
+          "width": 260,
+          "height": 52
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 81.400055,
+          "words": [
+            {
+              "text": "B461944.",
+              "confidence": 81.400055,
+              "left": 765,
+              "top": 12,
+              "width": 260,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 764,
+            "y": 10,
+            "width": 36,
+            "height": 56
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "461944",
+          "value": "461944",
+          "confidence": 88.095093,
+          "words": [
+            {
+              "text": "461944",
+              "confidence": 88.095093,
+              "left": 14,
+              "top": 14,
+              "width": 197,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 800,
+            "y": 10,
+            "width": 201,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "461944",
+              "value": "461944",
+              "confidence": 81.400055
+            },
+            "constrained": {
+              "raw": "461944",
+              "value": "461944",
+              "confidence": 88.095093
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "18",
+          "value": "18",
+          "confidence": 89.890778,
+          "words": [
+            {
+              "text": "18",
+              "confidence": 89.890778,
+              "left": 15,
+              "top": 12,
+              "width": 59,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 456,
+            "y": 14,
+            "width": 64,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "18",
+              "value": "18",
+              "confidence": 35.537315
+            },
+            "constrained": {
+              "raw": "18",
+              "value": "18",
+              "confidence": 89.890778
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Jul",
+          "value": "Jul",
+          "confidence": 94.736084,
+          "words": [
+            {
+              "text": "Jul",
+              "confidence": 94.736084,
+              "left": 13,
+              "top": 19,
+              "width": 98,
+              "height": 41
+            }
+          ],
+          "box": {
+            "x": 522,
+            "y": 14,
+            "width": 100,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "7ul",
+              "value": "Jul",
+              "confidence": 35.537315
+            },
+            "constrained": {
+              "raw": "Jul",
+              "value": "Jul",
+              "confidence": 94.736084
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "40",
+          "value": "40",
+          "confidence": 92.500305,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 92.500305,
+              "left": 14,
+              "top": 15,
+              "width": 62,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 628,
+            "y": 14,
+            "width": 66,
+            "height": 56
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 35.537315
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 92.500305
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "2",
+          "value": "2",
+          "confidence": 94.152832,
+          "words": [
+            {
+              "text": "2",
+              "confidence": 94.152832,
+              "left": 13,
+              "top": 15,
+              "width": 24,
+              "height": 37
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 24,
+            "width": 28,
+            "height": 50
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 92.816284
+            },
+            "constrained": {
+              "raw": "2",
+              "value": "2",
+              "confidence": 94.152832
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 96.227112,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 96.227112,
+              "left": 13,
+              "top": 21,
+              "width": 98,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 112,
+            "y": 16,
+            "width": 100,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 50.808762
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 96.227112
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 90.992737,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 90.992737,
+              "left": 14,
+              "top": 14,
+              "width": 62,
+              "height": 43
+            }
+          ],
+          "box": {
+            "x": 216,
+            "y": 16,
+            "width": 66,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "4O",
+              "value": null,
+              "confidence": 50.808762
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 90.992737
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line94",
+      "column": 2,
+      "box": {
+        "x": 463,
+        "y": 5211,
+        "width": 564,
+        "height": 58
+      },
+      "offset": 463,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417718.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 80.60125,
+          "left": 11,
+          "top": 13,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "R417718.",
+          "confidence": 92.556206,
+          "left": 317,
+          "top": 9,
+          "width": 260,
+          "height": 56
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 92.556206,
+          "words": [
+            {
+              "text": "R417718.",
+              "confidence": 92.556206,
+              "left": 317,
+              "top": 9,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 317,
+            "y": 7,
+            "width": 35,
+            "height": 60
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417718",
+          "value": "417718",
+          "confidence": 92.556206,
+          "words": [
+            {
+              "text": "R417718.",
+              "confidence": 92.556206,
+              "left": 317,
+              "top": 9,
+              "width": 260,
+              "height": 56
+            }
+          ],
+          "box": {
+            "x": 352,
+            "y": 7,
+            "width": 201,
+            "height": 60
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417718",
+              "value": "417718",
+              "confidence": 92.556206
+            },
+            "constrained": {
+              "raw": "417718",
+              "value": "417718",
+              "confidence": 89.884949
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 92.729187,
+          "words": [
+            {
+              "text": "19",
+              "confidence": 92.729187,
+              "left": 13,
+              "top": 21,
+              "width": 60,
+              "height": 45
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 11,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 80.60125
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 92.729187
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 96.348137,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 96.348137,
+              "left": 14,
+              "top": 22,
+              "width": 97,
+              "height": 46
+            }
+          ],
+          "box": {
+            "x": 76,
+            "y": 11,
+            "width": 101,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 80.60125
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 96.348137
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 91.525269,
+          "words": [
+            {
+              "text": "67",
+              "confidence": 91.525269,
+              "left": 14,
+              "top": 14,
+              "width": 58,
+              "height": 51
+            }
+          ],
+          "box": {
+            "x": 181,
+            "y": 11,
+            "width": 62,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 80.60125
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 91.525269
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line95",
+      "column": 2,
+      "box": {
+        "x": 394,
+        "y": 5274,
+        "width": 1010,
+        "height": 64
+      },
+      "offset": 394,
+      "indent": 2,
+      "kind": "issue",
+      "text": "3, Oct40. \u00a9 20Augh0O; B466874.",
+      "words": [
+        {
+          "text": "3,",
+          "confidence": 92.507042,
+          "left": 10,
+          "top": 20,
+          "width": 56,
+          "height": 48
+        },
+        {
+          "text": "Oct40.",
+          "confidence": 36.134628,
+          "left": 114,
+          "top": 14,
+          "width": 190,
+          "height": 48
+        },
+        {
+          "text": "\u00a9",
+          "confidence": 91.39119,
+          "left": 384,
+          "top": 20,
+          "width": 38,
+          "height": 40
+        },
+        {
+          "text": "20Augh0O;",
+          "confidence": 46.976585,
+          "left": 456,
+          "top": 16,
+          "width": 262,
+          "height": 56
+        },
+        {
+          "text": "B466874.",
+          "confidence": 81.085258,
+          "left": 764,
+          "top": 16,
+          "width": 260,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "B",
+          "value": "B",
+          "confidence": 81.085258,
+          "words": [
+            {
+              "text": "B466874.",
+              "confidence": 81.085258,
+              "left": 764,
+              "top": 16,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 763,
+            "y": 14,
+            "width": 36,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "466874",
+          "value": "466874",
+          "confidence": 89.573471,
+          "words": [
+            {
+              "text": "466874",
+              "confidence": 89.573471,
+              "left": 14,
+              "top": 14,
+              "width": 197,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 800,
+            "y": 14,
+            "width": 201,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "466874",
+              "value": "466874",
+              "confidence": 81.085258
+            },
+            "constrained": {
+              "raw": "466874",
+              "value": "466874",
+              "confidence": 89.573471
+            }
+          }
+        },
+        {
+          "field": "issue",
+          "raw": "3",
+          "value": "3",
+          "confidence": 95.117188,
+          "words": [
+            {
+              "text": "3",
+              "confidence": 95.117188,
+              "left": 13,
+              "top": 14,
+              "width": 24,
+              "height": 45
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 18,
+            "width": 27,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 92.507042
+            },
+            "constrained": {
+              "raw": "3",
+              "value": "3",
+              "confidence": 95.117188
+            }
+          }
+        },
+        {
+          "field": "issueMonth",
+          "raw": "Oct",
+          "value": "Oct",
+          "confidence": 95.447166,
+          "words": [
+            {
+              "text": "Oct",
+              "confidence": 95.447166,
+              "left": 13,
+              "top": 21,
+              "width": 96,
+              "height": 40
+            }
+          ],
+          "box": {
+            "x": 113,
+            "y": 12,
+            "width": 98,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Oct",
+              "value": "Oct",
+              "confidence": 36.134628
+            },
+            "constrained": {
+              "raw": "Oct",
+              "value": "Oct",
+              "confidence": 95.447166
+            }
+          }
+        },
+        {
+          "field": "issueYear",
+          "raw": "40",
+          "value": "40",
+          "confidence": 83.317566,
+          "words": [
+            {
+              "text": "40",
+              "confidence": 83.317566,
+              "left": 14,
+              "top": 16,
+              "width": 63,
+              "height": 42
+            }
+          ],
+          "box": {
+            "x": 216,
+            "y": 12,
+            "width": 67,
+            "height": 52
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 36.134628
+            },
+            "constrained": {
+              "raw": "40",
+              "value": "40",
+              "confidence": 83.317566
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line96",
+      "column": 2,
+      "box": {
+        "x": 464,
+        "y": 5333,
+        "width": 562,
+        "height": 61
+      },
+      "offset": 464,
+      "indent": 3,
+      "kind": "renewal",
+      "text": "19Sep67; R417719.",
+      "words": [
+        {
+          "text": "19Sep67;",
+          "confidence": 90.991356,
+          "left": 10,
+          "top": 13,
+          "width": 260,
+          "height": 54
+        },
+        {
+          "text": "R417719.",
+          "confidence": 90.991356,
+          "left": 316,
+          "top": 13,
+          "width": 260,
+          "height": 54
+        }
+      ],
+      "fields": [
+        {
+          "field": "prefix",
+          "raw": "R",
+          "value": "R",
+          "confidence": 90.991356,
+          "words": [
+            {
+              "text": "R417719.",
+              "confidence": 90.991356,
+              "left": 316,
+              "top": 13,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 315,
+            "y": 11,
+            "width": 36,
+            "height": 58
+          }
+        },
+        {
+          "field": "registration",
+          "raw": "417719",
+          "value": "417719",
+          "confidence": 90.991356,
+          "words": [
+            {
+              "text": "R417719.",
+              "confidence": 90.991356,
+              "left": 316,
+              "top": 13,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 351,
+            "y": 11,
+            "width": 203,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "417719",
+              "value": "417719",
+              "confidence": 90.991356
+            },
+            "constrained": {
+              "raw": "417719",
+              "value": "417719",
+              "confidence": 67.564392
+            }
+          }
+        },
+        {
+          "field": "day",
+          "raw": "19",
+          "value": "19",
+          "confidence": 90.991356,
+          "words": [
+            {
+              "text": "19Sep67;",
+              "confidence": 90.991356,
+              "left": 10,
+              "top": 13,
+              "width": 260,
+              "height": 54
+            }
+          ],
+          "box": {
+            "x": 11,
+            "y": 11,
+            "width": 63,
+            "height": 58
+          },
+          "selection": "first-pass",
+          "readings": {
+            "firstPass": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 90.991356
+            },
+            "constrained": {
+              "raw": "19",
+              "value": "19",
+              "confidence": 90.748596
+            }
+          }
+        },
+        {
+          "field": "month",
+          "raw": "Sep",
+          "value": "Sep",
+          "confidence": 95.875298,
+          "words": [
+            {
+              "text": "Sep",
+              "confidence": 95.875298,
+              "left": 14,
+              "top": 21,
+              "width": 97,
+              "height": 47
+            }
+          ],
+          "box": {
+            "x": 76,
+            "y": 11,
+            "width": 100,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 90.991356
+            },
+            "constrained": {
+              "raw": "Sep",
+              "value": "Sep",
+              "confidence": 95.875298
+            }
+          }
+        },
+        {
+          "field": "year",
+          "raw": "67",
+          "value": "67",
+          "confidence": 92.024231,
+          "words": [
+            {
+              "text": "67",
+              "confidence": 92.024231,
+              "left": 14,
+              "top": 14,
+              "width": 60,
+              "height": 52
+            }
+          ],
+          "box": {
+            "x": 179,
+            "y": 11,
+            "width": 64,
+            "height": 58
+          },
+          "selection": "constrained",
+          "readings": {
+            "firstPass": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 90.991356
+            },
+            "constrained": {
+              "raw": "67",
+              "value": "67",
+              "confidence": 92.024231
+            }
+          }
+        }
+      ],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line97",
+      "column": 2,
+      "box": {
+        "x": 253,
+        "y": 5493,
+        "width": 467,
+        "height": 72
+      },
+      "offset": 253,
+      "indent": 0,
+      "kind": "unknown",
+      "text": "3\u00bb Nov39,",
+      "words": [
+        {
+          "text": "3\u00bb",
+          "confidence": 48.864525,
+          "left": -45,
+          "top": -5,
+          "width": 110,
+          "height": 88
+        },
+        {
+          "text": "Nov39,",
+          "confidence": 53.073715,
+          "left": 151,
+          "top": 11,
+          "width": 330,
+          "height": 86
+        }
+      ],
+      "fields": [],
+      "reasonCodes": []
+    },
+    {
+      "ref": "catalogofcopy19673212libr:n422:col2:line98",
+      "column": 2,
+      "box": {
+        "x": 292,
+        "y": 5555,
+        "width": 428,
+        "height": 18
+      },
+      "offset": 292,
+      "indent": 0,
+      "kind": "unknown",
+      "text": "",
+      "words": [],
+      "fields": [],
+      "reasonCodes": []
+    }
+  ]
+}

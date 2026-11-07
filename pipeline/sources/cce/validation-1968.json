@@ -1,0 +1,360 @@
+{
+  "summary": {
+    "year": 1968,
+    "expectedPages": 38,
+    "processedPages": 38,
+    "entriesParsed": 3245,
+    "accepted": 171,
+    "queuedForReview": 5380,
+    "reasonBuckets": {
+      "low-confidence": 2746,
+      "grammar": 2248,
+      "run-break": 247,
+      "margin-noise": 139
+    },
+    "agreementAccepted": 0,
+    "agreementQueued": 3245,
+    "agreementReasonBuckets": {
+      "single-source": 3245
+    },
+    "reviewCandidates": 3074,
+    "reviewBlocks": 2306,
+    "unresolvedScopes": [],
+    "recall": {
+      "candidateFound": 48,
+      "candidateShare": 0.7619047619047619,
+      "expected": 63,
+      "found": 5,
+      "share": 0.07936507936507936,
+      "missing": [
+        "Accounting Research Bulletins",
+        "The American Eagle",
+        "The American Journal of Clinical Pathology",
+        "The Appraisal Journal",
+        "Army and Navy Comics",
+        "Bacteriological Reviews",
+        "Barron's",
+        "Best Crossword Puzzles",
+        "The Bulletin of the Museum of Modern Art",
+        "Captain America Comics",
+        "Cash Gorman",
+        "Charm",
+        "Chemical Reviews",
+        "The Creative Thinker",
+        "Current Biography",
+        "Exciting Detective",
+        "Exciting Love",
+        "Exciting Sports",
+        "Gold of the Superstitions",
+        "Gourmet",
+        "The Green Ghost Detective",
+        "Harvard Business Review",
+        "Illinois Digest Cumulative Quarterly",
+        "Journal of Bacteriology",
+        "The Journal of Comparative Psychology",
+        "The Journal of Immunology",
+        "Journal of Investigative Dermatology",
+        "The Journal of Negro History",
+        "The Journal of Organic Chemistry",
+        "The Journal of Physical Chemistry",
+        "Medicine",
+        "New Detective",
+        "New Poems",
+        "Philosophy and Phenomenological Research",
+        "Philosophy of Science",
+        "Phylon",
+        "Pioneer Picture-Stories",
+        "Popular Crossword Puzzles",
+        "Popular Football",
+        "RAF Aces",
+        "Ranch Romances",
+        "Real Life Comics",
+        "Selecciones del Reader's Digest",
+        "Sensation Comics",
+        "Soil Science",
+        "The Squirt Reporter",
+        "Street & Smith's National Magazine",
+        "Super-Magic Comics",
+        "Super-Magician Comics",
+        "10 Story Mystery Magazine",
+        "Trail Blazers",
+        "True Sport Picture Stories",
+        "Vogue First of the Month Collection",
+        "The Wall Street Journal",
+        "Walt Disney's Comics and Stories",
+        "Washington and Lee Law Review",
+        "Western Tales",
+        "World's Finest Comics"
+      ]
+    },
+    "corpusHash": "51b8ade004d051c4e9d0e85ab4e1d66b9b69c9034a3e8ba4e66a662113cf6f17"
+  },
+  "pages": [
+    {
+      "ref": "catalogofcopy19683222libr:n401",
+      "sha256": "6bda56e45e96afccc963d9ba426fa5f847f64236da94f2f040b982a5ef5f01c8",
+      "retrievedAt": "2026-11-06T19:50:39.294Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n402",
+      "sha256": "48fcb35b78f07edf732987d2566b671dd631df5546c636d68a94321fd387a579",
+      "retrievedAt": "2026-11-06T19:50:46.276Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n403",
+      "sha256": "3f569611081adf3eb55788b3cc2b1f278280983d0d9d5e77b9279ff1555c5ada",
+      "retrievedAt": "2026-11-06T19:50:54.752Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n404",
+      "sha256": "9e95001bfd1167669a0437abef2dd41b49d5b17ae4b66f2b655e67fe9be6a097",
+      "retrievedAt": "2026-11-06T19:51:03.427Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n405",
+      "sha256": "c2912f6cbbbb091dc95afbed1c3c02043b4b617f86c4b1cd81cb0b490eeb5989",
+      "retrievedAt": "2026-11-06T19:51:11.654Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n406",
+      "sha256": "cb575ae5679c122e5d727224666c9e09cc0cfec04ce2e9c1679df673d1b729bd",
+      "retrievedAt": "2026-11-06T19:51:19.783Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n407",
+      "sha256": "bb4b5b293edd189cc64ba0afc2684d92ae6c36d44f4d961f0489fab68445f8f9",
+      "retrievedAt": "2026-11-06T19:51:27.766Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n408",
+      "sha256": "45b17acb62bfb1ff5f1d9b13c4f19ab5575be11be285e8130028bc2d0e00b86b",
+      "retrievedAt": "2026-11-06T19:51:36.773Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n409",
+      "sha256": "4f6bb21a0ea2a7becabab5983cc31ef671f49345bb9f4c422f0a89b547d28217",
+      "retrievedAt": "2026-11-06T19:51:45.629Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n410",
+      "sha256": "15d4abe40fade004bcaf7c02cb30af3d4c98403aa131c935be70023ced518921",
+      "retrievedAt": "2026-11-06T19:51:46.508Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n411",
+      "sha256": "8dbfb1e98ba2793ba5c33d59ed8278694c2db97b83eb117e1b7e06cd60f3469f",
+      "retrievedAt": "2026-11-06T19:51:54.821Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n412",
+      "sha256": "49c76059cc5e58b08a67f6af006c6a09ba80fd3e847623a7e9390a262f33cac1",
+      "retrievedAt": "2026-11-06T19:52:02.985Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n413",
+      "sha256": "cc2ba3957bd3e4327eafad3a482f15db649f1f513ed36c1347dfc5cd12434e71",
+      "retrievedAt": "2026-11-06T19:52:11.027Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n414",
+      "sha256": "a96a6ce05c09d9475d706d01acd57308d935c6654d817d0ec3180a8f20f3b823",
+      "retrievedAt": "2026-11-06T19:52:18.867Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n415",
+      "sha256": "e28a78f43a87f491dacf1642cb21e5b586865d287f50ff56a3b4a5e527542c46",
+      "retrievedAt": "2026-11-06T19:52:26.614Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n416",
+      "sha256": "c89aa74e4e2947ded62c05ba6240b18e9fe4ae891822e3ee7ab0e1b8c54ce7d9",
+      "retrievedAt": "2026-11-06T19:52:34.606Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n417",
+      "sha256": "f0fd2f64c19613e72edcb9a3e6507d9f2805374b4f61b67e1ed8f07e32489f04",
+      "retrievedAt": "2026-11-06T19:52:42.665Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n418",
+      "sha256": "3646b1dfb967e8c665a74288ddbc1a4d0d7f6196a6b3dd8ecc9d1fef9b541ccf",
+      "retrievedAt": "2026-11-06T19:52:51.056Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n419",
+      "sha256": "fc359e58de494ba3e56455aa11e0fd0b6fa77c7f522c2c56690fc4ad587ac34e",
+      "retrievedAt": "2026-11-06T19:52:59.405Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n420",
+      "sha256": "200db6cc11cd6bd1a0de167e7ce3255195458391a4ac1e82b0649fca107730c5",
+      "retrievedAt": "2026-11-06T19:53:07.801Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n421",
+      "sha256": "09df2126fd3b1a595900a9eaec957eea35974e88c007ea999c8a2c1658ac5f49",
+      "retrievedAt": "2026-11-06T19:53:15.865Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n422",
+      "sha256": "763d902cfad84852b98113c7a49e974c9eea689969ed1c3c0123605fdf1a3f38",
+      "retrievedAt": "2026-11-06T19:53:24.156Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n423",
+      "sha256": "e858bbb05402bf238aa13ebaf4f46be6ff5b850c99f4531584ab6fcbe6f30869",
+      "retrievedAt": "2026-11-06T19:53:32.519Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n424",
+      "sha256": "59cf4ad10ba13115c9f01852ff17a5356ff73287447a1cdd37a7ba9c1694b8ad",
+      "retrievedAt": "2026-11-06T19:53:42.195Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n425",
+      "sha256": "e3d8865e4e18ee35cfe0f987d205e4015054d634a3309977db408821e601112e",
+      "retrievedAt": "2026-11-06T19:53:50.470Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n426",
+      "sha256": "e5def69382ffedc2852341ceb1461a001ed8d5bf849fc477c286ec8c1ecbe8ad",
+      "retrievedAt": "2026-11-06T19:53:58.712Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n427",
+      "sha256": "740383fb891c338ec359d53afccda199fc0ab1ea7bdcb3eac54453c211184a9a",
+      "retrievedAt": "2026-11-06T19:54:07.096Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n428",
+      "sha256": "5dfd39d7fbfdf611e3e6b7bc50f833240f925d2c7b02244fb09df7cf0fbef4ca",
+      "retrievedAt": "2026-11-06T19:54:15.965Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n429",
+      "sha256": "430c1440acd88f8a607fa1e47f2fbb8409527f598b6019077310ff370fbd4fba",
+      "retrievedAt": "2026-11-06T19:54:25.862Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n430",
+      "sha256": "461cc03fc40f1ec5969fbb730828b5ff121400b49600173fc1ca92c020a36a8a",
+      "retrievedAt": "2026-11-06T19:54:35.343Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n431",
+      "sha256": "9900301b15b9c76734ffb71bb8b437a24d3c83d7119f0ee6858c3f004b9c6f08",
+      "retrievedAt": "2026-11-06T19:54:45.840Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n432",
+      "sha256": "aa0ce6c3409aa48e90823ff2ad3f844231dfa7c7c41a847316a6e60a11368d44",
+      "retrievedAt": "2026-11-06T19:54:55.324Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n433",
+      "sha256": "c24a3c39072e760b3369cd4667713c5a129b4a04ba95ca3b1eb288c082c4f3d9",
+      "retrievedAt": "2026-11-06T19:55:04.103Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n434",
+      "sha256": "ce395dbaff3849cab29d6f911bccb2a691ad94988200d3006b1edcaf07bb415c",
+      "retrievedAt": "2026-11-06T19:55:13.566Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n435",
+      "sha256": "6ab91e7af894ccbd3301ee3ef629579f51d22d3e5d48559dc3c73da31fc82db3",
+      "retrievedAt": "2026-11-06T19:55:21.662Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n436",
+      "sha256": "b2bb70d27c79c993439240a37536a48ffceaea440d24149bca30313da1a07370",
+      "retrievedAt": "2026-11-06T19:55:30.622Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n437",
+      "sha256": "57a2b0a19647d75bf4b696c03d46946297cb30d2080812cc3196b8514165955e",
+      "retrievedAt": "2026-11-06T19:55:39.092Z",
+      "layoutConfidence": true,
+      "blank": false
+    },
+    {
+      "ref": "catalogofcopy19683222libr:n438",
+      "sha256": "822ceb9c5641fbc04236729850107ed3257aa0f83091267866e508d508048349",
+      "retrievedAt": "2026-11-06T19:55:43.445Z",
+      "layoutConfidence": true,
+      "blank": true
+    }
+  ]
+}
