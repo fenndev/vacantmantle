@@ -1,0 +1,919 @@
+{
+  "stage": "grammar-v9 before designation guard",
+  "year": 1968,
+  "method": "30 evenly spaced distinct titles in source order from OCR-accepted candidates; native column clips visually inspected by Codex, not an independent WP-43 transcription",
+  "notDatabaseInput": true,
+  "entriesWithKnownErrors": 16,
+  "entriesNeedingCloserInspection": 1,
+  "samples": [
+    {
+      "sample": 1,
+      "entryRef": "catalogofcopy19683222libr:n401:col2:line55..catalogofcopy19683222libr:n401:col2:line56",
+      "imageSha256": "6bda56e45e96afccc963d9ba426fa5f847f64236da94f2f040b982a5ef5f01c8",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n401:col2:line43",
+        "catalogofcopy19683222libr:n401:col2:line44",
+        "catalogofcopy19683222libr:n401:col2:line54",
+        "catalogofcopy19683222libr:n401:col2:line55",
+        "catalogofcopy19683222libr:n401:col2:line56"
+      ],
+      "ocr": {
+        "title": "ADVENTURE",
+        "claimant": "Popular Publications, Inc.",
+        "volume": "105",
+        "issue": "1",
+        "issueDate": "May41",
+        "originalDate": "1941-04-10",
+        "originalRegistration": "B495172",
+        "renewalDate": "1968-11-08",
+        "renewalRegistration": "R447806"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0401.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "6bda56e45e96afccc963d9ba426fa5f847f64236da94f2f040b982a5ef5f01c8",
+        "retrievedAt": "2026-11-06T19:50:39.294Z"
+      }
+    },
+    {
+      "sample": 2,
+      "entryRef": "catalogofcopy19683222libr:n403:col1:line75..catalogofcopy19683222libr:n403:col1:line76",
+      "imageSha256": "3f569611081adf3eb55788b3cc2b1f278280983d0d9d5e77b9279ff1555c5ada",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n403:col1:line49",
+        "catalogofcopy19683222libr:n403:col1:line50",
+        "catalogofcopy19683222libr:n403:col1:line72",
+        "catalogofcopy19683222libr:n403:col1:line75",
+        "catalogofcopy19683222libr:n403:col1:line76"
+      ],
+      "ocr": {
+        "title": "THE ARCHITECTURAL FORUM",
+        "claimant": "Urban America, Inc.",
+        "volume": "74",
+        "issue": "2",
+        "issueDate": "Feb41",
+        "originalDate": "1941-02-07",
+        "originalRegistration": "B488074",
+        "renewalDate": "1968-12-19",
+        "renewalRegistration": "R451359"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0403.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "3f569611081adf3eb55788b3cc2b1f278280983d0d9d5e77b9279ff1555c5ada",
+        "retrievedAt": "2026-11-06T19:50:54.752Z"
+      }
+    },
+    {
+      "sample": 3,
+      "entryRef": "catalogofcopy19683222libr:n404:col2:line83..catalogofcopy19683222libr:n404:col2:line84",
+      "imageSha256": "9e95001bfd1167669a0437abef2dd41b49d5b17ae4b66f2b655e67fe9be6a097",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n404:col2:line80",
+        "catalogofcopy19683222libr:n404:col2:line81",
+        "catalogofcopy19683222libr:n404:col2:line82",
+        "catalogofcopy19683222libr:n404:col2:line83",
+        "catalogofcopy19683222libr:n404:col2:line84"
+      ],
+      "ocr": {
+        "title": "BIG-BOOK WESTERN MAGAZINE",
+        "claimant": "Popular Publications, Inc.",
+        "volume": "9",
+        "issue": "1",
+        "issueDate": null,
+        "originalDate": "1940-12-31",
+        "originalRegistration": "B481902",
+        "renewalDate": "1968-11-08",
+        "renewalRegistration": "R447945"
+      },
+      "errors": ["Printed issue date Feb41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0404.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "9e95001bfd1167669a0437abef2dd41b49d5b17ae4b66f2b655e67fe9be6a097",
+        "retrievedAt": "2026-11-06T19:51:03.427Z"
+      }
+    },
+    {
+      "sample": 4,
+      "entryRef": "catalogofcopy19683222libr:n405:col3:line47..catalogofcopy19683222libr:n405:col3:line48",
+      "imageSha256": "c2912f6cbbbb091dc95afbed1c3c02043b4b617f86c4b1cd81cb0b490eeb5989",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n405:col3:line43",
+        "catalogofcopy19683222libr:n405:col3:line44",
+        "catalogofcopy19683222libr:n405:col3:line45",
+        "catalogofcopy19683222libr:n405:col3:line46",
+        "catalogofcopy19683222libr:n405:col3:line47",
+        "catalogofcopy19683222libr:n405:col3:line48"
+      ],
+      "ocr": {
+        "title": "THE CERTIFIED PUBLIC ACCOUNTANT",
+        "claimant": "American Institute of Certified Public Accountants, Inc.",
+        "volume": "20",
+        "issue": "2",
+        "issueDate": "Feb40",
+        "originalDate": "1940-02-15",
+        "originalRegistration": "B444930",
+        "renewalDate": "1968-01-16",
+        "renewalRegistration": "R427102"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0405.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "c2912f6cbbbb091dc95afbed1c3c02043b4b617f86c4b1cd81cb0b490eeb5989",
+        "retrievedAt": "2026-11-06T19:51:11.654Z"
+      }
+    },
+    {
+      "sample": 5,
+      "entryRef": "catalogofcopy19683222libr:n406:col2:line21..catalogofcopy19683222libr:n406:col2:line22",
+      "imageSha256": "cb575ae5679c122e5d727224666c9e09cc0cfec04ce2e9c1679df673d1b729bd",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n406:col2:line11",
+        "catalogofcopy19683222libr:n406:col2:line12",
+        "catalogofcopy19683222libr:n406:col2:line16",
+        "catalogofcopy19683222libr:n406:col2:line21",
+        "catalogofcopy19683222libr:n406:col2:line22"
+      ],
+      "ocr": {
+        "title": "CHEMICAL ABSTRACTS,",
+        "claimant": "American Chemical Society",
+        "volume": "35",
+        "issue": "3",
+        "issueDate": null,
+        "originalDate": "1941-02-11",
+        "originalRegistration": "B486829",
+        "renewalDate": "1968-02-23",
+        "renewalRegistration": "R430157"
+      },
+      "errors": [
+        "Printed issue date 10Feb41 omitted",
+        "Title ends with OCR comma rather than printed period"
+      ],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0406.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "cb575ae5679c122e5d727224666c9e09cc0cfec04ce2e9c1679df673d1b729bd",
+        "retrievedAt": "2026-11-06T19:51:19.783Z"
+      }
+    },
+    {
+      "sample": 6,
+      "entryRef": "catalogofcopy19683222libr:n407:col3:line58..catalogofcopy19683222libr:n407:col3:line59",
+      "imageSha256": "bb4b5b293edd189cc64ba0afc2684d92ae6c36d44f4d961f0489fab68445f8f9",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n407:col3:line38",
+        "catalogofcopy19683222libr:n407:col3:line39",
+        "catalogofcopy19683222libr:n407:col3:line47",
+        "catalogofcopy19683222libr:n407:col3:line58",
+        "catalogofcopy19683222libr:n407:col3:line59"
+      ],
+      "ocr": {
+        "title": "DETECTIVE FICTION WEEKLY",
+        "claimant": "Popular Publications, Inc:",
+        "volume": "142",
+        "issue": "6",
+        "issueDate": null,
+        "originalDate": "1941-01-07",
+        "originalRegistration": "B482617",
+        "renewalDate": "1968-11-08",
+        "renewalRegistration": "R447912"
+      },
+      "errors": [
+        "Printed issue date 18Jan41 omitted",
+        "Claimant punctuation Inc: differs from Inc."
+      ],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0407.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "bb4b5b293edd189cc64ba0afc2684d92ae6c36d44f4d961f0489fab68445f8f9",
+        "retrievedAt": "2026-11-06T19:51:27.766Z"
+      }
+    },
+    {
+      "sample": 7,
+      "entryRef": "catalogofcopy19683222libr:n409:col1:line12..catalogofcopy19683222libr:n409:col1:line13",
+      "imageSha256": "4f6bb21a0ea2a7becabab5983cc31ef671f49345bb9f4c422f0a89b547d28217",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n409:col1:line7",
+        "catalogofcopy19683222libr:n409:col1:line8",
+        "catalogofcopy19683222libr:n409:col1:line9",
+        "catalogofcopy19683222libr:n409:col1:line12",
+        "catalogofcopy19683222libr:n409:col1:line13"
+      ],
+      "ocr": {
+        "title": "DIME SPORTS MAGAZINE",
+        "claimant": "Popular Publications, Inc.",
+        "volume": "10",
+        "issue": "6",
+        "issueDate": "Feb41",
+        "originalDate": "1940-12-20",
+        "originalRegistration": "B481764",
+        "renewalDate": "1968-11-08",
+        "renewalRegistration": "R447933"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0409.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "4f6bb21a0ea2a7becabab5983cc31ef671f49345bb9f4c422f0a89b547d28217",
+        "retrievedAt": "2026-11-06T19:51:45.629Z"
+      }
+    },
+    {
+      "sample": 8,
+      "entryRef": "catalogofcopy19683222libr:n410:col1:line28..catalogofcopy19683222libr:n410:col1:line29",
+      "imageSha256": "15d4abe40fade004bcaf7c02cb30af3d4c98403aa131c935be70023ced518921",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n409:col3:line56",
+        "catalogofcopy19683222libr:n409:col3:line57",
+        "catalogofcopy19683222libr:n409:col3:line79",
+        "catalogofcopy19683222libr:n410:col1:line28",
+        "catalogofcopy19683222libr:n410:col1:line29"
+      ],
+      "ocr": {
+        "title": "THE FAMILY CIRCLE",
+        "claimant": "Family Circle, Inc.",
+        "volume": "18",
+        "issue": "15",
+        "issueDate": null,
+        "originalDate": "1941-04-11",
+        "originalRegistration": "B493756",
+        "renewalDate": "1968-10-14",
+        "renewalRegistration": "R445289"
+      },
+      "errors": ["Printed issue date 11Apr41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0410.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "15d4abe40fade004bcaf7c02cb30af3d4c98403aa131c935be70023ced518921",
+        "retrievedAt": "2026-11-06T19:51:46.508Z"
+      }
+    },
+    {
+      "sample": 9,
+      "entryRef": "catalogofcopy19683222libr:n411:col2:line55..catalogofcopy19683222libr:n411:col2:line56",
+      "imageSha256": "8dbfb1e98ba2793ba5c33d59ed8278694c2db97b83eb117e1b7e06cd60f3469f",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n411:col2:line47",
+        "catalogofcopy19683222libr:n411:col2:line48",
+        "catalogofcopy19683222libr:n411:col2:line54",
+        "catalogofcopy19683222libr:n411:col2:line55",
+        "catalogofcopy19683222libr:n411:col2:line56"
+      ],
+      "ocr": {
+        "title": "FOREIGN AFFAIRS",
+        "claimant": "Council on Foreigr Relations, Inc.",
+        "volume": "20",
+        "issue": "1",
+        "issueDate": "Oct41",
+        "originalDate": "1941-09-17",
+        "originalRegistration": "B512556",
+        "renewalDate": "1968-09-30",
+        "renewalRegistration": "R444042"
+      },
+      "errors": [],
+      "uncertain": [
+        "Final letter of Foreign/Foreigr cannot be confirmed from this crop; do not repair it from the organisation name"
+      ],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0411.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "8dbfb1e98ba2793ba5c33d59ed8278694c2db97b83eb117e1b7e06cd60f3469f",
+        "retrievedAt": "2026-11-06T19:51:54.821Z"
+      }
+    },
+    {
+      "sample": 10,
+      "entryRef": "catalogofcopy19683222libr:n412:col1:line35..catalogofcopy19683222libr:n412:col1:line36",
+      "imageSha256": "49c76059cc5e58b08a67f6af006c6a09ba80fd3e847623a7e9390a262f33cac1",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n412:col1:line14",
+        "catalogofcopy19683222libr:n412:col1:line15",
+        "catalogofcopy19683222libr:n412:col1:line16",
+        "catalogofcopy19683222libr:n412:col1:line35",
+        "catalogofcopy19683222libr:n412:col1:line36"
+      ],
+      "ocr": {
+        "title": "GEOGRAPHIC NEWS BULLETINS",
+        "claimant": "National Geographic Society",
+        "volume": "19",
+        "issue": "14",
+        "issueDate": null,
+        "originalDate": "1940-10-10",
+        "originalRegistration": "B471692",
+        "renewalDate": "1968-08-07",
+        "renewalRegistration": "R440804"
+      },
+      "errors": ["Printed issue date 14Oct40 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0412.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "49c76059cc5e58b08a67f6af006c6a09ba80fd3e847623a7e9390a262f33cac1",
+        "retrievedAt": "2026-11-06T19:52:02.985Z"
+      }
+    },
+    {
+      "sample": 11,
+      "entryRef": "catalogofcopy19683222libr:n413:col1:line30..catalogofcopy19683222libr:n413:col1:line31",
+      "imageSha256": "cc2ba3957bd3e4327eafad3a482f15db649f1f513ed36c1347dfc5cd12434e71",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n413:col1:line27",
+        "catalogofcopy19683222libr:n413:col1:line28",
+        "catalogofcopy19683222libr:n413:col1:line29",
+        "catalogofcopy19683222libr:n413:col1:line30",
+        "catalogofcopy19683222libr:n413:col1:line31"
+      ],
+      "ocr": {
+        "title": "HEARST'S INTERNATIONAL COSMOPOLITAN",
+        "claimant": "Hearst Corp.",
+        "volume": "109",
+        "issue": "1",
+        "issueDate": "Jul40",
+        "originalDate": "1940-05-31",
+        "originalRegistration": "B457709",
+        "renewalDate": "1968-01-03",
+        "renewalRegistration": "R425620"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0413.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "cc2ba3957bd3e4327eafad3a482f15db649f1f513ed36c1347dfc5cd12434e71",
+        "retrievedAt": "2026-11-06T19:52:11.027Z"
+      }
+    },
+    {
+      "sample": 12,
+      "entryRef": "catalogofcopy19683222libr:n413:col2:line55..catalogofcopy19683222libr:n413:col2:line56",
+      "imageSha256": "cc2ba3957bd3e4327eafad3a482f15db649f1f513ed36c1347dfc5cd12434e71",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n413:col2:line52",
+        "catalogofcopy19683222libr:n413:col2:line53",
+        "catalogofcopy19683222libr:n413:col2:line55",
+        "catalogofcopy19683222libr:n413:col2:line56"
+      ],
+      "ocr": {
+        "title": "HOUSE & GARDEN",
+        "claimant": "Conde Nast Publications, Inc.",
+        "volume": null,
+        "issue": "3",
+        "issueDate": "Mar41",
+        "originalDate": "1941-02-20",
+        "originalRegistration": "B489000",
+        "renewalDate": "1968-03-04",
+        "renewalRegistration": "R430588"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0413.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "cc2ba3957bd3e4327eafad3a482f15db649f1f513ed36c1347dfc5cd12434e71",
+        "retrievedAt": "2026-11-06T19:52:11.027Z"
+      }
+    },
+    {
+      "sample": 13,
+      "entryRef": "catalogofcopy19683222libr:n414:col1:line5..catalogofcopy19683222libr:n414:col1:line6",
+      "imageSha256": "a96a6ce05c09d9475d706d01acd57308d935c6654d817d0ec3180a8f20f3b823",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n414:col1:line1",
+        "catalogofcopy19683222libr:n414:col1:line2",
+        "catalogofcopy19683222libr:n414:col1:line3",
+        "catalogofcopy19683222libr:n414:col1:line4",
+        "catalogofcopy19683222libr:n414:col1:line5",
+        "catalogofcopy19683222libr:n414:col1:line6"
+      ],
+      "ocr": {
+        "title": "INDUSTRIAL AND ENGINEERING CHEMISTRY Industrial ed",
+        "claimant": "American Chemical Society",
+        "volume": "33",
+        "issue": "1",
+        "issueDate": null,
+        "originalDate": "1941-01-03",
+        "originalRegistration": "B480535",
+        "renewalDate": "1968-01-29",
+        "renewalRegistration": "R428678"
+      },
+      "errors": [
+        "Printed issue date 3Jan41 omitted",
+        "Title/subtitle separator period omitted"
+      ],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0414.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "a96a6ce05c09d9475d706d01acd57308d935c6654d817d0ec3180a8f20f3b823",
+        "retrievedAt": "2026-11-06T19:52:18.867Z"
+      }
+    },
+    {
+      "sample": 14,
+      "entryRef": "catalogofcopy19683222libr:n415:col2:line12..catalogofcopy19683222libr:n415:col2:line13",
+      "imageSha256": "e28a78f43a87f491dacf1642cb21e5b586865d287f50ff56a3b4a5e527542c46",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n415:col2:line7",
+        "catalogofcopy19683222libr:n415:col2:line8",
+        "catalogofcopy19683222libr:n415:col2:line9",
+        "catalogofcopy19683222libr:n415:col2:line12",
+        "catalogofcopy19683222libr:n415:col2:line13"
+      ],
+      "ocr": {
+        "title": "THE JOURNAL OF UROLOGY",
+        "claimant": "Williams & Wilkins Co.",
+        "volume": "44",
+        "issue": "6",
+        "issueDate": "Dec40",
+        "originalDate": "1940-12-11",
+        "originalRegistration": "B480478",
+        "renewalDate": "1968-11-12",
+        "renewalRegistration": "R448741"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0415.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e28a78f43a87f491dacf1642cb21e5b586865d287f50ff56a3b4a5e527542c46",
+        "retrievedAt": "2026-11-06T19:52:26.614Z"
+      }
+    },
+    {
+      "sample": 15,
+      "entryRef": "catalogofcopy19683222libr:n415:col3:line49..catalogofcopy19683222libr:n415:col3:line50",
+      "imageSha256": "e28a78f43a87f491dacf1642cb21e5b586865d287f50ff56a3b4a5e527542c46",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n415:col3:line46",
+        "catalogofcopy19683222libr:n415:col3:line49",
+        "catalogofcopy19683222libr:n415:col3:line50"
+      ],
+      "ocr": {
+        "title": "LIBERTY",
+        "claimant": "Liberty Library Corp.",
+        "volume": null,
+        "issue": "41",
+        "issueDate": null,
+        "originalDate": "1940-10-02",
+        "originalRegistration": "B471187",
+        "renewalDate": "1968-08-26",
+        "renewalRegistration": "R441004"
+      },
+      "errors": ["Printed issue date 12Oct40 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0415.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e28a78f43a87f491dacf1642cb21e5b586865d287f50ff56a3b4a5e527542c46",
+        "retrievedAt": "2026-11-06T19:52:26.614Z"
+      }
+    },
+    {
+      "sample": 16,
+      "entryRef": "catalogofcopy19683222libr:n416:col2:line76..catalogofcopy19683222libr:n416:col2:line77",
+      "imageSha256": "c89aa74e4e2947ded62c05ba6240b18e9fe4ae891822e3ee7ab0e1b8c54ce7d9",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n416:col2:line69",
+        "catalogofcopy19683222libr:n416:col2:line70",
+        "catalogofcopy19683222libr:n416:col2:line71",
+        "catalogofcopy19683222libr:n416:col2:line76",
+        "catalogofcopy19683222libr:n416:col2:line77"
+      ],
+      "ocr": {
+        "title": "MADEMOISELLE",
+        "claimant": "Conde Nast Publications, Inc.",
+        "volume": "12",
+        "issue": "6",
+        "issueDate": "Apr41",
+        "originalDate": "1941-03-28",
+        "originalRegistration": "B492816",
+        "renewalDate": "1968-04-01",
+        "renewalRegistration": "R432189"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0416.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "c89aa74e4e2947ded62c05ba6240b18e9fe4ae891822e3ee7ab0e1b8c54ce7d9",
+        "retrievedAt": "2026-11-06T19:52:34.606Z"
+      }
+    },
+    {
+      "sample": 17,
+      "entryRef": "catalogofcopy19683222libr:n417:col2:line28..catalogofcopy19683222libr:n417:col2:line29",
+      "imageSha256": "f0fd2f64c19613e72edcb9a3e6507d9f2805374b4f61b67e1ed8f07e32489f04",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n417:col2:line1",
+        "catalogofcopy19683222libr:n417:col2:line18",
+        "catalogofcopy19683222libr:n417:col2:line28",
+        "catalogofcopy19683222libr:n417:col2:line29"
+      ],
+      "ocr": {
+        "title": "MOTOR BOATING",
+        "claimant": "Hearst Corp.",
+        "volume": "68",
+        "issue": "5",
+        "issueDate": "Nov41",
+        "originalDate": "1941-10-28",
+        "originalRegistration": "B523862",
+        "renewalDate": "1968-12-23",
+        "renewalRegistration": "R451730"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0417.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "f0fd2f64c19613e72edcb9a3e6507d9f2805374b4f61b67e1ed8f07e32489f04",
+        "retrievedAt": "2026-11-06T19:52:42.665Z"
+      }
+    },
+    {
+      "sample": 18,
+      "entryRef": "catalogofcopy19683222libr:n423:col1:line30..catalogofcopy19683222libr:n423:col1:line31",
+      "imageSha256": "e858bbb05402bf238aa13ebaf4f46be6ff5b850c99f4531584ab6fcbe6f30869",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n423:col1:line22",
+        "catalogofcopy19683222libr:n423:col1:line23",
+        "catalogofcopy19683222libr:n423:col1:line27",
+        "catalogofcopy19683222libr:n423:col1:line30",
+        "catalogofcopy19683222libr:n423:col1:line31"
+      ],
+      "ocr": {
+        "title": "NORTH EASTERN REPORTER, SECOND SERIES",
+        "claimant": "West Pub. Co.",
+        "volume": "29",
+        "issue": "2",
+        "issueDate": null,
+        "originalDate": "1940-10-17",
+        "originalRegistration": "B471833",
+        "renewalDate": "1968-01-05",
+        "renewalRegistration": "R425793"
+      },
+      "errors": ["Printed issue date 16Oct40 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0423.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e858bbb05402bf238aa13ebaf4f46be6ff5b850c99f4531584ab6fcbe6f30869",
+        "retrievedAt": "2026-11-06T19:53:32.519Z"
+      }
+    },
+    {
+      "sample": 19,
+      "entryRef": "catalogofcopy19683222libr:n424:col3:line83..catalogofcopy19683222libr:n424:col3:line84",
+      "imageSha256": "59cf4ad10ba13115c9f01852ff17a5356ff73287447a1cdd37a7ba9c1694b8ad",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n424:col3:line76",
+        "catalogofcopy19683222libr:n424:col3:line77",
+        "catalogofcopy19683222libr:n424:col3:line78",
+        "catalogofcopy19683222libr:n424:col3:line83",
+        "catalogofcopy19683222libr:n424:col3:line84"
+      ],
+      "ocr": {
+        "title": "PIC",
+        "claimant": "Conde Nast Publications, Inc.",
+        "volume": "9",
+        "issue": "4",
+        "issueDate": null,
+        "originalDate": "1941-02-04",
+        "originalRegistration": "B486420",
+        "renewalDate": "1968-03-04",
+        "renewalRegistration": "R430565"
+      },
+      "errors": ["Printed issue date 18Feb41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0424.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "59cf4ad10ba13115c9f01852ff17a5356ff73287447a1cdd37a7ba9c1694b8ad",
+        "retrievedAt": "2026-11-06T19:53:42.195Z"
+      }
+    },
+    {
+      "sample": 20,
+      "entryRef": "catalogofcopy19683222libr:n425:col1:line74..catalogofcopy19683222libr:n425:col1:line75",
+      "imageSha256": "e3d8865e4e18ee35cfe0f987d205e4015054d634a3309977db408821e601112e",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n425:col1:line71",
+        "catalogofcopy19683222libr:n425:col1:line72",
+        "catalogofcopy19683222libr:n425:col1:line73",
+        "catalogofcopy19683222libr:n425:col1:line74",
+        "catalogofcopy19683222libr:n425:col1:line75"
+      ],
+      "ocr": {
+        "title": "POPULAR LOVE",
+        "claimant": "Popular Library, Inc.",
+        "volume": "10",
+        "issue": "1",
+        "issueDate": "Nov40",
+        "originalDate": "1940-09-05",
+        "originalRegistration": "B471287",
+        "renewalDate": "1968-08-13",
+        "renewalRegistration": "R440919"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0425.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e3d8865e4e18ee35cfe0f987d205e4015054d634a3309977db408821e601112e",
+        "retrievedAt": "2026-11-06T19:53:50.470Z"
+      }
+    },
+    {
+      "sample": 21,
+      "entryRef": "catalogofcopy19683222libr:n425:col2:line61..catalogofcopy19683222libr:n425:col2:line62",
+      "imageSha256": "e3d8865e4e18ee35cfe0f987d205e4015054d634a3309977db408821e601112e",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n425:col2:line56",
+        "catalogofcopy19683222libr:n425:col2:line57",
+        "catalogofcopy19683222libr:n425:col2:line58",
+        "catalogofcopy19683222libr:n425:col2:line61",
+        "catalogofcopy19683222libr:n425:col2:line62"
+      ],
+      "ocr": {
+        "title": "PRINTERS' INK",
+        "claimant": "Decker Communications, Ine.",
+        "volume": "193",
+        "issue": "11",
+        "issueDate": null,
+        "originalDate": "1940-12-13",
+        "originalRegistration": "B482136",
+        "renewalDate": "1968-02-01",
+        "renewalRegistration": "R428850"
+      },
+      "errors": [
+        "Printed issue date 13Dec40 omitted",
+        "Claimant OCR Ine. differs from printed Inc."
+      ],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0425.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e3d8865e4e18ee35cfe0f987d205e4015054d634a3309977db408821e601112e",
+        "retrievedAt": "2026-11-06T19:53:50.470Z"
+      }
+    },
+    {
+      "sample": 22,
+      "entryRef": "catalogofcopy19683222libr:n426:col3:line22..catalogofcopy19683222libr:n426:col3:line23",
+      "imageSha256": "e5def69382ffedc2852341ceb1461a001ed8d5bf849fc477c286ec8c1ecbe8ad",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n426:col3:line1",
+        "catalogofcopy19683222libr:n426:col3:line21",
+        "catalogofcopy19683222libr:n426:col3:line22",
+        "catalogofcopy19683222libr:n426:col3:line23"
+      ],
+      "ocr": {
+        "title": "REDBOOK",
+        "claimant": "McCall Corp.",
+        "volume": null,
+        "issue": "1",
+        "issueDate": "Nov40",
+        "originalDate": "1940-10-02",
+        "originalRegistration": "B471186",
+        "renewalDate": "1968-03-21",
+        "renewalRegistration": "R431616"
+      },
+      "errors": ["Printed volume 76 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0426.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "e5def69382ffedc2852341ceb1461a001ed8d5bf849fc477c286ec8c1ecbe8ad",
+        "retrievedAt": "2026-11-06T19:53:58.712Z"
+      }
+    },
+    {
+      "sample": 23,
+      "entryRef": "catalogofcopy19683222libr:n428:col2:line91..catalogofcopy19683222libr:n428:col2:line92",
+      "imageSha256": "5dfd39d7fbfdf611e3e6b7bc50f833240f925d2c7b02244fb09df7cf0fbef4ca",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n428:col2:line88",
+        "catalogofcopy19683222libr:n428:col2:line89",
+        "catalogofcopy19683222libr:n428:col2:line90",
+        "catalogofcopy19683222libr:n428:col2:line91",
+        "catalogofcopy19683222libr:n428:col2:line92"
+      ],
+      "ocr": {
+        "title": "SOCIAL RESEARCH",
+        "claimant": "New School for Social Research",
+        "volume": "8",
+        "issue": "1",
+        "issueDate": "Feb41",
+        "originalDate": "1941-02-12",
+        "originalRegistration": "B488829",
+        "renewalDate": "1968-11-13",
+        "renewalRegistration": "R448364"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0428.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "5dfd39d7fbfdf611e3e6b7bc50f833240f925d2c7b02244fb09df7cf0fbef4ca",
+        "retrievedAt": "2026-11-06T19:54:15.965Z"
+      }
+    },
+    {
+      "sample": 24,
+      "entryRef": "catalogofcopy19683222libr:n429:col3:line10..catalogofcopy19683222libr:n429:col3:line11",
+      "imageSha256": "430c1440acd88f8a607fa1e47f2fbb8409527f598b6019077310ff370fbd4fba",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n429:col3:line7",
+        "catalogofcopy19683222libr:n429:col3:line8",
+        "catalogofcopy19683222libr:n429:col3:line9",
+        "catalogofcopy19683222libr:n429:col3:line10",
+        "catalogofcopy19683222libr:n429:col3:line11"
+      ],
+      "ocr": {
+        "title": "SOUTHERN REPORTER, SECOND SERIES",
+        "claimant": "West Pub. Co.",
+        "volume": "1",
+        "issue": "1",
+        "issueDate": null,
+        "originalDate": "1941-04-24",
+        "originalRegistration": "B496753",
+        "renewalDate": "1968-07-02",
+        "renewalRegistration": "R438202"
+      },
+      "errors": ["Printed issue date 24Apr41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0429.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "430c1440acd88f8a607fa1e47f2fbb8409527f598b6019077310ff370fbd4fba",
+        "retrievedAt": "2026-11-06T19:54:25.862Z"
+      }
+    },
+    {
+      "sample": 25,
+      "entryRef": "catalogofcopy19683222libr:n430:col2:line15..catalogofcopy19683222libr:n430:col2:line16",
+      "imageSha256": "461cc03fc40f1ec5969fbb730828b5ff121400b49600173fc1ca92c020a36a8a",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n430:col2:line1",
+        "catalogofcopy19683222libr:n430:col2:line2",
+        "catalogofcopy19683222libr:n430:col2:line14",
+        "catalogofcopy19683222libr:n430:col2:line15",
+        "catalogofcopy19683222libr:n430:col2:line16"
+      ],
+      "ocr": {
+        "title": "STARTLING STORIES",
+        "claimant": "Popular Library, Inc.",
+        "volume": "6",
+        "issue": "1",
+        "issueDate": "Jul41",
+        "originalDate": "1941-05-06",
+        "originalRegistration": "B499680",
+        "renewalDate": "1968-11-05",
+        "renewalRegistration": "R447321"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0430.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "461cc03fc40f1ec5969fbb730828b5ff121400b49600173fc1ca92c020a36a8a",
+        "retrievedAt": "2026-11-06T19:54:35.343Z"
+      }
+    },
+    {
+      "sample": 26,
+      "entryRef": "catalogofcopy19683222libr:n431:col1:line86..catalogofcopy19683222libr:n431:col1:line87",
+      "imageSha256": "9900301b15b9c76734ffb71bb8b437a24d3c83d7119f0ee6858c3f004b9c6f08",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n431:col1:line84",
+        "catalogofcopy19683222libr:n431:col1:line85",
+        "catalogofcopy19683222libr:n431:col1:line86",
+        "catalogofcopy19683222libr:n431:col1:line87"
+      ],
+      "ocr": {
+        "title": "STREET & SMITH'S SPORT COMICS",
+        "claimant": "Conde Nast Publications, Inc.",
+        "volume": null,
+        "issue": null,
+        "issueDate": null,
+        "originalDate": "1941-01-10",
+        "originalRegistration": "B480699",
+        "renewalDate": "1968-02-02",
+        "renewalRegistration": "R428307"
+      },
+      "errors": ["Printed v.1, no.2, Mar41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0431.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "9900301b15b9c76734ffb71bb8b437a24d3c83d7119f0ee6858c3f004b9c6f08",
+        "retrievedAt": "2026-11-06T19:54:45.840Z"
+      }
+    },
+    {
+      "sample": 27,
+      "entryRef": "catalogofcopy19683222libr:n433:col3:line21..catalogofcopy19683222libr:n433:col3:line22",
+      "imageSha256": "c24a3c39072e760b3369cd4667713c5a129b4a04ba95ca3b1eb288c082c4f3d9",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n433:col3:line11",
+        "catalogofcopy19683222libr:n433:col3:line12",
+        "catalogofcopy19683222libr:n433:col3:line16",
+        "catalogofcopy19683222libr:n433:col3:line21",
+        "catalogofcopy19683222libr:n433:col3:line22"
+      ],
+      "ocr": {
+        "title": "THRILLING ADVENTURES",
+        "claimant": "Popular Library, Inc.",
+        "volume": "36",
+        "issue": "3",
+        "issueDate": null,
+        "originalDate": "1940-12-26",
+        "originalRegistration": "B482661",
+        "renewalDate": "1968-10-03",
+        "renewalRegistration": "R444705"
+      },
+      "errors": ["Printed issue date Feb41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0433.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "c24a3c39072e760b3369cd4667713c5a129b4a04ba95ca3b1eb288c082c4f3d9",
+        "retrievedAt": "2026-11-06T19:55:04.103Z"
+      }
+    },
+    {
+      "sample": 28,
+      "entryRef": "catalogofcopy19683222libr:n434:col2:line69..catalogofcopy19683222libr:n434:col2:line70",
+      "imageSha256": "ce395dbaff3849cab29d6f911bccb2a691ad94988200d3006b1edcaf07bb415c",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n434:col2:line67",
+        "catalogofcopy19683222libr:n434:col2:line68",
+        "catalogofcopy19683222libr:n434:col2:line69",
+        "catalogofcopy19683222libr:n434:col2:line70"
+      ],
+      "ocr": {
+        "title": "TIME",
+        "claimant": "Time, Inc.",
+        "volume": "35",
+        "issue": "21",
+        "issueDate": null,
+        "originalDate": "1940-05-16",
+        "originalRegistration": "B456211",
+        "renewalDate": "1968-01-02",
+        "renewalRegistration": "R426124"
+      },
+      "errors": ["Printed issue date 20May40 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0434.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "ce395dbaff3849cab29d6f911bccb2a691ad94988200d3006b1edcaf07bb415c",
+        "retrievedAt": "2026-11-06T19:55:13.566Z"
+      }
+    },
+    {
+      "sample": 29,
+      "entryRef": "catalogofcopy19683222libr:n435:col2:line72..catalogofcopy19683222libr:n435:col2:line73",
+      "imageSha256": "6ab91e7af894ccbd3301ee3ef629579f51d22d3e5d48559dc3c73da31fc82db3",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n435:col2:line69",
+        "catalogofcopy19683222libr:n435:col2:line70",
+        "catalogofcopy19683222libr:n435:col2:line71",
+        "catalogofcopy19683222libr:n435:col2:line72",
+        "catalogofcopy19683222libr:n435:col2:line73"
+      ],
+      "ocr": {
+        "title": "UNIVERSITY OF CINCINNATI LAW REVIEW",
+        "claimant": "University of Cincinnati",
+        "volume": "14",
+        "issue": "4",
+        "issueDate": "Nov40",
+        "originalDate": "1940-12-17",
+        "originalRegistration": "B480937",
+        "renewalDate": "1968-11-25",
+        "renewalRegistration": "R449403"
+      },
+      "errors": [],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0435.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "6ab91e7af894ccbd3301ee3ef629579f51d22d3e5d48559dc3c73da31fc82db3",
+        "retrievedAt": "2026-11-06T19:55:21.662Z"
+      }
+    },
+    {
+      "sample": 30,
+      "entryRef": "catalogofcopy19683222libr:n437:col1:line16..catalogofcopy19683222libr:n437:col1:line17",
+      "imageSha256": "57a2b0a19647d75bf4b696c03d46946297cb30d2080812cc3196b8514165955e",
+      "lineRefs": [
+        "catalogofcopy19683222libr:n437:col1:line13",
+        "catalogofcopy19683222libr:n437:col1:line14",
+        "catalogofcopy19683222libr:n437:col1:line15",
+        "catalogofcopy19683222libr:n437:col1:line16",
+        "catalogofcopy19683222libr:n437:col1:line17"
+      ],
+      "ocr": {
+        "title": "WORLD'S FINEST COMICS",
+        "claimant": "National Periodical Publications, Inc.",
+        "volume": null,
+        "issue": "2",
+        "issueDate": null,
+        "originalDate": "1941-05-07",
+        "originalRegistration": "B498756",
+        "renewalDate": "1968-11-13",
+        "renewalRegistration": "R448366"
+      },
+      "errors": ["Printed issue date summer41 omitted"],
+      "uncertain": [],
+      "source": {
+        "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=%2F9%2Fitems%2Fcatalogofcopy19683222libr%2Fcatalogofcopy19683222libr_jp2.zip&file=catalogofcopy19683222libr_jp2%2Fcatalogofcopy19683222libr_0437.jp2&id=catalogofcopy19683222libr&scale=1&rotate=0",
+        "sha256": "57a2b0a19647d75bf4b696c03d46946297cb30d2080812cc3196b8514165955e",
+        "retrievedAt": "2026-11-06T19:55:39.092Z"
+      }
+    }
+  ]
+}

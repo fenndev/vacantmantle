@@ -52,7 +52,7 @@ The current `issues` contract has no volume field. Its GCD `number` is often a g
 
 The saved fixtures under `pipeline/sources/penn/fixtures/` are the real cinfo JSON for Exciting Comics, Thrilling Comics and Fantastic Comics (1939–1941, `fantasticc1939`, both first renewal fields `none`). JSON whitespace is formatted, values unchanged; `fixtures/provenance.json` records original response hashes and retrieval dates. Unsupported Penn slugs can redirect rather than return JSON; redirects/refusals stop without retry or bypass.
 
-### CCE Part 2 scan OCR (WP-39)
+### CCE Part 2 scan OCR and independent agreement (WP-39 / WP-42)
 
 `data/cce-volumes.json` records IA identifiers, source metadata hashes and
 **inclusive original JP2 filename indices** for 1958–1977, by half-year. A shared
@@ -65,6 +65,7 @@ in the issue description differs). The small test crop is attributed in
 Install Tesseract (`eng`) and ImageMagick as system tools, then:
 
 ```sh
+node pipeline/sources/cce/model.ts .scans/cce/models/standard
 node pipeline/sources/cce/run.ts --year 1968 --db cce.sqlite --cache-dir .scans/cce --penn-index /path/to/cached-firstperiod.html
 node pipeline/sources/cce/run.ts --year 1968 --db cce.sqlite --cache-dir .scans/cce --penn-index /path/to/cached-firstperiod.html --offline
 ```
@@ -81,27 +82,67 @@ stops subsequent page requests. Offline mode refuses cache misses before any
 request. IA's published robots policy was checked for the metadata/download/
 BookReader paths. No login, stealth, challenge solving or cookie replay.
 
-Whitespace projections locate two/three-column gutters before Tesseract PSM 6
-OCR. Native-sized column crops and TSV word confidences stay in the ignored
-cache. Unknown layouts and unsegmented fragments enter review. The parser
-carries title/claimant/volume context; it does not infer a missing heading from
-an external title list. Numeric-only O→0, I/l→1, S→5, U→4 substitutions are
-recorded; unsupported/invalid registration tokens remain null. The confidence
-score is the minimum of heading-word mean, entry-word mean and registration
-word confidence, with an 80 threshold. Ambiguous dates, missing fields and low
-scores are queued. Registration ranges are not expanded into guessed records.
+Whitespace projections locate two/three-column gutters, then printed line bands.
+The measured left margin is masked before deskew; recognition uses grayscale
+2× crops, with binary ink projections for geometry and binary numeric crops.
+Scaling is OCR-only. Native first-pass word coordinates are reused when the
+column needs no substantial rotation. Each column's indentation is measured.
+The state machine carries title, claimant, volume and pending issue across
+columns/pages. Unknown lines, handwriting and broken pairs enter review. A
+cross-page issue/renewal pair stays in review until both images can be checked.
+
+Field crops use digits-only B/R suffixes, days, years, volume and issue numbers;
+months use letters and a unique edit-distance ≤1 snap, recorded explicitly.
+Printed issue dates retain their day when present. Unparsed issue designations
+and clipped volume prefixes enter review; an omitted OCR field is not evidence
+that the source left it blank.
+No digit substitutions or repairs from other records are made. The numeric
+Tesseract model is upstream `tesseract-ocr/tessdata` (Apache-2.0), pinned by
+revision and SHA-256 in `pipeline/sources/cce/model.ts`; it is downloaded into
+the ignored cache, never committed. Other fields use the system English model.
+Both the constrained and first-pass numeric/month readings survive in line
+artifacts; the higher-confidence format-valid reading is selected. A selection
+is not independent evidence. The confidence score is the minimum of the
+header, volume and provided field scores (threshold 80); fixed B/R prefixes
+are grammar labels. Run checks flag, never fix: year windows, same-date R-number
+outliers and B-numbers falling as original dates rise. Review codes are
+`grammar`, `low-confidence`, `run-break`, `margin-noise`, `single-source`, and
+`ocr-vision-disagree`.
+
+`YEAR-IDENTIFIER-nLEAF-lines.json` records classified lines, indentation,
+word confidences, line boxes (relative to the 2× processed column) and field
+boxes (relative to the line crop with its 12px pad). The original JP2 filename
+index is not necessarily the IA viewer leaf: the reference printed p.404 is
+original `_0422.jp2`, viewer n421. Image SHA-256, rather than the leaf label,
+is the agreement key. `tests/pipeline/fixtures/cce/thrilling-provenance.json`
+records the source and native crop used by the grammar tests.
 
 `YEAR-entries.json` preserves all parsed candidates; `YEAR-review.json` also
-retains unresolved blocks, failed pages and their reasons. Both are written
+retains unresolved blocks, failed pages and their reasons. `YEAR-review-by-reason.json` groups them by code. These are written
 before database import. `YEAR-report.json` records page image SHA/retrieval
 information and counts. Recall reports both candidate-title recall (including
 review entries) and accepted-title recall against Penn's first-renewal-year
 list; title comparison strips punctuation and an initial article only.
 
-Accepted entries use the existing `renewals` fields and per-field provenance.
+The manual workflow accepts either `year` or comma-separated `years` and runs
+agreement against checked-out `data/cce-transcriptions/`. A missing transcription
+folder is empty, not an error and not permission to import OCR alone. Vision
+pages follow WP-43: image SHA, column, title/claimant, volume/issue/date, original
+and renewal dates/numbers, and an `uncertain` array. Matching must be one-to-one;
+every field must agree, with no uncertain fields or OCR review reasons. Single
+sources and disagreements retain both available readings in review. Summary
+`accepted`, `queuedForReview`, `reasonBuckets` and `recall` are **OCR-only**;
+`agreementAccepted`, `agreementQueued` and `agreementReasonBuckets` are separate.
+The confidence threshold has not been lowered to meet a recall target.
+
+Only entries passing agreement enter the database, using the existing
+`renewals` fields and per-field provenance (`method: "ocr+vision-agree"`, both
+source references, image SHA and line references).
 Registration numbers, renewal date, issue designation, confidence and numeric
 normalization audit are retained in the candidate JSON/raw text and structured
 provenance record references (no schema change). The year coverage stays
 partial unless both scopes are checked, every page processed and review is
 empty; contribution coverage and rights badges are untouched. This is an
 assisted transcription pipeline, not an assertion that OCR is authoritative.
+
+Annual metrics and rejected experiments: [CCE experiments](sources/cce/EXPERIMENTS.md).

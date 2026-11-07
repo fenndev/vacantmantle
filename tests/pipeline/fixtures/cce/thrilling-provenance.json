@@ -1,0 +1,21 @@
+{
+  "source": {
+    "url": "https://ia600802.us.archive.org/BookReader/BookReaderImages.php?zip=%2F21%2Fitems%2Fcatalogofcopy19673212libr%2Fcatalogofcopy19673212libr_jp2.zip&file=catalogofcopy19673212libr_jp2%2Fcatalogofcopy19673212libr_0422.jp2&id=catalogofcopy19673212libr&scale=1&rotate=0",
+    "sha256": "270ad8954d443ae79031bfe8bc985d74807ff623b4702b588c578e5786f19bb4",
+    "bytes": 1030432,
+    "retrievedAt": "2026-11-07T00:48:37.949Z"
+  },
+  "printedPage": 404,
+  "viewerLeaf": 421,
+  "originalJp2Leaf": 422,
+  "crop": {
+    "x": 845,
+    "y": 2200,
+    "width": 760,
+    "height": 920,
+    "upscaled": false
+  },
+  "cropSha256": "bd0483645dd4d241945a81d6da4a84664cf02f4b4e9509660c4fe29b85c83a34",
+  "ocr": "Tesseract field-constrained reads; pageLines grammar-v10; original first-pass TSV retained in local cache; JSON contains measured confidences",
+  "coordinates": "Column source box x785,y198,width833,height2856. Lines use 2x processed-column coordinates; field boxes use line-crop coordinates, with 12px padding. Source skew measured 0.447614 degrees; below 1 degree, no resampling rotation applied."
+}
