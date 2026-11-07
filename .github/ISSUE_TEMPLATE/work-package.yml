@@ -7,7 +7,7 @@ body:
     id: owner
     attributes:
       label: Owner
-      options: [codex, claude, human]
+      options: [codex, grok, claude, human]
     validations:
       required: true
   - type: input

@@ -25,30 +25,36 @@ Two tracks. **Track A** launches the pilot site, done well. **Track B** builds t
 
 ### Track A: pilot launch
 
-| WP  | Title                                                     | Owner  | Depends on | Issue | Status  |
-| --- | --------------------------------------------------------- | ------ | ---------- | ----- | ------- |
-| 34  | Woman in Red: inspect the 1967 renewal entry, page-cite   | claude | —          | #65   | merged  |
-| 35  | Choose 2–3 additional pilots with clean renewal records   | claude | —          | #66   | ready   |
-| 36  | Research and write the new pilot characters               | codex  | 35         | #67   | blocked |
-| 37  | Real verification badges for the pilot characters         | claude | 34         | #68   | ready   |
-| 10  | Pilot launch: QA, README, licence, deploy to GitHub Pages | claude | 34–37      | #10   | blocked |
+| WP  | Title                                                     | Owner  | Depends on   | Issue | Status  |
+| --- | --------------------------------------------------------- | ------ | ------------ | ----- | ------- |
+| 34  | Woman in Red: inspect the 1967 renewal entry, page-cite   | claude | —            | #65   | merged  |
+| 35  | Choose 2–3 additional pilots with clean renewal records   | claude | 48           | #66   | blocked |
+| 36  | Research and write the new pilot characters               | codex  | 35           | #67   | blocked |
+| 37  | Real verification badges for the pilot characters         | codex  | 34           | #68   | ready   |
+| 44  | Base-path-safe build, manual GitHub Pages deploy          | grok   | —            | #81   | ready   |
+| 45  | README, CONTRIBUTING, data-licence notices                | grok   | —            | #82   | ready   |
+| 46  | Accessibility and mobile audit, with fixes                | grok   | 44           | #83   | blocked |
+| 48  | Research candidates for new pilots (input to 35)          | grok   | —            | #85   | ready   |
+| 10  | Pilot launch: QA, README, licence, deploy to GitHub Pages | claude | 34–37, 44–46 | #10   | blocked |
 
 ### Track B: scaling pipeline
 
 Design: `docs/decisions/0002-automated-database-pipeline.md`. Rights badges: `docs/VERIFICATION_STANDARD.md`.
 
-| WP  | Title                                                        | Owner  | Depends on | Issue | Status |
-| --- | ------------------------------------------------------------ | ------ | ---------- | ----- | ------ |
-| 23  | Database schema and rights-screening rules engine            | claude | ADR 0002   | #45   | merged |
-| 24  | GCD ingest                                                   | codex  | 23         | #46   | merged |
-| 25  | Renewal records ingest, matcher, coverage map                | codex  | 23         | #47   | merged |
-| 30  | Site from the database, verification badges                  | codex  | 23         | #52   | merged |
-| 33  | GCD data: dump from a release asset, budgeted API top-ups    | codex  | 24         | #62   | merged |
-| 38  | Penn periodical renewal inventory ingest                     | codex  | 23         | #63   | merged |
-| 39  | CCE periodical renewals from IA scans (column-aware OCR)     | codex  | 25         | #64   | merged |
-| 40  | Wire Penn and CCE renewals into matcher, coverage and screen | claude | 38, 39     | #69   | ready  |
-| 41  | GCD API cursor and staging tables (schema)                   | claude | 33         | #74   | ready  |
-| 42  | Raise CCE OCR acceptance before human review                 | codex  | 39         | #75   | ready  |
+| WP  | Title                                                        | Owner  | Depends on | Issue | Status      |
+| --- | ------------------------------------------------------------ | ------ | ---------- | ----- | ----------- |
+| 23  | Database schema and rights-screening rules engine            | claude | ADR 0002   | #45   | merged      |
+| 24  | GCD ingest                                                   | codex  | 23         | #46   | merged      |
+| 25  | Renewal records ingest, matcher, coverage map                | codex  | 23         | #47   | merged      |
+| 30  | Site from the database, verification badges                  | codex  | 23         | #52   | merged      |
+| 33  | GCD data: dump from a release asset, budgeted API top-ups    | codex  | 24         | #62   | merged      |
+| 38  | Penn periodical renewal inventory ingest                     | codex  | 23         | #63   | merged      |
+| 39  | CCE periodical renewals from IA scans (column-aware OCR)     | codex  | 25         | #64   | merged      |
+| 40  | Wire Penn and CCE renewals into matcher, coverage and screen | codex  | 38, 39     | #69   | ready       |
+| 41  | GCD API cursor and staging tables (schema)                   | claude | 33         | #74   | in progress |
+| 42  | CCE line grammar, constrained OCR, OCR+vision agreement      | codex  | 39         | #75   | merged      |
+| 43  | Vision transcription pass, CCE renewal pages                 | claude | 42         | #78   | in progress |
+| 47  | Penn inventory: full comics run (manual workflow)            | grok   | 38         | #84   | ready       |
 
 ### Parked until after launch (`status:parked`)
 

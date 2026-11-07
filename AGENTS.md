@@ -1,6 +1,6 @@
 # AGENTS.md — Vacant Mantle
 
-Instructions for any coding agent (Codex, Claude, others) working in this repository. Read this file fully before your first change. Humans: see `README.md`.
+Instructions for any coding agent (Claude, Codex, Grok, others) working in this repository. Read this file fully before your first change, then read `docs/ROADMAP.md`: it is the plan, and it says which work packages are ready, blocked or parked. Pick up only issues labelled for you and `status:ready`. Humans: see `README.md`.
 
 ## What this is
 
@@ -11,6 +11,7 @@ A static website backed by an automated database of public domain superheroes, v
 - **Human owner (fenndev):** sets priorities, prompts Codex, approves rights-status upgrades.
 - **Claude (lead):** plans work packages, owns the content contract (`src/schemas/`, `src/lib/`), reviews PRs, does cross-cutting QA.
 - **Codex (implementer):** picks up `agent:codex` work packages and opens one PR per package.
+- **Grok (implementer):** picks up `agent:grok` work packages and opens one PR per package, under the same rules as Codex. Claude reviews and merges Grok PRs.
 
 All work flows through GitHub issues → one branch → one PR into `main` → CI → review → squash-merge into `main`. See `docs/WORKFLOW.md`.
 
@@ -98,7 +99,7 @@ If a task seems to require breaking one of these, stop and say so in the PR inst
 1. CI is green on the latest commit.
 2. Every acceptance criterion in the issue is met, or explicitly deferred under "Not done / follow-ups" with a follow-up issue opened.
 3. The PR is up to date with `main` (rebase or merge `main` in and re-run CI if it moved).
-4. Codex PRs: Claude has approved the PR (review approved, or a `review:approved` label). Claude PRs: self-review against the checklist in `CLAUDE.md` is done and recorded in the PR.
+4. Codex and Grok PRs: Claude has approved the PR (review approved, or a `review:approved` label). Claude PRs: self-review against the checklist in `CLAUDE.md` is done and recorded in the PR.
 5. No unresolved review comments.
 
 Merge with **squash merge**, keep the PR title (`WP-NN: …`) as the commit title, and delete the branch afterwards. The `Closes #N` line closes the issue.
