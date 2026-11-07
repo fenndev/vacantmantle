@@ -30,7 +30,7 @@ evidence, so it cannot substitute for WP-43 agreement.
 
 The v9 review counts were: `low-confidence` 2,757; `grammar` 2,171; `run-break`
 246; `margin-noise` 139. Accepted-title recall was **10/63 (15.87%)**, below the
-60% target. Agreement accepted zero: every one of the 3,245 candidates was
+then-current 60% target (withdrawn by the lead on 2026-11-07). Agreement accepted zero: every one of the 3,245 candidates was
 `single-source`, because no corresponding vision transcriptions were checked in.
 
 ## Spot check and next change
@@ -63,12 +63,22 @@ mandatory registration date was observed to differ from its image. The sample
 is not a population precision estimate. The sample observations are an audit,
 not input to any import or repair step.
 
-**This is not ready to merge.** The 60% target is unmet, and OCR-only acceptance
-still includes title/claimant errors. Conservative designation checks removed
-false acceptances but did not solve recognition. Field crop/line alignment and
-complete text recognition remain work under #75. Keep the PR draft; do not
-replace this gate with Penn values or a lower confidence threshold. The separate
-agreement gate prevents any of these unconfirmed records entering the database.
+## Amended acceptance rule (2026-11-07)
+
+The lead withdrew the OCR-only 60% target after reviewing these audits. The
+figures above remain historical, informational measurements. Overall success
+is measured after agreement against the WP-43 1968 transcriptions, under #78.
+
+Agreement now requires exact registration numbers, dates and issue designation.
+Titles may match after case/punctuation/quotes/article/whitespace normalisation,
+or as an OCR prefix/suffix of the vision title, or within edit distance 2 when
+both normalised titles have at least 8 characters. Claimants need not match;
+any uncertain vision field still blocks acceptance. Stored text comes from
+vision, with both complete readings, original OCR review reasons and the
+`ocr+vision-agree` method in provenance. These are agreement changes, not repairs
+from Penn or from the audit. The original OCR metrics, threshold and audit
+observations above are unchanged. The old all-fields-exact/strict OCR-reason
+veto no longer defines acceptance. Missing vision still blocks import.
 
 ## Reproduction
 

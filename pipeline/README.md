@@ -129,15 +129,25 @@ agreement against checked-out `data/cce-transcriptions/`. A missing transcriptio
 folder is empty, not an error and not permission to import OCR alone. Vision
 pages follow WP-43: image SHA, column, title/claimant, volume/issue/date, original
 and renewal dates/numbers, and an `uncertain` array. Matching must be one-to-one;
-every field must agree, with no uncertain fields or OCR review reasons. Single
-sources and disagreements retain both available readings in review. Summary
+registration numbers, original/renewal dates, and volume/issue/date designation
+must agree exactly after the existing normalisation. Titles ignore case,
+punctuation/quotes, a leading article and whitespace; an OCR title may also be
+a prefix/suffix of the vision title, or within edit distance 2 when both titles
+have at least 8 normalised characters. Claimants need not agree. Any uncertain
+vision field still blocks acceptance. Single sources and disagreements retain
+both available readings in review. OCR review reasons remain in the audit, not
+as a blanket veto after independent agreement. Summary
 `accepted`, `queuedForReview`, `reasonBuckets` and `recall` are **OCR-only**;
 `agreementAccepted`, `agreementQueued` and `agreementReasonBuckets` are separate.
-The confidence threshold has not been lowered to meet a recall target.
+The OCR-only confidence threshold remains 80. The lead withdrew the 60%
+OCR-only recall target on 2026-11-07; WP-43 measures success after agreement.
 
 Only entries passing agreement enter the database, using the existing
 `renewals` fields and per-field provenance (`method: "ocr+vision-agree"`, both
-source references, image SHA and line references).
+source references, both complete readings, title-match method, image SHA and
+line references). Stored title, claimant and raw text come from the vision
+entry (raw text is its JSON serialization); the original OCR text and review
+reasons remain unchanged in provenance.
 Registration numbers, renewal date, issue designation, confidence and numeric
 normalization audit are retained in the candidate JSON/raw text and structured
 provenance record references (no schema change). The year coverage stays

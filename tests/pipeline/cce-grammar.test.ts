@@ -140,7 +140,7 @@ it("flags an out-of-sequence registration without repairing its value", () => {
   );
   expect(b.renewalRegistration).toBe("R999999");
 });
-it("accepts only complete OCR/vision agreement on the same image hash", () => {
+it("accepts exact identifying fields on the same image hash", () => {
   const e = target(),
     p = vision(e);
   const result = agree([e], [p]);
@@ -181,7 +181,7 @@ it("audits a unique month snap and leaves ambiguous/unreadable months unknown", 
   expect(snapMonth("Jn").value).toBeNull();
   expect(snapMonth("xyz").value).toBeNull();
 });
-it("requires one-to-one agreement and preserves claimant-role differences", () => {
+it("requires one-to-one agreement but stores the vision claimant role", () => {
   const e = target(),
     p = vision(e);
   const duplicate = { ...e, entryRef: "duplicate-ocr-entry" };
@@ -192,7 +192,7 @@ it("requires one-to-one agreement and preserves claimant-role differences", () =
     ),
   ).toHaveLength(2);
   p.entries[0]!.claimant = e.claimant + " (PWH)";
-  expect(agree([e], [p]).accepted).toEqual([]);
+  expect(agree([e], [p]).accepted[0]?.entry.role).toBe("PWH");
 });
 it("keeps both numeric readings and never supplies a missing digit", async () => {
   const { selectReading, finishField } =
@@ -342,3 +342,115 @@ it("queues a clipped volume prefix instead of treating its surviving no. as abse
   expect(r.review.some((r) => r.reason === "Unreadable volume")).toBe(true);
   expect(r.entries[0]?.reasons).toContain("Low field OCR confidence");
 });
+
+it("accepts a G-8-style lost title prefix and stores vision text with both readings", () => {
+  const e = {
+    ...target(),
+    title: "AND HIS BATTLE ACES",
+    claimant: null,
+    reasons: [
+      "Missing printed title/claimant context",
+      "Low field OCR confidence",
+    ],
+  };
+  const p = vision(e);
+  p.entries[0]!.title = "G-8 AND HIS BATTLE ACES.";
+  p.entries[0]!.claimant = "Synthetic vision claimant (PCW)";
+  const result = agree([e], [p]);
+  expect(result.accepted[0]).toMatchObject({
+    titleMatch: "suffix",
+    ocr: e,
+    vision: p.entries[0],
+    entry: {
+      title: "G-8 AND HIS BATTLE ACES.",
+      claimant: "Synthetic vision claimant (PCW)",
+      reasons: [],
+    },
+  });
+  expect(JSON.parse(result.accepted[0]!.entry.rawText)).toEqual(p.entries[0]);
+  expect(e.title).toBe("AND HIS BATTLE ACES");
+  expect(result.review).toEqual([]);
+});
+it.each([
+  ["‘THE THRILLING   COMICS,’", "Thrilling Comics.", "normalised"],
+  ["THRILLING", "THRILLING COMICS", "prefix"],
+  ["THRILLING CONICS", "THRILLING COMICS", "edit-distance"],
+  ["ABCDEFXX", "ABCDEFGH", "edit-distance"],
+])("accepts title variation %s against %s", (ocr, stored, method) => {
+  const e = { ...target(), title: ocr },
+    p = vision(e);
+  p.entries[0]!.title = stored;
+  expect(agree([e], [p]).accepted[0]).toMatchObject({
+    titleMatch: method,
+    entry: { title: stored },
+    ocr: { title: ocr },
+  });
+});
+it.each([
+  ["ACE", "AXE"],
+  ["ABCDEXYZ", "ABCDEFGH"],
+  ["THRILLING COMICS", "ENTIRELY DIFFERENT TITLE"],
+  ["COMICS EXTRA", "COMICS"],
+  ["'  '", "THRILLING COMICS"],
+])(
+  "rejects unrelated, short or reverse-truncated titles %s / %s",
+  (ocr, stored) => {
+    const e = { ...target(), title: ocr },
+      p = vision(e);
+    p.entries[0]!.title = stored;
+    expect(agree([e], [p]).review[0]).toMatchObject({
+      code: "ocr-vision-disagree",
+      differences: ["title"],
+    });
+  },
+);
+it("does not require claimant agreement and retains both original spellings", () => {
+  const e = target(),
+    p = vision(e);
+  p.entries[0]!.claimant = "Synthetic different claimant";
+  const result = agree([e], [p]);
+  expect(result.accepted[0]).toMatchObject({
+    entry: { claimant: "Synthetic different claimant" },
+    ocr: { claimant: e.claimant },
+    vision: { claimant: "Synthetic different claimant" },
+  });
+});
+it.each([
+  "originalNumber",
+  "renewalNumber",
+  "originalDate",
+  "renewalDate",
+  "volume",
+  "issue",
+  "issueDate",
+] as const)("rejects a difference in exact field %s", (field) => {
+  const e = target(),
+    p = vision(e);
+  const other = {
+    originalNumber: "B444114",
+    renewalNumber: "R417712",
+    originalDate: "12Jan40",
+    renewalDate: "20Sep67",
+    volume: "2",
+    issue: "3",
+    issueDate: "Apr40",
+  };
+  p.entries[0]![field] = other[field];
+  const result = agree([e], [p]);
+  expect(result.accepted).toEqual([]);
+  expect(result.review[0]).toMatchObject({
+    code: "ocr-vision-disagree",
+    differences: [field],
+    ocr: e,
+    vision: { entry: p.entries[0] },
+  });
+});
+it.each(["title", "claimant", "originalNumber"])(
+  "blocks an uncertain vision %s even when all identifying fields agree",
+  (field) => {
+    const e = target(),
+      p = vision(e);
+    p.entries[0]!.uncertain = [field];
+    expect(agree([e], [p]).accepted).toEqual([]);
+  },
+);

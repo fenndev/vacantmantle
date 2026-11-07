@@ -1,5 +1,6 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
+import { editDistance } from "./fields.ts";
 import { parsePrintedDate } from "../renewals/parsers.ts";
 import type { GrammarEntry, ReviewItem } from "./grammar.ts";
 export interface VisionEntry {
@@ -27,6 +28,9 @@ export interface VisionPage {
 }
 export interface Agreement {
   entry: GrammarEntry;
+  ocr: GrammarEntry;
+  vision: VisionEntry;
+  titleMatch: "normalised" | "prefix" | "suffix" | "edit-distance";
   method: "ocr+vision-agree";
   ocrRef: string;
   visionRef: string;
@@ -96,20 +100,37 @@ export async function loadVision(
 }
 const text = (s: string | null | undefined) =>
   s?.replace(/\s+/g, " ").trim().replace(/[.]$/, "").toUpperCase() ?? null;
-const claimant = (s: string | null) =>
-  text(s?.replace(/\s*\([A-Za-z]{2,4}\)\s*[.]?$/, "") ?? null);
+/** Punctuation/quotes and spacing do not identify a distinct title. */
+function title(s: string | null): string {
+  return (s ?? "")
+    .normalize("NFKC")
+    .toUpperCase()
+    .replace(/\p{P}/gu, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/^(?:THE|AN|A)(?:\s+|$)/, "")
+    .replace(/\s/g, "");
+}
+function matchTitle(
+  ocr: string | null,
+  vision: string,
+): Agreement["titleMatch"] | null {
+  const a = title(ocr),
+    b = title(vision);
+  if (!a || !b) return null;
+  if (a === b) return "normalised";
+  if (b.startsWith(a)) return "prefix";
+  if (b.endsWith(a)) return "suffix";
+  if (a.length >= 8 && b.length >= 8 && editDistance(a, b) <= 2)
+    return "edit-distance";
+  return null;
+}
 const iso = (s: string | null) =>
   s && /^\d{4}-\d{2}-\d{2}$/.test(s) ? s : s ? parsePrintedDate(s) : null;
 function record(e: GrammarEntry | VisionEntry) {
   const o = e as GrammarEntry,
     v = e as VisionEntry;
   return {
-    title: text(e.title),
-    claimant: claimant(e.claimant),
-    role:
-      o.role ??
-      /\(([A-Za-z]{2,4})\)/.exec(v.claimant ?? "")?.[1]?.toUpperCase() ??
-      null,
     volume: e.volume || null,
     issue: e.issue || null,
     issueDate: text(e.issueDate),
@@ -137,7 +158,7 @@ export function agree(
         return (
           (!!a.renewalNumber && a.renewalNumber === b.renewalNumber) ||
           (!!a.originalNumber && a.originalNumber === b.originalNumber) ||
-          (a.title === b.title &&
+          (matchTitle(entry.title, e.title) !== null &&
             !!a.issue &&
             a.issue === b.issue &&
             a.volume === b.volume &&
@@ -180,14 +201,14 @@ export function agree(
       ref = p.sourceRef + "#/entries/" + index;
     used.add(ref);
     const b = record(e),
+      titleMatch = matchTitle(entry.title, e.title),
       differences = Object.keys(a).filter(
         (k) => a[k as keyof typeof a] !== b[k as keyof typeof b],
       );
+    if (!titleMatch) differences.push("title");
     if (
       e.uncertain.length ||
-      entry.reasons.length ||
-      !a.title ||
-      !a.claimant ||
+      !titleMatch ||
       !a.originalDate ||
       !a.originalNumber ||
       !a.renewalDate ||
@@ -200,7 +221,7 @@ export function agree(
         imageSha256: entry.imageSha256,
         reason: e.uncertain.length
           ? "Vision has uncertain fields"
-          : "OCR and vision do not agree on every field",
+          : "OCR and vision do not agree on identifying fields/title",
         differences,
         ocr: entry,
         vision: { entry: e, sourceRef: ref },
@@ -208,7 +229,34 @@ export function agree(
       continue;
     }
     accepted.push({
-      entry,
+      // Vision supplies the stored text. OCR remains an unchanged audit reading.
+      entry: {
+        ...entry,
+        title: e.title,
+        claimant: e.claimant,
+        role:
+          /\(([A-Za-z]{2,4})\)/.exec(e.claimant)?.[1]?.toUpperCase() ?? null,
+        volume: e.volume,
+        issue: e.issue,
+        issueDate: e.issueDate,
+        issueDesignation:
+          [
+            e.volume ? `v.${e.volume}` : null,
+            e.issue ? `no. ${e.issue}` : null,
+            e.issueDate,
+          ]
+            .filter(Boolean)
+            .join(", ") || null,
+        originalDate: b.originalDate,
+        originalRegistration: b.originalNumber,
+        renewalDate: b.renewalDate,
+        renewalRegistration: b.renewalNumber,
+        rawText: JSON.stringify(e),
+        reasons: [],
+      },
+      ocr: entry,
+      vision: e,
+      titleMatch,
       method: "ocr+vision-agree",
       ocrRef: entry.entryRef,
       visionRef: ref,

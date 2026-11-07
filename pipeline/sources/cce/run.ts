@@ -316,7 +316,8 @@ export async function run(args: string[]): Promise<unknown> {
     const prov = db.prepare(
       `INSERT OR REPLACE INTO provenance(entity,entity_id,field,source_id,source_record_id,retrieved_at) VALUES(?,?,?,?,?,?)`,
     );
-    for (const e of agreed) {
+    for (const matched of agreement.accepted) {
+      const e = matched.entry;
       const row = db
         .prepare("SELECT id FROM renewals WHERE source_id=? AND entry_ref=?")
         .get(sourceId, e.entryRef) as { id: number };
@@ -345,7 +346,10 @@ export async function run(args: string[]): Promise<unknown> {
           JSON.stringify({
             method: "ocr+vision-agree",
             ocrRef: e.entryRef,
-            visionRef: agreement.accepted.find((a) => a.entry === e)!.visionRef,
+            visionRef: matched.visionRef,
+            titleMatch: matched.titleMatch,
+            ocr: matched.ocr,
+            vision: matched.vision,
             imageSha256: e.imageSha256,
             lineRefs: e.lineRefs,
             entryRef: e.entryRef,
